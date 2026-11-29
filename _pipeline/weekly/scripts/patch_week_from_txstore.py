@@ -27,9 +27,9 @@ import pandas as pd
 from _paths import DATA_DIR
 import transactions_store as txstore
 
-WEEK_LABEL = "nov15-nov21"
-DAYS = ["2026-11-15","2026-11-16","2026-11-17","2026-11-18",
-        "2026-11-19","2026-11-20","2026-11-21"]
+WEEK_LABEL = "nov22-nov28"
+DAYS = ["2026-11-22","2026-11-23","2026-11-24","2026-11-25",
+        "2026-11-26","2026-11-27","2026-11-28"]
 WEEK_JSON = os.path.join(DATA_DIR, f"week_{WEEK_LABEL}.json")
 CAFES = ["Downtown","Studio","1899 Penn","NMWA"]
 
