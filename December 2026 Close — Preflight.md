@@ -20,4 +20,6 @@ Carried from the November 2026 close (Dec 1, 2026).
 - Model sync, validation and reports wait on the import and the Coefficient refresh.
 - 1899 payroll clearing JE (Ryan posts): $8,322.35.
 - NMWA $5,041 and 1899 $5,100 November fee payments were late; watch for two payments in December.
-- Downtown BID $3,000 deposit (11/19) sits in Cash on hand and clears in the December Downtown Sales JE.
+- Downtown BID $3,000 deposit (11/19) sits in Cash on hand. $1,500 (Macy's 11/21, invoice 001411) was recognized in November by `DT-Macys-Nov26`, with balancing entry `DT-MacysRev-Dec26` dated 12/1 already in the November import. Build the December Downtown Sales JE as normal with the full $3,000 check tender: the balancing entry leaves December with its own $1,500 (12/5 Frosted at Franklin Park) and clears Cash on hand. Do not add another adjustment.
+- Downtown to NMWA food transfers were not invoiced in November (Ryan: will do better in December). Check Downtown invoices to the other cafes in Square and book them with the transfers.
+- Tea is held at the Oct 31 quantity in the November valuation (HOLD_TEA in inventory_nov26.py). Song Tea's last purchase was 7/27/26. Get real bag sizes before valuing the December count.

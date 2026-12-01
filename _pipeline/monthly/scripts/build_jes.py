@@ -61,7 +61,7 @@ RECUR=dict(mgmt_fee=5000.00, nmwa_fee=5041.00, srp_green_coffee=7118.98,   # SRP
  st_rent=dict(core=5624.02, linen=191.60, repairs=-100.00, total_due=5675.62, general_supplies=0.0, freeze_dried=40.00))   # Studio Rent Sheet col AA: Net Sales 44,109.95
 # --- November extras (v2.10/v2.6 rules) ---
 CAT_COGS={  # loc: (catering net sales, already in 50170, food purchases, coffee purchases)  target 35%
- 'GHC3 - Downtown':(2481.60, 0.0, 4591.72, 6098.62),   # 2,370 + 141.60 svc - 30 disc
+ 'GHC3 - Downtown':(3981.60, 0.0, 4591.72, 6098.62),   # 2,370 + 141.60 svc - 30 disc + 1,500 Macy's event (DT-Macys)
  'GHC5 - Studio':(94.00, 0.0, 5977.99, 8600.88),
 }   # NMWA left out: the 1,723.66 already in 50170 (733.19 catering + 990.47 alcohol) is all of its event cost (Ryan 12/1)
 INV={  # closing - opening by bucket (inventory_nov26.py; tea held at Oct 31 count)
@@ -295,6 +295,14 @@ _dt=[[FOODP,205.73,0,'From Downtown: grab and go food (Nov 21.60, Oct 184.13)','
      [FOODP,0,205.73,'Transfers to NMWA (invoiced in Square)','','GHC3 - Downtown'],[COFP,0,152.00,'Transfers to NMWA, Studio, 1899 (invoiced in Square)','','GHC3 - Downtown'],
      ['Inter-company AR - GHC3',53.66,0,'1899 share','','GHC3 - Downtown'],['Inter-company AP - GHC6',0,53.66,'1899 share','','GHC6 - 1899']]
 JEs.append((f'DT-Transfers-{MON}',EOM,_dt,'DT Transfers JE'))
+# Macy's Window Reveal event 11/21 (Downtown BID invoice 001411, $1,500): held in November but marked paid in Square 12/1,
+# so Square reports the sale in December. Ryan 12/1: recognize in November, with a balancing entry dated 12/1 so the
+# December Downtown Sales JE (which will carry the full $3,000 BID check tender) nets to December's own $1,500.
+CATS='Sales:Core Location Sales:Catering and Event Sales'
+JEs.append((f'DT-Macys-{MON}',EOM,[['GHC3 Cash on hand',1500.00,0,"Macy's Window Reveal 11/21, BID invoice 001411 (deposit received 11/19)",'','GHC3 - Downtown'],
+    [CATS,0,1500.00,"Macy's Window Reveal 11/21, recognized in November",'','GHC3 - Downtown']],'DT Macys JE'))
+JEs.append((f'DT-MacysRev-{REV_MON}',REV_DATE,[[CATS,1500.00,0,"Balancing entry: Macy's 11/21 event recognized in November",'','GHC3 - Downtown'],
+    ['GHC3 Cash on hand',0,1500.00,"Balancing entry: Macy's 11/21 event recognized in November",'','GHC3 - Downtown']],'DT Macys Reversal JE'))
 for jn,_,_,_ in JEs: assert len(jn)<=21, f"JournalNo {jn} is {len(jn)} chars; QBO limit is 21"
 print("JE BALANCE CHECK"); ok=True
 for jn,dt,lines,_ in JEs:
