@@ -70,3 +70,12 @@
 | Ceremony Coffee cafe purchases (TST*) | Market Testing and R&D @ Central (repairs are the ceremonycoffee.com charges) |
 | Mo's Amex unmarked buys (Amazon, Target, Michaels and similar) | Read the month's tasks in the Asana Expense Tracking project for the split by location; Central and anything left over is spread equally across the cafes in whole transactions (rough is fine, no splitting) |
 | Amex cash rebate credits | General Supplies credit at the card's location (Mo's card: Downtown) |
+
+| Item | Answer (Ryan, Dec 1 2026, round 2) |
+|---|---|
+| Mo's Expense Tracking vs Ryan's row comments | Mo's Asana comments win when they conflict |
+| Transfers to checking x2590 (old location) | Inter-company - Glasshouse 4 (190) |
+| Event alcohol bought ahead (NMWA Nights) | Expense it, no inventory |
+| Cocoa powder, sweetened condensed milk, pear puree, flavor compounds | Coffee |
+| Drinkable yogurt (NMWA) | Food (merchandise fridge) |
+| Museum $800 payments | Management fee for forced closures |

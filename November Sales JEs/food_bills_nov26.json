@@ -19,14 +19,14 @@
    "vendor": "IGF",
    "location": "Commissary",
    "category": "Commissary Food Purchases",
-   "amount": 1832.57
+   "amount": 1807.82
   },
   {
    "row": 8,
    "vendor": "IGF",
    "location": "Commissary",
    "category": "Commissary Coffee Purchases",
-   "amount": 212.09
+   "amount": 236.84
   },
   {
    "row": 9,
@@ -47,14 +47,14 @@
    "vendor": "Baldor",
    "location": "GHC3 - Downtown",
    "category": "Food Purchases",
-   "amount": 830.93
+   "amount": 791.39
   },
   {
    "row": 12,
    "vendor": "Baldor",
    "location": "GHC3 - Downtown",
    "category": "Coffee Purchases",
-   "amount": 1642.92
+   "amount": 1682.46
   },
   {
    "row": 13,
@@ -75,14 +75,14 @@
    "vendor": "Baldor",
    "location": "Commissary",
    "category": "Commissary Food Purchases",
-   "amount": 1354.82
+   "amount": 1315.28
   },
   {
    "row": 16,
    "vendor": "Baldor",
    "location": "Commissary",
    "category": "Commissary Coffee Purchases",
-   "amount": 228.71
+   "amount": 268.25
   },
   {
    "row": 17,
@@ -131,14 +131,14 @@
    "vendor": "Baldor",
    "location": "NMWA",
    "category": "Food Purchases",
-   "amount": 110.96
+   "amount": 175.94
   },
   {
    "row": 24,
    "vendor": "Baldor",
    "location": "NMWA",
    "category": "Coffee Purchases",
-   "amount": 841.22
+   "amount": 776.24
   }
  ],
  "new_items": [
@@ -273,7 +273,7 @@
    "Commissary",
    "MILK, CONDENSED SWEETENED CALIFORNIA #10",
    24.75,
-   "Food"
+   "Coffee"
   ],
   [
    "IGF",
@@ -315,7 +315,7 @@
    "GHC3 - Downtown",
    "Extra Brute Cocoa Powder (spd2s, 1 KG)",
    39.54,
-   "Food"
+   "Coffee"
   ],
   [
    "Baldor",
@@ -420,7 +420,7 @@
    "Commissary",
    "Extra Brute Cocoa Powder (spd2s, 1 KG)",
    39.54,
-   "Food"
+   "Coffee"
   ],
   [
    "Baldor",
@@ -476,14 +476,14 @@
    "NMWA",
    "Drinkable Blackberry Yogurt (payogurt1l, 12 X 12 OZ)",
    32.49,
-   "Coffee"
+   "Food"
   ],
   [
    "Baldor",
    "NMWA",
    "Drinkable Strawberry Yogurt (payogurt1n, 12 X 12 OZ)",
    32.49,
-   "Coffee"
+   "Food"
   ],
   [
    "Baldor",

@@ -48,15 +48,15 @@ NEW_ITEMS = {
     "CREAM, CREME FRAICHE 3 LB": "Food",
     "SPICE, PAPRIKA SPAIN -REAL(SWEET-SMOKED) 920-GR": "Food",
     "SPICE, CINNAMON STICKS 3\" 40 OZ": "Coffee",
-    "MILK, CONDENSED SWEETENED CALIFORNIA #10": "Food",
+    "MILK, CONDENSED SWEETENED CALIFORNIA #10": "Coffee",  # Ryan 12/1
     "VINEGAR, APPLE CIDER REAL 5-LT": "Food",
     # Baldor (by item ID)
     "bev18e": "Coffee", "bev18sb": "Coffee", "bev18i": "Coffee", "bev19j": "Coffee", "bev61": "Coffee",
-    "ch1": "Food", "pp102501": "Coffee", "spd2s": "Food", "spdr1": "Food",
+    "ch1": "Food", "pp102501": "Coffee", "spd2s": "Coffee", "spdr1": "Food",
     "flour8c": "Food", "zra9tr": "Food", "be996": "Food", "car10": "Food", "ce01": "Food",
     "dacheese8d": "Food", "hummus10b": "Food", "molas": "Food", "on93a": "Food",
     "pp104608": "Food", "s1": "Food", "spdgvc": "Food", "spspice3": "Coffee", "spspice5b": "Coffee",
-    "juice19": "Coffee", "payogurt1l": "Coffee", "payogurt1n": "Coffee", "spmisowea": "Coffee",
+    "juice19": "Coffee", "payogurt1l": "Food", "payogurt1n": "Food", "spmisowea": "Coffee",
     "sugarr1": "Food",
 }
 
