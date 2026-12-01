@@ -52,3 +52,21 @@
 - If a Sales JE or Payroll JE already booked the P&L side, the register entry clears a **balance-sheet** account (receivable/clearing/liability) — never a revenue/expense account twice.
 - If there's a bill, **match** — don't categorize. Exception: IGF and Baldor go to their vendor clearing accounts.
 - When unsure whether revenue was already recognized, check the month's Sales JE before categorizing a deposit to income.
+
+## Standing answers added at the November 2026 close (Ryan, Dec 1 2026)
+| Item | Category |
+|---|---|
+| Check from GHC3 checking marked "equity out" by Ryan | Member's Draw |
+| Downtown BID ACH (catering invoices paid outside Square) | GHC3 Cash on hand @ Downtown; clears when the invoices are marked paid in Square |
+| Lyon Bakery paid from GHC3 checking | Ask each close: Commissary uses the Downtown card for now (Nov 2026: one order Commissary food, one Downtown food) |
+| Lyon Bakery on GHC5 checking or Amex | Food Purchases @ Studio |
+| Safeway on GHC3 Chase | Commissary Food Purchases |
+| Costco, Wegmans, Aldi, Total Wine, Trader Joe's for NMWA Nights | Location Catering and Event COGS @ NMWA. Alcohol bought ahead is expensed, not inventoried |
+| DC Health Link (DC GOVT HEALTH WEB PAY) | Health Insurance Expense @ Downtown |
+| DC OTR sales tax payments | Sales Tax Payable at the location whose bank account paid |
+| Amtrak, airport parking, business meals on Ryan's cards | Travel / Auto / Travel & Entertainment @ Central Admin |
+| Mylk Labs | Food Purchases @ Downtown |
+| Joe Tea, drink R&D buys on Mo's card | Commissary Coffee Purchases |
+| Ceremony Coffee cafe purchases (TST*) | Market Testing and R&D @ Central (repairs are the ceremonycoffee.com charges) |
+| Mo's Amex unmarked buys (Amazon, Target, Michaels and similar) | Read the month's tasks in the Asana Expense Tracking project for the split by location; Central and anything left over is spread equally across the cafes in whole transactions (rough is fine, no splitting) |
+| Amex cash rebate credits | General Supplies credit at the card's location (Mo's card: Downtown) |
