@@ -11,8 +11,8 @@ Sales CSVs are read from _pipeline/monthly/data/sales/<YYYY-MM>/ (override with 
 import csv, openpyxl, os, sys
 from openpyxl.styles import Font
 
-### ================= CONFIG (OCTOBER 2026) =================
-MON="Oct26"; MONNAME="October"; EOM="10/31/26"; REV_DATE="11/1/26"; REV_MON="Nov26"
+### ================= CONFIG (NOVEMBER 2026) =================
+MON="Nov26"; MONNAME="November"; EOM="11/30/26"; REV_DATE="12/1/26"; REV_MON="Dec26"
 _ROOT=os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","..",".."))   # repo root (same layout as the old Mac folder)
 _LEGACY=os.environ.get("CLOSE_BASE")             # legacy: dir containing "Weekly and Monthly Reports/"
 WR=os.path.join(_LEGACY,"Weekly and Monthly Reports") if _LEGACY else _ROOT
@@ -20,37 +20,54 @@ _YM="20%s-%02d"%(EOM.split("/")[2],int(EOM.split("/")[0]))
 UP=os.environ.get("CLOSE_UP", os.path.join(_ROOT,"_pipeline","monthly","data","sales",_YM,""))   # Square sales CSVs for the month
 OUT=os.path.join(WR,f"{MONNAME} Sales JEs","")
 CSVDIR=os.path.join(WR,f"{MONNAME} Sales JEs CSV","")
-SALES={  # loc tag -> (csv, opts)   oc_* = mapping of Square "Other Categories" rollup (must sum to the rollup gross). "Services" is its own rollup from Oct 2026 -> handled via extra
- 'GHC5 - Studio':   (f"Sales Report {MONNAME} Studio.csv", dict(oc_coffee=516.00, oc_food=0.0)),                      # Coffee Drinks 216 + Uncategorized 300 (one $300 open item) -> Coffee
- 'GHC6 - 1899':     (f"Sales Report {MONNAME} 1899 Penn.csv", dict(oc_coffee=410.50, oc_food=0.0)),                   # Coffee Drinks 78 + Uncategorized 332.50 (invoice) -> Coffee
- 'NMWA':            (f"Sales Report {MONNAME} NMWA.csv",   dict(oc_coffee=181.00, oc_food=147.00, use_check=True,     # Uncategorized 157 + Coffee Drinks 24 -> Coffee; Grab&Go 147 -> Food; Check tender 16,505.75 -> Cash on hand
-                      extra=[('Management Income Clearing',0,5041.00,'NMWA mgmt + equip fee payment','NMWA'),
-                             ('Sales:Management Income:Management Fees',0,3200.00,'Cafe closure payments (Oct)','NMWA')])),   # Services 8,241 = fee 5,041 + closures 3,200
- 'GHC3 - Downtown': (f"Sales Report {MONNAME} Downtown.csv", dict(oc_coffee=150.00, oc_food=63.00, use_check=True,  # Coffee Drinks 150 -> Coffee; Grab&Go 63 -> Food; Check 638 -> Cash on hand
-                      extra=[('Management Income Clearing',0,10000.00,'1899 mgmt fee payments x2 (Sep + Oct)','Cafe Management')])),   # Services 10,000 = 2 x $5,000 1899 fee invoices
+SALES={  # loc tag -> (csv, opts)   oc_* = mapping of Square "Other Categories" rollup (must sum to the rollup gross)
+ 'GHC5 - Studio':   (f"Sales Report {MONNAME} Studio.csv", dict(oc_coffee=163.00, oc_food=3.75)),                    # Coffee Drinks 153 + Uncategorized 10 -> Coffee; Grab&Go 3.75 -> Food
+ 'GHC6 - 1899':     (f"Sales Report {MONNAME} 1899 Penn.csv", dict(oc_coffee=78.50, oc_food=0.0)),                    # Coffee Drinks 78.50 -> Coffee. No $5,100 fee payment in Nov (late)
+ 'NMWA':            (f"Sales Report {MONNAME} NMWA.csv",   dict(oc_coffee=162.00, oc_food=89.00,                      # Uncategorized 156 + Coffee Drinks 6 -> Coffee; Grab&Go 89 -> Food
+                      extra=[('Sales:Core Location Sales:Coffee Sales:Coffee Beverage Sales',0,3.47,'Commissary - Coffee item (unmapped rollup)','NMWA'),
+                             ('GHC3 Cash on hand',9846.10,0,'Museum payment 11/18 (Bill.com, not through Square)','NMWA'),
+                             ('Sales:Core Location Sales:Catering and Event Sales',0,8246.10,'NMWA Nights catering event (Nov), paid 11/18','NMWA'),
+                             ('Sales:Management Income:Management Fees',0,1600.00,'Forced closure mgmt fees 2 x $800','NMWA'),
+                             ('Sales:Core Location Sales:Catering and Event Sales',9.17,0,'Event discounts netted to event sales','NMWA'),
+                             ('Sales:Core Location Sales:Discounts',0,9.17,'Event discounts netted to event sales','NMWA')])),   # no $5,041 fee payment in Nov (late)
+ 'GHC3 - Downtown': (f"Sales Report {MONNAME} Downtown.csv", dict(oc_coffee=324.20, oc_food=15.00, use_check=True,  # Uncategorized 252.20 + Coffee Drinks 72 -> Coffee; Grab&Go 15 -> Food; Check 1,232 (Arnold Ventures) -> Cash on hand
+                      extra=[('Sales:Core Location Sales:Catering and Event Sales',30.00,0,'Event discounts netted to event sales','GHC3 - Downtown'),
+                             ('Sales:Core Location Sales:Discounts',0,30.00,'Event discounts netted to event sales','GHC3 - Downtown')])),
 }
-TRANSFERS=dict(comm_sales_food=10184.55, comm_sales_coffee=1323.36,   # Month Close Sheet Transfers col AB (10/31/26), from Square CR Commissary invoices 10/1-10/29 (59 invoices)
- comm_purch={'GHC3 - Downtown':(3439.14,386.03),'GHC5 - Studio':(5188.58,604.48),'GHC6 - 1899':(1278.24,199.59),'NMWA':(278.59,133.26)},
- srp_roasted=6987.00, srp_concentrate=3880.00,                        # SRP invoices 000210-000213; concentrate = CONCENTRATE (KEG) + ICED COFFEE (KEG) lines
- srp_purch={'GHC3 - Downtown':3658.00,'GHC5 - Studio':4237.00,'GHC6 - 1899':2442.00,'NMWA':530.00})
-ADJ=dict(tech={'GHC3 - Downtown':-700.00,'GHC5 - Studio':450.00,'GHC6 - 1899':250.00},    # Transfers col AB rows 25-32, same as Sep
+TRANSFERS=dict(comm_sales_food=9723.29, comm_sales_coffee=529.38,   # Month Close Sheet Transfers col AC (11/30/26), Square CR Commissary invoices
+ comm_purch={'GHC3 - Downtown':(3800.33,149.16),'GHC5 - Studio':(4819.50,303.34),'GHC6 - 1899':(882.41,60.16),'NMWA':(221.05,16.72)},
+ srp_roasted=8405.00, srp_concentrate=3880.00,
+ srp_purch={'GHC3 - Downtown':4267.00,'GHC5 - Studio':5574.00,'GHC6 - 1899':1739.00,'NMWA':705.00})
+ADJ=dict(tech={'GHC3 - Downtown':-700.00,'GHC5 - Studio':450.00,'GHC6 - 1899':250.00},    # Transfers col AC rows 25-32, same as Oct
  insr={'GHC3 - Downtown':-650.00,'GHC5 - Studio':325.00,'GHC6 - 1899':325.00},
- linen_dt_to_1899=150.00, catering_dt_to_1899=167.60,   # 40% x 1899 catering booked (352.50 + 66.50 svc chg); credits DT Food Purchases (Ryan rule)
- ghc3_card_1899=214.84)   # 1899 share of Mo's Amex x2005 supplies split (expense already @ 1899) -> IC AP-GHC6
-PAYROLL=[ # Payroll Detail rows 42-43 (10/9, 10/23)
- ('1009','10/9/26', dict(L3=5017.73,L5=5165.21,L6=2569.19,L7=896.00,Comm=2729.82,CommDrv=300,SRP=1020.70,SRPDrv=180,Mgmt=6983.76,
-   Tips=6167.69,TL3=844.04,TL5=975.63,TL6=432.20,TL7=126.03,TComm=120,TSRP=122.48,MgmtRes=-35.66,HC=418.97,C1899=4033.83,
-   SPLIT={'L3':{'admin':241.98,'training':0.0},'L5':{'admin':542.64,'training':0.0},'L6':{'admin':336.46,'training':0.0},'L7':{'admin':0.0,'training':0.0}})),   # labor_split.py 2026-09-20 2026-10-03
- ('1023','10/23/26', dict(L3=4902.57,L5=5472.96,L6=2700.22,L7=737.22,Comm=2589.83,CommDrv=300,SRP=1086.75,SRPDrv=180,Mgmt=5279.64,
-   Tips=6185.99,TL3=833.70,TL5=1019.30,TL6=432.93,TL7=113.94,TComm=120,TSRP=130.41,MgmtRes=-250.59,HC=418.97,C1899=4040.70,
-   SPLIT={'L3':{'admin':0.0,'training':0.0},'L5':{'admin':357.64,'training':0.0},'L6':{'admin':139.03,'training':36.38},'L7':{'admin':0.0,'training':0.0}})),   # labor_split.py 2026-10-04 2026-10-17
+ linen_dt_to_1899=150.00, catering_dt_to_1899=129.60,   # 40% x 1899 catering net (554.00 - 230.00 returns)
+ ghc3_card_1899=85.63)   # 1899 share of Mo's Amex x2005 supplies split after the NMWA/1899 flip (58.80+22.13+13.77+10.00-19.07)
+PAYROLL=[ # Payroll Detail rows 44-45 (11/6, 11/20)
+ ('1106','11/6/26', dict(L3=5185.83,L5=6004.04,L6=2699.68,L7=1219.00,Comm=2634.92,CommDrv=300,SRP=1037.46,SRPDrv=180,Mgmt=4714.24,
+   Tips=6831.40,TL3=907.31,TL5=1101.67,TL6=452.55,TL7=171.25,TComm=120,TSRP=124.50,MgmtRes=-342.58,HC=418.97,C1899=4223.84,
+   SPLIT={'L3':{'admin':375.81,'training':0.0},'L5':{'admin':456.52,'training':162.92},'L6':{'admin':242.10,'training':0.0},'L7':{'admin':0.0,'training':0.0}})),   # labor_split.py 2026-10-18 2026-10-31
+ ('1120','11/20/26', dict(L3=4741.34,L5=6061.13,L6=2628.95,L7=778.11,Comm=2539.09,CommDrv=300,SRP=1091.26,SRPDrv=180,Mgmt=4496.63,
+   Tips=6922.73,TL3=848.62,TL5=1108.40,TL6=439.13,TL7=139.73,TComm=120,TSRP=130.95,MgmtRes=-344.51,HC=418.97,C1899=4098.51,
+   SPLIT={'L3':{'admin':503.74,'training':0.0},'L5':{'admin':848.37,'training':0.0},'L6':{'admin':144.69,'training':0.0},'L7':{'admin':0.0,'training':0.0}})),   # labor_split.py 2026-11-01 2026-11-14
 ]
-ACCR=dict(L3=5185.83,L5=6004.04,L6=2699.68,L7=1219.00,Comm=2634.92,CommDrv=300,SRP=1037.46,SRPDrv=180,Mgmt=4714.24,   # ACTUAL 11/6 payroll (10/18-10/31, all October) = Payroll Detail row 44
- TL3=907.31,TL5=1101.67,TL6=452.55,TL7=171.25,TComm=120,TSRP=124.50,MgmtRes=-342.58)
-NN_COGS=360.85   # NMWA event food cost per Ryan (Oct)
-RECUR=dict(mgmt_fee=5000.00, nmwa_fee=5041.00, srp_green_coffee=4590.87,   # SRP - MONTHLY INVENTORY 2026 -> NOVEMBER 2026 tab (27,724.64 + 7,052.17 purchases - 30,185.94)
+# ACCR = 12/4 check (11/15-11/28, Payroll Detail row 46; ADP figures from the 12/4 preview) + 11/29-11/30 by work date
+# (Square timecards 11/29-30: DT 563.49, Studio 1,121.99, 1899 364.49, NMWA 129.27; card tips = month report less store 11/1-28;
+#  k from the 12/4 check). Two-day add: DT 427.45, Studio 1,056.23, 1899 296.27, NMWA 109.50. Comm/SRP/Mgmt = the check.
+ACCR=dict(L3=4125.73,L5=5010.29,L6=2451.19,L7=1314.21,Comm=2064.75,CommDrv=300,SRP=1103.17,SRPDrv=180,Mgmt=6736.52,
+ TL3=715.45,TL5=928.61,TL6=401.00,TL7=187.06,TComm=120,TSRP=132.38,MgmtRes=-29.46)
+NN_COGS=0   # no Commissary food cost for the NMWA event this month; direct event purchases are already in 50170 @ NMWA
+RECUR=dict(mgmt_fee=5000.00, nmwa_fee=5041.00, srp_green_coffee=11709.85,   # SRP - MONTHLY INVENTORY 2026 -> DECEMBER 2026 tab implied Nov cost; 2,685.74 of it moves to rent (SRP-SmallPlanes)
  dt_rent=2112.09, srp_rent=1900.00,
- st_rent=dict(core=6773.19, linen=191.60, repairs=-1000.00, total_due=5865.29, general_supplies=99.50, freeze_dried=0.0))   # Studio Rent Sheet col Oct 2026: Net Sales 53,123.09; oven repair credit -1,000
+ st_rent=dict(core=5624.02, linen=191.60, repairs=-100.00, total_due=5675.62, general_supplies=0.0, freeze_dried=40.00))   # Studio Rent Sheet col AA: Net Sales 44,109.95
+# --- November extras (v2.10/v2.6 rules) ---
+CAT_COGS={  # loc: (catering net sales, already in 50170, food purchases, coffee purchases)  target 35%
+ 'GHC3 - Downtown':(2481.60, 0.0, 4591.72, 6098.62),   # 2,370 + 141.60 svc - 30 disc
+ 'GHC5 - Studio':(94.00, 0.0, 5977.99, 8600.88),
+ 'NMWA':(8524.43, 1723.66, 396.99, 1497.96)}             # 287.50 - 9.17 + 8,246.10; booked 733.19 catering + 990.47 alcohol
+INV={  # closing - opening by bucket (inventory_nov26.py)
+ 'DT':('GHC3 - Downtown',-524.24,-26.74),'Studio':('GHC5 - Studio',3892.32,451.86),'1899':('GHC6 - 1899',-38.63,-109.44),
+ 'NMWA':('NMWA',640.02,267.72),'Comm':('Commissary',120.22,821.68)}
+SMALL_PLANES=2685.74   # green coffee transferred to Small Planes in Nov, credited against SRP rent (Ryan 12/1)
 ### ================= END CONFIG =================
 
 def money(s):
@@ -220,7 +237,7 @@ def recurring(R):
     stl=[['Occupancy:Rent',st['core'],0,'Rent Amount','','GHC5 - Studio']]
     if st['linen']: stl.append(['Operating Expenses:Operating Supplies:Linen and Uniforms',st['linen'],0,'Linen Share','','GHC5 - Studio'])
     if st['repairs']>=0: stl.append(['Operating Expenses:Repairs & Maintenance',st['repairs'],0,'Misc Repairs / Etc','','GHC5 - Studio'])
-    else: stl.append(['Operating Expenses:Repairs & Maintenance',0,-st['repairs'],'Oven repair credit','','GHC5 - Studio'])
+    else: stl.append(['Operating Expenses:Repairs & Maintenance',0,-st['repairs'],'Other credit (Studio Rent sheet)','','GHC5 - Studio'])
     stl.append(['Rent Liability',0,st['total_due'],'Rent Payment','','GHC5 - Studio'])
     if st['freeze_dried']: stl.append(['Cost of Goods Sold:Core Location COGS:Location Coffee COGS:Coffee Purchases',0,st['freeze_dried'],'Coffee Concentrate','','GHC5 - Studio'])   # 50110, not the 50100 parent (fixed Sept 2026)
     if st['general_supplies']: stl.append(['Operating Expenses:Operating Supplies:General Supplies',0,st['general_supplies'],'Dry Goods Share','','GHC5 - Studio'])
@@ -250,8 +267,28 @@ for jn,dt,lines in recurring(RECUR):
 if RECUR.get('srp_green_coffee') is None: pending.append('SRP-GreenCoffee')
 if RECUR.get('st_rent') is None: pending.append('ST-Rent')
 CATCOGS='Cost of Goods Sold:Core Location COGS:Location Catering and Event COGS'
-if NN_COGS: JEs.append((f'NN-COGS-Trans-{MON}',EOM,[[CATCOGS,NN_COGS,0,'NMWA event food cost (Oct, per Ryan)','','NMWA'],[FOODP,0,NN_COGS,'NMWA event food cost (billed to DT)','','GHC3 - Downtown']],'NN COGS Trans JE'))
+if NN_COGS: JEs.append((f'NN-COGS-Trans-{MON}',EOM,[[CATCOGS,NN_COGS,0,'NMWA event food cost','','NMWA'],[FOODP,0,NN_COGS,'NMWA event food cost (billed to DT)','','GHC3 - Downtown']],'NN COGS Trans JE'))
 else: print('  ! NN-COGS-Trans not included (Commissary food cost for NMWA events pending) - import separately')
+# ---- November 2026 extras ----
+_cl=[]
+for loc,(sales,booked,fp,cp) in CAT_COGS.items():
+    rem=round(sales*0.35-booked,2)
+    if rem<=0: continue
+    f=round(rem*fp/(fp+cp),2); c=round(rem-f,2)
+    _cl+= [[CATCOGS,rem,0,f'Catering COGS 35% of {sales:,.2f} less {booked:,.2f} booked','',loc],[FOODP,0,f,'Catering COGS from food purchases','',loc],[COFP,0,c,'Catering COGS from coffee purchases','',loc]]
+JEs.append((f'CatCOGS-{MON}',EOM,_cl,'CatCOGS JE'))
+COFINV='Beverages:Coffee Inventory'; FOODINV='Food Inventory'
+for tag,(loc,cc,fc) in INV.items():
+    comm=(loc=='Commissary')
+    cofx='Cost of Goods Sold:Commissary COGS:Commissary Coffee Purchases' if comm else COFP
+    foodx='Cost of Goods Sold:Commissary COGS:Commissary Food Purchases' if comm else FOODP
+    L=[]
+    for inv,exp,v,lab in ((COFINV,cofx,cc,'coffee'),(FOODINV,foodx,fc,'food')):
+        if v>0: L+=[[inv,v,0,f'Nov inventory change, {lab} (count up)','',loc],[exp,0,v,f'Nov inventory change, {lab}','',loc]]
+        elif v<0: L+=[[exp,-v,0,f'Nov inventory change, {lab}','',loc],[inv,0,-v,f'Nov inventory change, {lab} (count down)','',loc]]
+    JEs.append((f'Inv-{tag}-{MON}',EOM,L,f'Inv {tag} JE'))
+JEs.append((f'SRP-SmallPlanes-{MON}',EOM,[['Rent Liability',SMALL_PLANES,0,'Green coffee transferred to Small Planes, credited against rent','','SRP'],
+    ['Cost of Goods Sold:Roasting COGS:Green Coffee COGS',0,SMALL_PLANES,'Green coffee transferred to Small Planes (Las Esmeraldas 1 bag, Kebena 2 bags, Danilo Perez 10 lb)','','SRP']],'SRP SmallPlanes JE'))
 for jn,_,_,_ in JEs: assert len(jn)<=21, f"JournalNo {jn} is {len(jn)} chars; QBO limit is 21"
 print("JE BALANCE CHECK"); ok=True
 for jn,dt,lines,_ in JEs:
