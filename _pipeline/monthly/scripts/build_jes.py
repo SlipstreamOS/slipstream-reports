@@ -56,7 +56,7 @@ PAYROLL=[ # Payroll Detail rows 44-45 (11/6, 11/20)
 ACCR=dict(L3=4125.73,L5=5010.29,L6=2451.19,L7=1314.21,Comm=2064.75,CommDrv=300,SRP=1103.17,SRPDrv=180,Mgmt=6736.52,
  TL3=715.45,TL5=928.61,TL6=401.00,TL7=187.06,TComm=120,TSRP=132.38,MgmtRes=-29.46)
 NN_COGS=0   # no Commissary food cost for the NMWA event this month; direct event purchases are already in 50170 @ NMWA
-RECUR=dict(mgmt_fee=5000.00, nmwa_fee=5041.00, srp_green_coffee=11709.85,   # SRP - MONTHLY INVENTORY 2026 -> DECEMBER 2026 tab implied Nov cost; 2,685.74 of it moves to rent (SRP-SmallPlanes)
+RECUR=dict(mgmt_fee=5000.00, nmwa_fee=5041.00, srp_green_coffee=7118.98,   # SRP sheet: Oct 31 inventory 30,185.94 (NOVEMBER tab) + 0 Nov purchases - Nov 30 inventory 23,066.96 (DECEMBER tab). The DECEMBER tab formula still shows 11,709.85 from stale inputs (27,724.64 + 7,052.17). 2,685.74 of it moves to rent (SRP-SmallPlanes)
  dt_rent=2112.09, srp_rent=1900.00,
  st_rent=dict(core=5624.02, linen=191.60, repairs=-100.00, total_due=5675.62, general_supplies=0.0, freeze_dried=40.00))   # Studio Rent Sheet col AA: Net Sales 44,109.95
 # --- November extras (v2.10/v2.6 rules) ---
