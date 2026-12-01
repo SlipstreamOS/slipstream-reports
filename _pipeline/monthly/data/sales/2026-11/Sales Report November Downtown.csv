@@ -1,0 +1,96 @@
+Key Stats
+Filtered By Location: Downtown
+Sales,3794
+Avg. Gross Sale,$9.63
+Gross Sales,"$36,548.30"
+Total Collected,"$42,740.30"
+
+Sales Summary
+Filtered By Location: Downtown
+Sales
+Gross Sales,"$36,548.30"
+Items,"$36,406.70"
+Service Charges,$141.60
+Returns,-$35.00
+Discounts & Comps,"-$1,637.10"
+Net Sales,"$34,876.20"
+Gift Card Sales,$274.88
+Tax,"$3,369.85"
+Tip,"$4,219.37"
+Refunds by Amount,$0.00
+Total,"$42,740.30"
+
+Payments
+Total Collected,"$42,740.30"
+Cash,$229.76
+Card,"$40,776.50"
+Check,"$1,232.00"
+Other,$10.00
+Gift Card,$492.04
+Fees,"-$1,232.27"
+Net Total,"$41,508.03"
+
+Category Sales
+Filtered By Location: Downtown
+Category Rollup,Items Sold,Gross Sales,Items Refunded,Refunds,Discounts & Comps,Net Sales,Taxes
+Catering and Events,70,"$2,370.00",0,$0.00,-$30.00,"$2,340.00",$197.10
+Coffee,4079,"$21,487.00",-3,-$18.00,-$553.13,"$20,915.87","$2,070.95"
+Food,1359,"$10,697.50",-2,-$17.00,-$674.09,"$10,006.41",$963.60
+Retail,85,"$1,513.00",0,$0.00,-$378.76,"$1,134.24",$113.43
+Other Categories,67,$339.20,0,$0.00,-$1.12,$338.08,$24.77
+
+Category Sales
+Display By Source
+Filtered By Location: Downtown
+Source,Category Rollup,Items Sold,Gross Sales,Items Refunded,Refunds,Discounts & Comps,Net Sales,Taxes
+Point of Sale,Food,9,$110.50,0,$0.00,-$110.50,$0.00,$0.00
+Point of Sale,Retail,6,$220.50,0,$0.00,-$26.15,$194.35,$19.44
+Register,Catering and Events,12,$382.00,0,$0.00,$0.00,$382.00,$38.20
+Register,Coffee,3897,"$20,428.25",-3,-$18.00,-$530.48,"$19,879.77","$1,987.89"
+Register,Food,1223,"$9,252.00",-2,-$17.00,-$535.19,"$8,699.81",$869.99
+Register,Retail,79,"$1,292.50",0,$0.00,-$352.61,$939.89,$93.99
+Register,Other Categories,66,$259.20,0,$0.00,-$1.12,$258.08,$16.77
+Mobile Order,Coffee,37,$205.50,0,$0.00,$0.00,$205.50,$0.00
+Mobile Order,Food,24,$244.00,0,$0.00,-$26.50,$217.50,$0.00
+Square Online,Coffee,145,$853.25,0,$0.00,-$22.65,$830.60,$83.06
+Square Online,Food,85,$938.00,0,$0.00,-$1.90,$936.10,$93.61
+Invoices,Catering and Events,58,"$1,988.00",0,$0.00,-$30.00,"$1,958.00",$158.90
+Invoices,Food,18,$153.00,0,$0.00,$0.00,$153.00,$0.00
+Invoices,Other Categories,1,$80.00,0,$0.00,$0.00,$80.00,$8.00
+
+Category Sales
+Display By Dining Option
+Filtered By Location: Downtown
+Dining Option,Category,Items Sold,Gross Sales,Items Refunded,Refunds,Discounts & Comps,Net Sales,Taxes
+No Dining Option,Uncategorized,1,$80.00,0,$0.00,$0.00,$80.00,$8.00
+No Dining Option,All-Day Food,134,"$1,551.50",-2,-$17.00,-$65.90,"$1,468.60",$113.66
+No Dining Option,Catering and Event,58,"$1,988.00",0,$0.00,-$30.00,"$1,958.00",$158.90
+No Dining Option,Espresso and Specialty,253,"$1,454.50",-3,-$18.00,-$29.90,"$1,406.60",$125.19
+No Dining Option,Filter Coffee,54,$292.50,0,$0.00,$0.00,$292.50,$24.19
+No Dining Option,Pastry,30,$149.50,0,$0.00,-$5.00,$144.50,$10.60
+No Dining Option,Tea and Other Drinks,13,$63.50,0,$0.00,$0.00,$63.50,$6.35
+For Here,All-Day Food,9,$112.50,0,$0.00,$0.00,$112.50,$11.25
+For Here,Espresso and Specialty,69,$329.50,0,$0.00,-$1.05,$328.45,$32.88
+For Here,Filter Coffee,3,$17.50,0,$0.00,$0.00,$17.50,$1.74
+For Here,Pastry,9,$44.50,0,$0.00,-$0.83,$43.67,$4.37
+For Here,Tea and Other Drinks,2,$7.00,0,$0.00,$0.00,$7.00,$0.70
+Pick Up,All-Day Food,8,$91.00,0,$0.00,-$91.00,$0.00,$0.00
+Pick Up,Retail,1,$19.50,0,$0.00,-$1.95,$17.55,$1.76
+To Go,Uncategorized,50,$172.20,0,$0.00,-$0.52,$171.68,$8.12
+To Go,All-Day Food,547,"$5,684.00",0,$0.00,-$178.82,"$5,505.18",$550.54
+To Go,Catering and Event,12,$382.00,0,$0.00,$0.00,$382.00,$38.20
+To Go,Coffee Drinks,12,$72.00,0,$0.00,-$0.60,$71.40,$7.14
+To Go,Espresso and Specialty,2256,"$12,314.25",0,$0.00,-$390.69,"$11,923.56","$1,192.01"
+To Go,Filter Coffee,1085,"$5,427.75",0,$0.00,-$127.14,"$5,300.61",$530.27
+To Go,Grab and Go,4,$15.00,0,$0.00,$0.00,$15.00,$1.51
+To Go,Pastry,621,"$3,058.50",0,$0.00,-$332.54,"$2,725.96",$272.58
+To Go,Retail,84,"$1,493.50",0,$0.00,-$376.81,"$1,116.69",$111.67
+To Go,Sides,1,$6.00,0,$0.00,$0.00,$6.00,$0.60
+To Go,Tea and Other Drinks,344,"$1,580.50",0,$0.00,-$4.35,"$1,576.15",$157.62
+
+Invoice Payments by Tender
+Filtered By Location: Downtown
+Tender,Payments,Refunds,Amount
+Card,4,0,"$1,267.50"
+Check,2,0,"$1,232.00"
+Total,6,0,"$2,499.50"

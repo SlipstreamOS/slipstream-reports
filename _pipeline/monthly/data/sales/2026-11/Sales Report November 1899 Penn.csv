@@ -1,0 +1,78 @@
+Key Stats
+Filtered By Location: 1899 Penn
+Sales,2258
+Avg. Gross Sale,$7.73
+Gross Sales,"$17,449.45"
+Total Collected,"$20,633.21"
+
+Sales Summary
+Filtered By Location: 1899 Penn
+Sales
+Gross Sales,"$17,449.45"
+Items,"$17,449.45"
+Service Charges,$0.00
+Returns,-$276.00
+Discounts & Comps,-$448.32
+Net Sales,"$16,725.13"
+Gift Card Sales,$331.89
+Tax,"$1,647.21"
+Tip,"$1,931.61"
+Refunds by Amount,-$2.63
+Total,"$20,633.21"
+
+Payments
+Total Collected,"$20,633.21"
+Cash,$161.96
+Card,"$20,409.29"
+Other,$0.00
+Gift Card,$61.96
+Fees,-$638.63
+Net Total,"$19,994.58"
+
+Category Sales
+Filtered By Location: 1899 Penn
+Category Rollup,Items Sold,Gross Sales,Items Refunded,Refunds,Discounts & Comps,Net Sales,Taxes
+Catering and Events,37,$554.00,-16,-$230.00,$0.00,$324.00,$9.40
+Coffee,2781,"$14,041.25",-6,-$30.50,-$284.88,"$13,725.87","$1,372.30"
+Food,354,"$1,978.25",0,$0.00,-$68.68,"$1,909.57",$188.94
+Retail,40,$797.45,-1,-$15.50,-$88.76,$693.19,$69.32
+Other Categories,13,$78.50,0,$0.00,-$6.00,$72.50,$7.25
+
+Category Sales
+Display By Source
+Filtered By Location: 1899 Penn
+Source,Category Rollup,Items Sold,Gross Sales,Items Refunded,Refunds,Discounts & Comps,Net Sales,Taxes
+Register,Catering and Events,37,$554.00,-16,-$230.00,$0.00,$324.00,$9.40
+Register,Coffee,2779,"$14,030.25",-6,-$30.50,-$284.88,"$13,714.87","$1,371.20"
+Register,Food,353,"$1,972.75",0,$0.00,-$68.68,"$1,904.07",$188.39
+Register,Retail,40,$797.45,-1,-$15.50,-$88.76,$693.19,$69.32
+Register,Other Categories,13,$78.50,0,$0.00,-$6.00,$72.50,$7.25
+Square Online,Coffee,2,$11.00,0,$0.00,$0.00,$11.00,$1.10
+Square Online,Food,1,$5.50,0,$0.00,$0.00,$5.50,$0.55
+
+Category Sales
+Display By Dining Option
+Filtered By Location: 1899 Penn
+Dining Option,Category,Items Sold,Gross Sales,Items Refunded,Refunds,Discounts & Comps,Net Sales,Taxes
+No Dining Option,Catering and Event,0,$0.00,-16,-$230.00,$23.00,-$207.00,-$20.70
+No Dining Option,Espresso and Specialty,2,$11.00,-1,-$5.50,$0.00,$5.50,$0.55
+No Dining Option,Filter Coffee,0,$0.00,-1,-$5.00,$0.00,-$5.00,-$0.50
+No Dining Option,Pastry,1,$5.50,0,$0.00,$0.00,$5.50,$0.55
+No Dining Option,Retail,0,$0.00,-1,-$15.50,$8.55,-$6.95,-$0.70
+No Dining Option,Tea and Other Drinks,0,$0.00,-4,-$20.00,$5.00,-$15.00,-$1.50
+For Here,All-Day Food,47,$382.75,0,$0.00,-$0.37,$382.38,$36.23
+For Here,Catering and Event,21,$324.00,0,$0.00,$0.00,$324.00,$9.40
+For Here,Coffee Drinks,3,$18.50,0,$0.00,$0.00,$18.50,$1.85
+For Here,Espresso and Specialty,1080,"$5,360.25",0,$0.00,-$124.01,"$5,236.24",$523.66
+For Here,Filter Coffee,262,"$1,249.00",0,$0.00,-$32.41,"$1,216.59",$121.72
+For Here,Pastry,196,$985.00,0,$0.00,-$48.48,$936.52,$93.64
+For Here,Retail,34,$687.95,0,$0.00,-$86.81,$601.14,$60.12
+For Here,Tea and Other Drinks,155,$661.50,0,$0.00,-$0.95,$660.55,$66.05
+To Go,All-Day Food,19,$144.00,0,$0.00,$0.00,$144.00,$14.40
+To Go,Catering and Event,16,$230.00,0,$0.00,-$23.00,$207.00,$20.70
+To Go,Coffee Drinks,10,$60.00,0,$0.00,-$6.00,$54.00,$5.40
+To Go,Espresso and Specialty,1115,"$5,899.25",0,$0.00,-$120.75,"$5,778.50",$577.50
+To Go,Filter Coffee,125,$667.25,0,$0.00,-$6.76,$660.49,$66.02
+To Go,Pastry,91,$461.00,0,$0.00,-$19.83,$441.17,$44.12
+To Go,Retail,6,$109.50,0,$0.00,-$10.50,$99.00,$9.90
+To Go,Tea and Other Drinks,42,$193.00,0,$0.00,-$5.00,$188.00,$18.80
