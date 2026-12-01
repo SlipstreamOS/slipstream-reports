@@ -23,3 +23,8 @@ Carried from the November 2026 close (Dec 1, 2026).
 - Downtown BID $3,000 deposit (11/19) sits in Cash on hand. $1,500 (Macy's 11/21, invoice 001411) was recognized in November by `DT-Macys-Nov26`, with balancing entry `DT-MacysRev-Dec26` dated 12/1 already in the November import. Build the December Downtown Sales JE as normal with the full $3,000 check tender: the balancing entry leaves December with its own $1,500 (12/5 Frosted at Franklin Park) and clears Cash on hand. Do not add another adjustment.
 - Downtown to NMWA food transfers were not invoiced in November (Ryan: will do better in December). Check Downtown invoices to the other cafes in Square and book them with the transfers.
 - Tea is held at the Oct 31 quantity in the November valuation (HOLD_TEA in inventory_nov26.py). Song Tea's last purchase was 7/27/26. Get real bag sizes before valuing the December count.
+
+## JE posting (changed at the November close)
+- Ryan (12/1): Claude posts the month's JEs directly in QuickBooks through the QuickBooks Labs connector. He no longer imports the CSV.
+- November: all 26 JEs posted 12/1 as JournalEntry ids 10659 to 10684, DocNumber = JournalNo, each total checked against the build. Payloads saved in `November Sales JEs/je_payloads_posted_nov26.json`. The CSV stays in the repo as the record; do not import it.
+- Method: build the CSV as usual, map account names to ids and locations to ids, search first so nothing is posted twice, post one JournalEntry per JournalNo, check each returned total.
