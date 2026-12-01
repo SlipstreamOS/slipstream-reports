@@ -63,7 +63,7 @@ RECUR=dict(mgmt_fee=5000.00, nmwa_fee=5041.00, srp_green_coffee=11709.85,   # SR
 CAT_COGS={  # loc: (catering net sales, already in 50170, food purchases, coffee purchases)  target 35%
  'GHC3 - Downtown':(2481.60, 0.0, 4591.72, 6098.62),   # 2,370 + 141.60 svc - 30 disc
  'GHC5 - Studio':(94.00, 0.0, 5977.99, 8600.88),
- 'NMWA':(8524.43, 1723.66, 396.99, 1497.96)}             # 287.50 - 9.17 + 8,246.10; booked 733.19 catering + 990.47 alcohol
+}   # NMWA left out: the 1,723.66 already in 50170 (733.19 catering + 990.47 alcohol) is all of its event cost (Ryan 12/1)
 INV={  # closing - opening by bucket (inventory_nov26.py)
  'DT':('GHC3 - Downtown',-524.24,-26.74),'Studio':('GHC5 - Studio',3892.32,451.86),'1899':('GHC6 - 1899',-38.63,-109.44),
  'NMWA':('NMWA',640.02,267.72),'Comm':('Commissary',120.22,821.68)}
