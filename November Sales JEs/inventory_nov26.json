@@ -1,34 +1,34 @@
 {
  "Downtown": {
-  "coffee_close": 3772.34,
+  "coffee_close": 3559.8,
   "food_close": 962.37,
   "coffee_open": 4296.58,
   "food_open": 989.11,
-  "coffee_chg": -524.24,
+  "coffee_chg": -736.78,
   "food_chg": -26.74
  },
  "Studio": {
-  "coffee_close": 5462.73,
+  "coffee_close": 3234.96,
   "food_close": 1647.88,
   "coffee_open": 1570.41,
   "food_open": 1196.02,
-  "coffee_chg": 3892.32,
+  "coffee_chg": 1664.55,
   "food_chg": 451.86
  },
  "1899 Penn": {
-  "coffee_close": 2191.61,
+  "coffee_close": 2166.91,
   "food_close": 197.27,
   "coffee_open": 2230.24,
   "food_open": 306.71,
-  "coffee_chg": -38.63,
+  "coffee_chg": -63.33,
   "food_chg": -109.44
  },
  "NMWA": {
-  "coffee_close": 2429.26,
+  "coffee_close": 1923.47,
   "food_close": 488.53,
   "coffee_open": 1789.24,
   "food_open": 220.81,
-  "coffee_chg": 640.02,
+  "coffee_chg": 134.23,
   "food_chg": 267.72
  },
  "Commissary": {

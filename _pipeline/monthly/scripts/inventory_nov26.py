@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """November 2026 month-end inventory valuation (counts from the Slipstream inventory app, Supabase, all accepted 12/1).
-Writes `November Sales JEs/November Inventory Counts v1.xlsx` and `inventory_nov26.json`.
+Writes `November Sales JEs/November Inventory Counts v2.xlsx` and `inventory_nov26.json`.
 Quantities are in the app's count unit, after Ryan's note fixes (12/1). Prices = last price paid, same basis as
 October v12 (SRP and Commissary transfer prices, vendor bills, cost sheets). Opening = Inv-Baseline-Oct26 (QBO JE 10357).
 Retail merchandise (mugs, hats, tumbler) is not in 12110/12150 and is left out, as in October.
@@ -187,6 +187,20 @@ C = {
 }
 OPEN = {"Downtown":(4296.58,989.11),"NMWA":(1789.24,220.81),"Commissary":(16.28,2151.27),"Studio":(1570.41,1196.02),"1899 Penn":(2230.24,306.71)}
 
+# Tea held at the Oct 31 count (Ryan review 12/1): the app's tea unit ("16 oz bag" / "8 oz bag") gives about $3,000 more tea
+# across Studio, NMWA and Downtown than October with no tea purchase in QuickBooks. Until the real bag size is confirmed,
+# tea carries its October quantity so it does not move COGS. Set HOLD_TEA = False to use the app counts.
+HOLD_TEA = True
+if HOLD_TEA:
+    _o = openpyxl.load_workbook(os.path.join(ROOT, "October Sales JEs", "October Inventory Counts v12.xlsx"))
+    for loc in ("Downtown", "Studio", "1899 Penn", "NMWA"):
+        ov = {r[1]: (r[3], r[5]) for r in _o[loc].iter_rows(min_row=5, values_only=True) if r[1]}
+        for code, nm in (("I0013", "Song Red"), ("I0014", "Snow Jasmine"), ("I0015", "Meadow"), ("I0016", "Carrot Ginger")):
+            app = C[loc].get(code); app = app[0] if isinstance(app, tuple) else app
+            q, c = ov.get(nm, (0, 0)); q = q or 0
+            if not q and app is None: continue
+            C[loc][code] = (q, f"Held at Oct 31 count ({q:g} g). App count: {app if app is not None else 0:g} bags; bag size to confirm", c, "g")
+
 BLUE = Font(color="0000FF"); BOLD = Font(bold=True); YEL = PatternFill("solid", fgColor="FFF2CC")
 wb = openpyxl.Workbook(); wb.remove(wb.active); res = {}
 for loc, items in C.items():
@@ -202,6 +216,7 @@ for loc, items in C.items():
         if isinstance(v, tuple):
             qty, note = v[0], v[1]
             if len(v) > 2: cost = v[2]
+            if len(v) > 3: unit = v[3]
         else: qty = v
         r = ws.max_row + 1
         ws.append([code, name, unit, qty, bucket, cost, f"=ROUND(D{r}*F{r},2)", note, src])
@@ -231,6 +246,6 @@ ws.append(["Total"] + [f"=SUM({c}4:{c}{n})" for c in "BCDEFGH"])
 for c in ws[n + 1]: c.font = BOLD
 ws.column_dimensions["A"].width = 14
 for c in "BCDEFGH": ws.column_dimensions[c].width = 15
-wb.save(os.path.join(OUT, "November Inventory Counts v1.xlsx"))
+wb.save(os.path.join(OUT, "November Inventory Counts v2.xlsx"))
 json.dump(res, open(os.path.join(OUT, "inventory_nov26.json"), "w"), indent=1)
 for k, v in res.items(): print(k, v)

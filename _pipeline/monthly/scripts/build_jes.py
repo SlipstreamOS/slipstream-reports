@@ -64,9 +64,8 @@ CAT_COGS={  # loc: (catering net sales, already in 50170, food purchases, coffee
  'GHC3 - Downtown':(2481.60, 0.0, 4591.72, 6098.62),   # 2,370 + 141.60 svc - 30 disc
  'GHC5 - Studio':(94.00, 0.0, 5977.99, 8600.88),
 }   # NMWA left out: the 1,723.66 already in 50170 (733.19 catering + 990.47 alcohol) is all of its event cost (Ryan 12/1)
-INV={  # closing - opening by bucket (inventory_nov26.py)
- 'DT':('GHC3 - Downtown',-524.24,-26.74),'Studio':('GHC5 - Studio',3892.32,451.86),'1899':('GHC6 - 1899',-38.63,-109.44),
- 'NMWA':('NMWA',640.02,267.72),'Comm':('Commissary',120.22,821.68)}
+INV={  # closing - opening by bucket (inventory_nov26.py; tea held at Oct 31 count)
+ 'DT':('GHC3 - Downtown',-736.78,-26.74),'Studio':('GHC5 - Studio',1664.55,451.86),'1899':('GHC6 - 1899',-63.33,-109.44),'NMWA':('NMWA',134.23,267.72),'Comm':('Commissary',120.22,821.68)}
 SMALL_PLANES=2685.74   # green coffee transferred to Small Planes in Nov, credited against SRP rent (Ryan 12/1)
 ### ================= END CONFIG =================
 
@@ -289,6 +288,13 @@ for tag,(loc,cc,fc) in INV.items():
     JEs.append((f'Inv-{tag}-{MON}',EOM,L,f'Inv {tag} JE'))
 JEs.append((f'SRP-SmallPlanes-{MON}',EOM,[['Rent Liability',SMALL_PLANES,0,'Green coffee transferred to Small Planes, credited against rent','','SRP'],
     ['Cost of Goods Sold:Roasting COGS:Green Coffee COGS',0,SMALL_PLANES,'Green coffee transferred to Small Planes (Las Esmeraldas 1 bag, Kebena 2 bags, Danilo Perez 10 lb)','','SRP']],'SRP SmallPlanes JE'))
+# Downtown invoices to other cafes (Square, unpaid internal invoices; Ryan 12/1). Nov: NMWA gng food 21.60 + birthday bev 5.33;
+# Studio birthday bev 93.01; 1899 birthday bev 53.66. Oct invoices to NMWA never booked: 78.34 + 41.04 + 64.75 = 184.13 (food).
+_dt=[[FOODP,205.73,0,'From Downtown: grab and go food (Nov 21.60, Oct 184.13)','','NMWA'],[COFP,5.33,0,'From Downtown: birthday beverage','','NMWA'],
+     [COFP,93.01,0,'From Downtown: birthday beverages','','GHC5 - Studio'],[COFP,53.66,0,'From Downtown: birthday beverages','','GHC6 - 1899'],
+     [FOODP,0,205.73,'Transfers to NMWA (invoiced in Square)','','GHC3 - Downtown'],[COFP,0,152.00,'Transfers to NMWA, Studio, 1899 (invoiced in Square)','','GHC3 - Downtown'],
+     ['Inter-company AR - GHC3',53.66,0,'1899 share','','GHC3 - Downtown'],['Inter-company AP - GHC6',0,53.66,'1899 share','','GHC6 - 1899']]
+JEs.append((f'DT-Transfers-{MON}',EOM,_dt,'DT Transfers JE'))
 for jn,_,_,_ in JEs: assert len(jn)<=21, f"JournalNo {jn} is {len(jn)} chars; QBO limit is 21"
 print("JE BALANCE CHECK"); ok=True
 for jn,dt,lines,_ in JEs:
