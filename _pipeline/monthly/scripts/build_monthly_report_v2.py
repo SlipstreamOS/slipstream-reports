@@ -30,7 +30,7 @@ DATA_DIR = os.path.join(PIPELINE_DIR, "data")
 # ------------------------------------------------------------------ config
 MONTH = "Nov"
 MONTH_LABEL = "November 2026"
-VERSION = "v1.1"
+VERSION = "v1.2"
 PREPARED = "December 1, 2026"
 MODEL_VER = "v21"
 FIN_JSON = os.path.join(DATA_DIR, "fin_2026_v21.json")
@@ -114,16 +114,17 @@ NARRATIVE = dict(
         "accrual is booked by work date from timecards, so November labor carries no accrual swing; (3) event revenue is "
         "recognized in the month of the event (Macy's, 11/21, $3,000 at Downtown); (4) October is restated slightly "
         "(total net income $21,429 to $21,252) for late entries; (5) loyalty (Section 6) now covers the full month. "
-        "v1.1 (December 2, 2026): adds November 15 to 30 to the loyalty ledger, which v1.0 held only through November 14; Section 6 and its caveat are rewritten on the full month and nothing else changed."
+        "v1.1 (December 2, 2026): adds November 15 to 30 to the loyalty ledger, which v1.0 held only through November 14; Section 6 and its caveat are rewritten on the full month. v1.2 (December 2, 2026): $367 of grab and go food "
+        "moved from Downtown to NMWA (Square invoices issued from the 1899 location by mistake); Downtown and NMWA COGS and net income updated."
     ),
     exec_para=(
         "November was a shorter, slower month that still made more money than October. Total net income across all "
         "entities was $24,659 (October restated $21,252), bringing 2026 to $157.4K. Open-cafe core sales fell 15.1% "
         "to $95.6K: Thanksgiving week took three days out of Downtown and 1899, and Studio came off its October high. "
-        "Costs came down faster than sales. Prime cost improved from 63.7% to 61.4% blended, with labor 32.5% to "
-        "31.1% and COGS 31.2% to 30.3%. Downtown did most of the repair (prime 72.9% to 65.8%) and is still the cafe "
-        "outside its band. The support entities improved by $6.4K between them: the Commissary loss narrowed to "
-        "$2.5K, SRP made $2.8K and Central cost $2.1K less. NMWA made $13.4K, again on events and fees, and its "
+        "Costs came down faster than sales. Prime cost improved from 63.7% to 61.0% blended, with labor 32.5% to "
+        "31.1% and COGS 31.2% to 29.9%. Downtown did most of the repair (prime 72.9% to 64.7%), now just inside "
+        "the 65% line. The support entities improved by $6.4K between them: the Commissary loss narrowed to "
+        "$2.5K, SRP made $2.8K and Central cost $2.1K less. NMWA made $13.0K, again on events and fees, and its "
         "walk-in business grew for the third month."
     ),
     exec_bullets=[
@@ -135,8 +136,8 @@ NARRATIVE = dict(
          "Blended labor 32.5% → 31.1%. Downtown 33.1% (target 32), Studio 28.0% (target 30), 1899 36.1% (target 35). "
          "This is the first month without the accrual catch-up that inflated October."),
         ("Downtown: better, not yet healthy.",
-         "Prime 72.9% → 65.8%. Coffee COGS fell back to 27.6% (32.6%) but food COGS rose to 38.9% (35.0%). Likely "
-         "causes are food sent to NMWA without an invoice and food bought on the card. Net income $7.8K ($6.2K)."),
+         "Prime 72.9% → 64.7%. Coffee COGS fell back to 27.6% (32.6%) and food COGS held at 35.5% (35.0%) once $367 "
+         "of grab and go food sent to NMWA was moved to NMWA's books. Net income $8.2K ($6.2K)."),
         ("Studio held its margins on lower sales.",
          "Prime 56.4% (56.9%), coffee COGS 23.0%, labor 28.0%. Net income fell to $9.8K ($13.5K) on $9.1K less core "
          "sales plus $1.0K of chemicals and $0.9K of repairs. Sales per core labor hour rose to $64."),
@@ -145,20 +146,20 @@ NARRATIVE = dict(
          "60.5% is still far above its band. Incentive fee $836; owner share $2,597."),
         ("NMWA: walk-in keeps growing.",
          "Walk-in core $3.8K → $4.9K (+29%), 39% over projection, with weekday transactions 30 → 36 a day and ticket "
-         "$8.18 → $9.25. Events $8.5K and $6.6K of management and closure fees made $13.4K net income."),
+         "$8.18 → $9.25. Events $8.5K and $6.6K of management and closure fees made $13.0K net income."),
         ("Support entities improved.",
          "Commissary ($4.6K) → ($2.5K) as labor fell $2.1K. SRP ($0.6K) → $2.8K on $12.8K of sales. Central "
          "($14.7K) → ($12.5K). Cafe Management $5.8K."),
     ],
     cav_1a=("1899 Net Income is a pass-through (owner profit share) and shows $0 at the entity level; its operating result "
             "is in Prime Margin. NMWA ratios sit on a $4.9K walk-in base next to $8.5K of events; see 1f."),
-    callout_1a=("Both halves of prime cost improved: labor 31.1% of core (32.5%) and COGS 30.3% (31.2%). November COGS is "
+    callout_1a=("Both halves of prime cost improved: labor 31.1% of core (32.5%) and COGS 29.9% (31.2%). November COGS is "
                 "the first to include the change in inventory counts, which lowered cost by about $2.7K across the cafes "
                 "and Commissary."),
     cav_1b=("November catering was $12,924 company-wide: NMWA $8,524 (museum events), Downtown $3,982 (including the "
             "$3,000 Macy's event on 11/21), 1899 $324 and Studio $94. Catering is excluded from every core ratio above."),
-    cav_1c=("Labor % fell 32.5% → 31.1% blended and COGS % 31.2% → 30.3%. Prime cost 61.4% is still in the warning "
-            "band; Studio (56.4%) is healthy, Downtown (65.8%) and 1899 (66.8%) are above 65%."),
+    cav_1c=("Labor % fell 32.5% → 31.1% blended and COGS % 31.2% → 29.9%. Prime cost 61.0% is still in the warning "
+            "band; Studio (56.4%) is healthy, Downtown is at 64.7% and 1899 (66.8%) is above 65%."),
     cav_1d=("All three open cafes fell 13% to 16% on October. Thanksgiving week explains most of Downtown and 1899 "
             "(three closed days each); Studio's weekday traffic dropped from 159 to 134 transactions a day."),
     src_1e=("Source: 2026 Projections (Drive copy downloaded at this close), sales projection column. November and "
@@ -166,7 +167,7 @@ NARRATIVE = dict(
             "Section 1a."),
     cav_1e=("Downtown +$1.3K (+4.2%) and 1899 +$1.8K (+12.7%) beat projection; Studio was $0.6K under (−1.2%). NMWA "
             "walk-in was $4.9K against a $3.5K projection (+39%)."),
-    cav_1f=("NMWA made $13.4K: $8.5K of events and $6.6K of management and closure fees (booked at NMWA by convention), "
+    cav_1f=("NMWA made $13.0K: $8.5K of events and $6.6K of management and closure fees (booked at NMWA by convention), "
             "with the cafe itself growing: walk-in core $3,777 → $4,874 and weekday transactions 30 → 36 a day. Event "
             "costs booked to NMWA catering COGS ($1,724, including alcohol bought ahead for NMWA Nights) are the full "
             "event cost; no percentage is added on top."),
@@ -227,8 +228,8 @@ NARRATIVE = dict(
             "range at Downtown ($8.92) and 1899 ($7.73), and transactions per labor hour trail the range at all three."),
     actions=[
         ("Record every Downtown to NMWA transfer.",
-         "Downtown food COGS is 38.9% and NMWA's is 18.0%. Only $27 of Downtown invoices to NMWA were found for "
-         "November ($184 in October). Invoicing each transfer in Square moves the cost to the cafe that sold it.",
+         "$335 of November grab and go food for NMWA was invoiced from the 1899 location by mistake and missed at close "
+         "(now booked: Downtown food COGS 35.5%, NMWA 37.7%). Invoice every transfer in Square from Downtown.",
          "accuracy; about $500 to $1,000 / mo of Downtown food cost"),
         ("Take Friday hours out of Downtown and 1899.",
          "Friday is the weakest day at both ($933 and $608 a day) and +5.3 points heavy on labor at both. Tuesday is "
@@ -274,7 +275,7 @@ NARRATIVE = dict(
         "(Discounts) on hold.",
     ],
     watch=[
-        ("Downtown food COGS.", "38.9% in November. December will show whether invoiced transfers to NMWA bring it back toward 35%."),
+        ("Downtown food COGS.", "35.5% in November after the NMWA transfers were booked. Watch that December transfers are invoiced from Downtown."),
         ("Year-end inventory counts.", "December 31 counts close the 2026 books; unit sizes in the count app need fixing first."),
         ("December sales.", "Holiday weeks are set day by day in the projections; Downtown and 1899 lose the last two weeks of office traffic."),
         ("1899 food COGS.", "Three months above 58%; Action 4."),
@@ -285,7 +286,7 @@ NARRATIVE = dict(
             "payroll −$1.9K and no one-time items. SRP ($0.6K) → $2.8K on $12.8K of sales, with green coffee cost net of "
             "the $2,686 transferred to Small Planes. Cafe Management $5.8K."),
     cav_B=("Total net income $24,659, up $3.4K from a restated October ($21,252). Cafes contributed $31,011, of which "
-           "NMWA $13,391; support entities ($6,353). Jan to Nov total: $157,351."),
+           "NMWA $13,025; support entities ($6,353). Jan to Nov total: $157,351."),
 )
 
 
