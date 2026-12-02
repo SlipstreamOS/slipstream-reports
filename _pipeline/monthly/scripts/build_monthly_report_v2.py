@@ -30,7 +30,7 @@ DATA_DIR = os.path.join(PIPELINE_DIR, "data")
 # ------------------------------------------------------------------ config
 MONTH = "Nov"
 MONTH_LABEL = "November 2026"
-VERSION = "v1.0"
+VERSION = "v1.1"
 PREPARED = "December 1, 2026"
 MODEL_VER = "v21"
 FIN_JSON = os.path.join(DATA_DIR, "fin_2026_v21.json")
@@ -113,8 +113,8 @@ NARRATIVE = dict(
         "month-end count (tea is held at the October quantity until bag sizes are fixed in the count app); (2) the payroll "
         "accrual is booked by work date from timecards, so November labor carries no accrual swing; (3) event revenue is "
         "recognized in the month of the event (Macy's, 11/21, $3,000 at Downtown); (4) October is restated slightly "
-        "(total net income $21,429 to $21,252) for late entries; (5) loyalty (Section 6) covers November 1 to 14 only: "
-        "the loyalty pull did not run for the last two weeks and is being backfilled."
+        "(total net income $21,429 to $21,252) for late entries; (5) loyalty (Section 6) now covers the full month. "
+        "v1.1 (December 2, 2026): adds November 15 to 30 to the loyalty ledger, which v1.0 held only through November 14; Section 6 and its caveat are rewritten on the full month and nothing else changed."
     ),
     exec_para=(
         "November was a shorter, slower month that still made more money than October. Total net income across all "
@@ -200,24 +200,28 @@ NARRATIVE = dict(
     cav_4=("Send the November Square Item Sales CSVs (Downtown / Studio / 1899 / NMWA) and this section gains the full "
            "top/bottom-10 by category, pastry detail and the Filter Coffee view."),
     loyalty_bullets=[
-        ("Half-month read only.",
-         "The loyalty ledger holds November 1 to 14. Every figure in this section is for those 14 days and is not "
-         "comparable with October's full month until the backfill is done."),
-        ("Pace was slightly ahead of October.",
-         "2,267 loyalty visits in 14 days is 162 a day, against 153 a day across October. Downtown 806, Studio 1,024, "
-         "1899 437."),
-        ("1,215 members visited in the first two weeks.",
-         "311 of them were new to the ledger (Downtown 105, Studio 161, 1899 49)."),
-        ("Share of tickets is understated here.",
-         "The table divides 14 days of loyalty visits by the full month's walk-in tickets, so the 21% shown will read "
-         "close to October's 38% once the second half is loaded."),
+        ("Visits down 12%, a little less than traffic.",
+         "4,191 loyalty visits (October 4,758) from 1,697 members (1,816), while walk-in tickets fell 14%. Downtown "
+         "1,448 visits (1,642), Studio 1,908 (2,164), 1899 835 (952). Downtown and 1899 each had 19 days with loyalty "
+         "activity, against 22 and 21 in October."),
+        ("Frequency eased again.",
+         "2.47 visits per member (2.62). The 5+ visit core is 225 members (13%), down from 256 (14%), and the 8+ "
+         "group is 101 (124). Fewer trading days leave regulars fewer chances to visit."),
+        ("New members: 510.",
+         "Downtown 179, Studio 256, 1899 81, down from 663 as the ledger's history builds (members first seen in "
+         "August to October now count as repeat). Repeat members rose to 1,187 (1,153)."),
+        ("About 38% of walk-in tickets carry loyalty.",
+         "38.5% at the open cafes (October 37.6%): Downtown 39.3%, Studio 38.5%, 1899 37.3%, each up on October "
+         "(39.1%, 37.1%, 36.2%)."),
     ],
-    cav_6b=("November 1 to 14 only. Spend per visit ($8.30 / $9.00 / $7.18) again sits at each cafe's walk-in ticket, "
-            "so members do not out-spend other guests per visit; their value is frequency."),
-    cav_6c=("Built on 14 days of data, so visits per member and the annualized values are about half of a full month. "
-            "Do not use this table until the backfill is in; October's read was 2.6 visits a month."),
-    cav_6d=("Same buckets every month, but on 14 days: the 5+ visit group (79 members) will roughly triple on a full "
-            "month."),
+    cav_6b=("Spend per visit ($8.47 / $8.83 / $7.43; October $8.16 / $8.78 / $6.81) again sits at or just below each cafe's "
+            "walk-in ticket, so members do not out-spend other guests per visit; their value is frequency (2.3 to 2.5 "
+            "visits a month)."),
+    cav_6c=("Measured directly from the ledger (members who visited in the month), now on the full month. 5-yr = "
+            "annualized × 5, no retention decay. A member at today's 2.5 visits a month is worth about $1,250 over "
+            "five years (October about $1,280)."),
+    cav_6d=("Same buckets every month. The 5+ visit regulars are 13% of members (225; October 256, 14%): 1899 keeps "
+            "15% of members in that group, Studio 13% and Downtown 11%, down from 15% in October."),
     cav_7a=("Studio rose to $64 sales per core hour at $20.75 loaded cost per hour. Downtown recovered to $59 at $21.74 "
             "and 1899 is $56 at $22.03, the highest cost per hour of the three. Average ticket sits below the $9 to $12 "
             "range at Downtown ($8.92) and 1899 ($7.73), and transactions per labor hour trail the range at all three."),
@@ -265,7 +269,7 @@ NARRATIVE = dict(
         "Transactions store vs QuickBooks core sales: the store reads higher this month (Downtown +1.4%, Studio +1.1%, "
         "1899 +5.4%, NMWA +6.8%). The store counts gift card sales as net sales (a $100 eGift card on a closed Sunday "
         "at Downtown was removed from the weekend metrics) and is before some discounts; flagged for the weekly assembler.",
-        "Loyalty covers November 1 to 14 (2,452 events). Square exports since July truncate multi-item descriptions to "
+        "Loyalty covers the full month (4,530 events; November 15 to 30 were backfilled on December 2). Square exports since July truncate multi-item descriptions to "
         "the first item: attach is a calibrated proxy (3c) and Section 4 counts lead items, not units. Section 5 "
         "(Discounts) on hold.",
     ],
