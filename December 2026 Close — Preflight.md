@@ -41,3 +41,12 @@ Carried from the November 2026 close (Dec 1, 2026).
 ## Year end: raise with Ryan at the start of this close
 - **Inventory method and taxes (Ryan asked on 12/1 to be reminded).** Remind him to ask his CPA how the switch to inventory-based COGS is treated on the 2026 return: (1) whether the October 31 baseline, booked to Opening Balance Equity and already deducted when purchased, is picked up as income or handled as an accounting method change, and (2) whether the return follows the books or keeps expensing purchases.
 - Have ready for the CPA: the October 31 baseline by entity, the November change (about $2,740 lower expense across cafes and Commissary, including the $216 Downtown retail bag correction), and the December change once counts are in. Full-year P&L effect = December 31 count minus October 31 baseline.
+
+## Carried from the November reports (12/1 night)
+- **Loyalty pull gap.** The loyalty ledger stops at 11/14: the Saturday runbook in CLAUDE.md has no loyalty step, so the cloud weekly runs since then skipped it (`_pipeline/weekly/README.md` step 2b has the method). November monthly report v1.0 Section 6 is on Nov 1 to 14 only. Backfill Nov 15 to 30, rerun `analyze_loyalty.py 2026-11`, rewrite the Section 6 text in `nar_2611.txt` and issue v1.1. Ask Ryan to OK adding the loyalty step to CLAUDE.md.
+- **Model v21:** one hand correction on `QBO - Central` (L23, L26, L30, L42): $321 of Amtrak moved from unnumbered "Travel" to 61280 after the Coefficient refresh. The December refresh will carry the same values. Do not post to the unnumbered Travel account (id 20) again; use 61280 (id 12).
+- **Sales store:** Nov 29 and 30 were added from a two-day bundle (`deltas/delta_2026-11-29_2026-11-30`); the Saturday 12/5 run replaces those days. The from-tenders bundle counts gift card sales as net sales and carries no discount names, so NMWA staff and member purchases could not be split for November.
+- **Ops Metrics:** Downtown weekend set to 0 by hand (a $100 eGift card sale on Sunday 11/29).
+- **NMWA report:** waiting on November guest counts (Ryan emailed Carin 12/1), reasons for the 11/4, 11/14 and 11/25 closures, and the December event calendar for page 4.
+- **1899 report:** Ryan writes Next Steps; December projection ($12,400) looks low, see the internal review.
+- **JLL report:** November "Other" excludes an $80 invoiced item.
