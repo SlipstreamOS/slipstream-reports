@@ -28,3 +28,12 @@ Carried from the November 2026 close (Dec 1, 2026).
 - Ryan (12/1): Claude posts the month's JEs directly in QuickBooks through the QuickBooks Labs connector. He no longer imports the CSV.
 - November: all 26 JEs posted 12/1 as JournalEntry ids 10659 to 10684, DocNumber = JournalNo, each total checked against the build. Payloads saved in `November Sales JEs/je_payloads_posted_nov26.json`. The CSV stays in the repo as the record; do not import it.
 - Method: build the CSV as usual, map account names to ids and locations to ids, search first so nothing is posted twice, post one JournalEntry per JournalNo, check each returned total.
+
+## Posted after the 26 November JEs (Ryan's adjustments, 12/1 evening)
+- `Adj2-Nov26` (10685): $300 chemicals and $250 general supplies Downtown to 1899; printing and postage $299.59 from Central split evenly to Downtown, Studio, 1899. Downtown had no chemicals expense in November (it sits at Studio, $1,297.72), so Downtown chemicals now reads -$300. Flagged to Ryan.
+- `SRP-1899-Kegs-Nov26` (10686): SRP undercharged 1899 by 2 kegs of concentrate, $550. Transfers tab col AC updated (concentrate 4,430; 1899 SRP purchases 2,289).
+- `Inv-DT-Adj-Nov26` (10687): Oct 31 Downtown retail bags corrected 42 to 18 (24 x $9 = $216): DR Opening Balance Equity, CR Downtown Coffee Purchases.
+- `IncentFee-A-Nov26` (10688) and `IncentFee-B-Nov26` (10689): 1899 sales 16,722.50, NI 3,432.65, incentive fee 836.13 (5% of sales), owner share 2,596.52.
+- Ryan (12/1): Claude now calculates the incentive fee and posts both JEs every close, before the Coefficient refresh. Then give him the cash transfers.
+- Cash transfers given to Ryan: GHC6 to GHC3, $836.13 (incentive) and $4,875.33 (Inter-company AP - GHC6 balance). After he moves the cash: post `Cash move` JE DR Inter-company AP - GHC6 4,875.33 @1899 / CR Inter-company AR - GHC3 4,875.33 @Downtown, and the payroll clearing JE 8,322.35 (DR Penn 1899 Payroll Clearing @1899 / CR Inter-company AR - GHC3 @Downtown) if he wants Claude to post it.
+- To look at: Penn 1899 Payroll Clearing carries -50,834.52 (only 8,322.35 is November), and Inter-company AR - GHC3 will go negative after the cash move because the Transfers JE credits AP - GHC6 against AR - COMM and AR - SRP.
