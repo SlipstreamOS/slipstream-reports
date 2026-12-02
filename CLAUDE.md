@@ -18,6 +18,7 @@ Report rules, bands and history: `_pipeline/weekly/README.md`. Read it before wr
      `query.sort={sort_field:"CLOSED_AT"}`, `limit 500`. Follow `cursor` to the end.
    - Orders, OPEN: same but `states=["OPEN"]` and `created_at` range, `sort_field "CREATED_AT"`.
    - Labor: `labor.searchTimecards` with `query.filter.location_ids` (all four) and `query.filter.start={start_at, end_at}` over the week, `limit 200`, follow cursor.
+   - Loyalty: `loyalty.searchEvents` per cafe over the week (method and ingest in `_pipeline/weekly/README.md` step 2b). Do not skip it: the monthly report's loyalty section depends on it.
    - Filter coffee: Reporting `load` with the exact query in the docstring of `_pipeline/weekly/scripts/build_filter_mix.py`, dateRange [START, END].
    - If a method or argument shape is rejected, use `get_service_info` / `get_type_info`; do not guess.
    - Big pages spill to tool-results files. That is fine: the scripts read the session's transcripts and spilled files directly.
