@@ -158,6 +158,12 @@
    "kind": "share",
    "amount": 1398.97,
    "memo": "October profit share"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "share",
+   "amount": 2596.52,
+   "memo": "November profit share"
   }
  ]
 }

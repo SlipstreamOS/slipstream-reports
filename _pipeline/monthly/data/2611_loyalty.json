@@ -1,0 +1,133 @@
+{
+ "month": "2026-11",
+ "prior_months_in_store": 3,
+ "first_time_note": "first-time = no prior event in store",
+ "cafes": {
+  "Downtown": {
+   "visits": 806,
+   "members": 448,
+   "avg_visits_per_member": 1.8,
+   "first_time_members": 105,
+   "repeat_members": 343,
+   "first_time_visits": 130,
+   "repeat_visits": 676,
+   "buckets": {
+    "1 visit": 262,
+    "2 visits": 104,
+    "3\u20134 visits": 60,
+    "5\u20137 visits": 18,
+    "8+ visits": 4
+   },
+   "points": 46823,
+   "loyalty_spend_pretax": 6689.0,
+   "avg_spend_per_member": 14.93,
+   "avg_spend_per_visit": 8.3,
+   "redemptions": 64,
+   "walkin_tickets": 3687,
+   "loyalty_share_of_tickets": 21.9,
+   "days_with_events": 10
+  },
+  "Studio": {
+   "visits": 1024,
+   "members": 561,
+   "avg_visits_per_member": 1.83,
+   "first_time_members": 161,
+   "repeat_members": 400,
+   "first_time_visits": 182,
+   "repeat_visits": 842,
+   "buckets": {
+    "1 visit": 369,
+    "2 visits": 106,
+    "3\u20134 visits": 49,
+    "5\u20137 visits": 23,
+    "8+ visits": 14
+   },
+   "points": 64547,
+   "loyalty_spend_pretax": 9221.0,
+   "avg_spend_per_member": 16.44,
+   "avg_spend_per_visit": 9.0,
+   "redemptions": 75,
+   "walkin_tickets": 4958,
+   "loyalty_share_of_tickets": 20.7,
+   "days_with_events": 14
+  },
+  "1899": {
+   "visits": 437,
+   "members": 229,
+   "avg_visits_per_member": 1.91,
+   "first_time_members": 49,
+   "repeat_members": 180,
+   "first_time_visits": 56,
+   "repeat_visits": 381,
+   "buckets": {
+    "1 visit": 133,
+    "2 visits": 43,
+    "3\u20134 visits": 35,
+    "5\u20137 visits": 18,
+    "8+ visits": 0
+   },
+   "points": 21966,
+   "loyalty_spend_pretax": 3138.0,
+   "avg_spend_per_member": 13.7,
+   "avg_spend_per_visit": 7.18,
+   "redemptions": 37,
+   "walkin_tickets": 2236,
+   "loyalty_share_of_tickets": 19.5,
+   "days_with_events": 10
+  },
+  "NMWA": {
+   "visits": 0,
+   "members": 0,
+   "avg_visits_per_member": null,
+   "first_time_members": 0,
+   "repeat_members": 0,
+   "first_time_visits": 0,
+   "repeat_visits": 0,
+   "buckets": {
+    "1 visit": 0,
+    "2 visits": 0,
+    "3\u20134 visits": 0,
+    "5\u20137 visits": 0,
+    "8+ visits": 0
+   },
+   "points": 0,
+   "loyalty_spend_pretax": 0.0,
+   "avg_spend_per_member": null,
+   "avg_spend_per_visit": null,
+   "redemptions": 0,
+   "walkin_tickets": 563,
+   "loyalty_share_of_tickets": 0.0,
+   "days_with_events": 0
+  }
+ },
+ "open3": {
+  "visits": 2267,
+  "members": 1215,
+  "avg_visits_per_member": 1.87,
+  "first_time_members": 311,
+  "repeat_members": 904,
+  "first_time_visits": 368,
+  "repeat_visits": 1899,
+  "buckets": {
+   "1 visit": 738,
+   "2 visits": 247,
+   "3\u20134 visits": 151,
+   "5\u20137 visits": 61,
+   "8+ visits": 18
+  },
+  "points": 133336,
+  "loyalty_spend_pretax": 19048.0,
+  "avg_spend_per_member": 15.68,
+  "avg_spend_per_visit": 8.4,
+  "redemptions": 176,
+  "walkin_tickets": 10881,
+  "loyalty_share_of_tickets": 20.8,
+  "days_with_events": 14
+ },
+ "all": null,
+ "coverage": {
+  "events": 2452,
+  "min": "2026-11-01T13:06:49Z",
+  "max": "2026-11-14T20:46:30Z"
+ }
+}

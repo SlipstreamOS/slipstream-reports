@@ -1,0 +1,51 @@
+{
+ "community_days": [
+  "2026-07-05",
+  "2026-07-08",
+  "2026-08-02",
+  "2026-08-12",
+  "2026-09-06",
+  "2026-09-09",
+  "2026-10-04",
+  "2026-10-14",
+  "2026-11-01",
+  "2026-11-11"
+ ],
+ "open_from": "2026-07-09",
+ "closed_days": {
+  "2026-11-04": "Cafe closed [Ryan to confirm reason]",
+  "2026-11-14": "Cafe closed [Ryan to confirm reason]",
+  "2026-11-25": "Cafe closed [Ryan to confirm reason]",
+  "2026-11-26": "Thanksgiving"
+ },
+ "headline": "Walk-in sales of $5,206 on 569 transactions across 17 open days",
+ "notes": [
+  "Walk-in sales were up 24% on October ($4,198) and 87% on September ($2,790), on one fewer open day",
+  "Regular days averaged $248 and 27 transactions, against $203 and 25 in October",
+  "The two community days (November 1 and 11) brought $1,493 and 168 transactions, 29% of the month's walk-in sales",
+  "The average ticket rose to $9.15 from $8.18 in October",
+  "[Guest counts and conversion to be added when NMWA sends the November attendance file]"
+ ],
+ "events": [
+  "[Ryan to add how the November events went]"
+ ],
+ "asks": [
+  "[Ryan to write]"
+ ],
+ "improvements": [],
+ "show_events_page": false,
+ "segments": {
+  "2026-09": {
+   "staff_tx": 97,
+   "staff_net": 660.6,
+   "member_tx": 7,
+   "member_net": 67.95
+  },
+  "2026-10": {
+   "staff_tx": 121,
+   "staff_net": 807.03,
+   "member_tx": 15,
+   "member_net": 162.23
+  }
+ }
+}

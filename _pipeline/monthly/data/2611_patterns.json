@@ -1,0 +1,2729 @@
+{
+ "month": "2026-11",
+ "prior": "2026-10",
+ "attach_calibration": {
+  "april_multi_item_rate": 41.0,
+  "threshold": 7.75,
+  "april_rate_at_threshold": 40.9
+ },
+ "cafes": {
+  "Downtown": {
+   "txns": 3681,
+   "net": 32834.81,
+   "avg_ticket": 8.92,
+   "open_days": 20,
+   "hourly": {
+    "7": {
+     "net": 1054.89,
+     "txns": 125,
+     "share": 3.2
+    },
+    "8": {
+     "net": 4585.31,
+     "txns": 502,
+     "share": 14.0
+    },
+    "9": {
+     "net": 5622.97,
+     "txns": 616,
+     "share": 17.1
+    },
+    "10": {
+     "net": 5049.22,
+     "txns": 563,
+     "share": 15.4
+    },
+    "11": {
+     "net": 3800.34,
+     "txns": 404,
+     "share": 11.6
+    },
+    "12": {
+     "net": 3236.24,
+     "txns": 348,
+     "share": 9.9
+    },
+    "13": {
+     "net": 3749.48,
+     "txns": 421,
+     "share": 11.4
+    },
+    "14": {
+     "net": 3043.75,
+     "txns": 383,
+     "share": 9.3
+    },
+    "15": {
+     "net": 2212.71,
+     "txns": 266,
+     "share": 6.7
+    },
+    "16": {
+     "net": 379.9,
+     "txns": 52,
+     "share": 1.2
+    },
+    "18": {
+     "net": 100.0,
+     "txns": 1,
+     "share": 0.3
+    }
+   },
+   "daypart": {
+    "Early (6-8a)": {
+     "net": 1054.89,
+     "txns": 125,
+     "share": 3.2,
+     "avg_ticket": 8.44,
+     "tip_rate": 14.2,
+     "share_prior": 4.9
+    },
+    "Rush (8-10a)": {
+     "net": 10208.28,
+     "txns": 1118,
+     "share": 31.1,
+     "avg_ticket": 9.13,
+     "tip_rate": 12.8,
+     "share_prior": 35.6
+    },
+    "Mid-morning (10-12p)": {
+     "net": 8849.56,
+     "txns": 967,
+     "share": 27.0,
+     "avg_ticket": 9.15,
+     "tip_rate": 12.9,
+     "share_prior": 24.4
+    },
+    "Lunch (12-2p)": {
+     "net": 6985.72,
+     "txns": 769,
+     "share": 21.3,
+     "avg_ticket": 9.08,
+     "tip_rate": 12.4,
+     "share_prior": 21.1
+    },
+    "Afternoon (2-5p)": {
+     "net": 5636.36,
+     "txns": 701,
+     "share": 17.2,
+     "avg_ticket": 8.04,
+     "tip_rate": 12.9,
+     "share_prior": 14.0
+    },
+    "Late (5p+)": {
+     "net": 100.0,
+     "txns": 1,
+     "share": 0.3,
+     "avg_ticket": 100.0,
+     "tip_rate": 0.0,
+     "share_prior": 0.0
+    }
+   },
+   "dow": {
+    "Mon": {
+     "net": 6929.77,
+     "txns": 811,
+     "days": 5,
+     "net_per_day": 1385.95,
+     "txns_per_day": 162.2,
+     "avg_ticket": 8.54,
+     "share": 21.1,
+     "labor_hours": 100.1,
+     "labor_cost": 2305.68,
+     "labor_days": 4,
+     "labor_hours_per_day": 25.0,
+     "sales_per_labor_hour": 53.99,
+     "txns_per_labor_hour": 6.4,
+     "labor_pct_of_sales": 42.6,
+     "cost_per_hour": 23.03,
+     "labor_share": 18.9,
+     "sales_share_matched": 17.3,
+     "alignment_gap": 1.6
+    },
+    "Tue": {
+     "net": 8847.24,
+     "txns": 933,
+     "days": 4,
+     "net_per_day": 2211.81,
+     "txns_per_day": 233.2,
+     "avg_ticket": 9.48,
+     "share": 26.9,
+     "labor_hours": 129.8,
+     "labor_cost": 2781.59,
+     "labor_days": 4,
+     "labor_hours_per_day": 32.5,
+     "sales_per_labor_hour": 68.13,
+     "txns_per_labor_hour": 7.2,
+     "labor_pct_of_sales": 31.4,
+     "cost_per_hour": 21.42,
+     "labor_share": 24.5,
+     "sales_share_matched": 28.3,
+     "alignment_gap": -3.8
+    },
+    "Wed": {
+     "net": 7321.19,
+     "txns": 838,
+     "days": 4,
+     "net_per_day": 1830.3,
+     "txns_per_day": 209.5,
+     "avg_ticket": 8.74,
+     "share": 22.3,
+     "labor_hours": 106.6,
+     "labor_cost": 2300.95,
+     "labor_days": 4,
+     "labor_hours_per_day": 26.6,
+     "sales_per_labor_hour": 68.69,
+     "txns_per_labor_hour": 7.9,
+     "labor_pct_of_sales": 31.4,
+     "cost_per_hour": 21.59,
+     "labor_share": 20.1,
+     "sales_share_matched": 23.5,
+     "alignment_gap": -3.4
+    },
+    "Thu": {
+     "net": 6837.8,
+     "txns": 781,
+     "days": 3,
+     "net_per_day": 2279.27,
+     "txns_per_day": 260.3,
+     "avg_ticket": 8.76,
+     "share": 20.8,
+     "labor_hours": 113.0,
+     "labor_cost": 2448.51,
+     "labor_days": 3,
+     "labor_hours_per_day": 37.7,
+     "sales_per_labor_hour": 60.48,
+     "txns_per_labor_hour": 6.9,
+     "labor_pct_of_sales": 35.8,
+     "cost_per_hour": 21.66,
+     "labor_share": 21.3,
+     "sales_share_matched": 21.9,
+     "alignment_gap": -0.6
+    },
+    "Fri": {
+     "net": 2798.81,
+     "txns": 317,
+     "days": 3,
+     "net_per_day": 932.94,
+     "txns_per_day": 105.7,
+     "avg_ticket": 8.83,
+     "share": 8.5,
+     "labor_hours": 75.7,
+     "labor_cost": 1586.91,
+     "labor_days": 3,
+     "labor_hours_per_day": 25.2,
+     "sales_per_labor_hour": 36.98,
+     "txns_per_labor_hour": 4.2,
+     "labor_pct_of_sales": 56.7,
+     "cost_per_hour": 20.97,
+     "labor_share": 14.3,
+     "sales_share_matched": 9.0,
+     "alignment_gap": 5.3
+    },
+    "Sun": {
+     "net": 100.0,
+     "txns": 1,
+     "days": 1,
+     "net_per_day": 100.0,
+     "txns_per_day": 1.0,
+     "avg_ticket": 100.0,
+     "share": 0.3,
+     "labor_hours": 0,
+     "labor_cost": 0.0,
+     "labor_days": 0,
+     "labor_hours_per_day": null,
+     "sales_per_labor_hour": null,
+     "txns_per_labor_hour": null,
+     "labor_pct_of_sales": null,
+     "cost_per_hour": null,
+     "labor_share": 0.0,
+     "sales_share_matched": null,
+     "alignment_gap": null
+    }
+   },
+   "labor": {
+    "hours": 530.2,
+    "cost": 11528.83,
+    "days_covered": 19,
+    "open_days_in_month": 20,
+    "matched_days_net": 31211.21,
+    "matched_days_txns": 3511,
+    "admin_hours": 32.6,
+    "training_hours": 0.0,
+    "cost_per_hour": 21.74,
+    "labor_pct_of_sales": 36.9,
+    "sales_per_labor_hour": 58.86,
+    "txns_per_labor_hour": 6.6
+   },
+   "ticket_dist": {
+    "<$5": {
+     "txns": 658,
+     "share": 17.9
+    },
+    "$5-8": {
+     "txns": 1487,
+     "share": 40.4
+    },
+    "$8-10": {
+     "txns": 334,
+     "share": 9.1
+    },
+    "$10-15": {
+     "txns": 774,
+     "share": 21.0
+    },
+    "$15-25": {
+     "txns": 349,
+     "share": 9.5
+    },
+    "$25+": {
+     "txns": 79,
+     "share": 2.1
+    }
+   },
+   "median_ticket": 6.25,
+   "attach_proxy": 41.9,
+   "attach_proxy_prior": 40.3,
+   "attach_by_daypart": {
+    "Early (6-8a)": 44.0,
+    "Rush (8-10a)": 42.8,
+    "Mid-morning (10-12p)": 45.0,
+    "Lunch (12-2p)": 43.2,
+    "Afternoon (2-5p)": 34.1,
+    "Late (5p+)": 100.0
+   },
+   "dining": {
+    "DELIVERY": {
+     "txns": 7,
+     "share": 0.2,
+     "avg_ticket": 11.86
+    },
+    "IN_STORE": {
+     "txns": 50,
+     "share": 1.4,
+     "avg_ticket": 9.72
+    },
+    "PICKUP": {
+     "txns": 3620,
+     "share": 98.3,
+     "avg_ticket": 8.87
+    },
+    "UNKNOWN": {
+     "txns": 4,
+     "share": 0.1,
+     "avg_ticket": 38.75
+    }
+   },
+   "tip_rate": 12.8,
+   "tip_rate_prior": 12.6,
+   "lead_item_by_daypart": {
+    "Early (6-8a)": [
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 22
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 15
+     },
+     {
+      "item": "Latte",
+      "txns": 13
+     },
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 8
+     },
+     {
+      "item": "Slipstream Breakfast Sandwich",
+      "txns": 6
+     }
+    ],
+    "Rush (8-10a)": [
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 188
+     },
+     {
+      "item": "Latte",
+      "txns": 143
+     },
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 94
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 76
+     },
+     {
+      "item": "Nitro Iced Coffee",
+      "txns": 76
+     }
+    ],
+    "Mid-morning (10-12p)": [
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 127
+     },
+     {
+      "item": "Latte",
+      "txns": 127
+     },
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 88
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 67
+     },
+     {
+      "item": "Nitro Iced Coffee",
+      "txns": 66
+     }
+    ],
+    "Lunch (12-2p)": [
+     {
+      "item": "Latte",
+      "txns": 76
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 73
+     },
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 64
+     },
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 57
+     },
+     {
+      "item": "Nitro Iced Coffee",
+      "txns": 35
+     }
+    ],
+    "Afternoon (2-5p)": [
+     {
+      "item": "Latte",
+      "txns": 80
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 60
+     },
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 56
+     },
+     {
+      "item": "Nitro Iced Coffee",
+      "txns": 54
+     },
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 38
+     }
+    ],
+    "Late (5p+)": [
+     {
+      "item": "eGift Card",
+      "txns": 1
+     }
+    ]
+   },
+   "lead_category_by_daypart": {
+    "Afternoon (2-5p)": {
+     "coffee_bev": 82.6,
+     "food": 8.6,
+     "other": 7.7,
+     "retail_coffee": 1.1
+    },
+    "Early (6-8a)": {
+     "coffee_bev": 68.0,
+     "food": 30.4,
+     "other": 1.6,
+     "retail_coffee": 0.0
+    },
+    "Late (5p+)": {
+     "coffee_bev": 0.0,
+     "food": 0.0,
+     "other": 100.0,
+     "retail_coffee": 0.0
+    },
+    "Lunch (12-2p)": {
+     "coffee_bev": 68.9,
+     "food": 24.1,
+     "other": 6.8,
+     "retail_coffee": 0.3
+    },
+    "Mid-morning (10-12p)": {
+     "coffee_bev": 75.8,
+     "food": 17.9,
+     "other": 5.7,
+     "retail_coffee": 0.6
+    },
+    "Rush (8-10a)": {
+     "coffee_bev": 70.2,
+     "food": 23.8,
+     "other": 5.6,
+     "retail_coffee": 0.4
+    }
+   },
+   "top_lead_items": [
+    {
+     "item": "[Comfort] CRUISE CONTROL",
+     "txns": 457
+    },
+    {
+     "item": "Latte",
+     "txns": 439
+    },
+    {
+     "item": "Cappuccino",
+     "txns": 291
+    },
+    {
+     "item": "Tahitian Vanilla Latte",
+     "txns": 285
+    },
+    {
+     "item": "Nitro Iced Coffee",
+     "txns": 233
+    },
+    {
+     "item": "Americano",
+     "txns": 111
+    },
+    {
+     "item": "Filter - Daily Selection",
+     "txns": 98
+    },
+    {
+     "item": "Chai",
+     "txns": 97
+    },
+    {
+     "item": "Cortado",
+     "txns": 97
+    },
+    {
+     "item": "Magic Matcha",
+     "txns": 79
+    },
+    {
+     "item": "Sweetie Pie Latte",
+     "txns": 65
+    },
+    {
+     "item": "Slipstream Breakfast Sandwich",
+     "txns": 52
+    },
+    {
+     "item": "Snow Jasmine Tea",
+     "txns": 48
+    },
+    {
+     "item": "Espresso",
+     "txns": 43
+    },
+    {
+     "item": "Song Red Tea",
+     "txns": 43
+    }
+   ],
+   "lead_category_mix": {
+    "coffee_bev": 73.7,
+    "food": 19.6,
+    "other": 6.2,
+    "retail_coffee": 0.5
+   },
+   "prior": {
+    "txns": 4189,
+    "net": 36917.63,
+    "avg_ticket": 8.81,
+    "open_days": 22
+   }
+  },
+  "Studio": {
+   "txns": 4958,
+   "net": 47332.24,
+   "avg_ticket": 9.55,
+   "open_days": 30,
+   "hourly": {
+    "6": {
+     "net": 10.25,
+     "txns": 2,
+     "share": 0.0
+    },
+    "7": {
+     "net": 1571.98,
+     "txns": 198,
+     "share": 3.3
+    },
+    "8": {
+     "net": 4874.69,
+     "txns": 533,
+     "share": 10.3
+    },
+    "9": {
+     "net": 8154.54,
+     "txns": 811,
+     "share": 17.2
+    },
+    "10": {
+     "net": 8442.52,
+     "txns": 844,
+     "share": 17.8
+    },
+    "11": {
+     "net": 7547.29,
+     "txns": 743,
+     "share": 15.9
+    },
+    "12": {
+     "net": 7032.31,
+     "txns": 675,
+     "share": 14.9
+    },
+    "13": {
+     "net": 4910.1,
+     "txns": 561,
+     "share": 10.4
+    },
+    "14": {
+     "net": 2677.81,
+     "txns": 334,
+     "share": 5.7
+    },
+    "15": {
+     "net": 1140.7,
+     "txns": 142,
+     "share": 2.4
+    },
+    "16": {
+     "net": 855.8,
+     "txns": 98,
+     "share": 1.8
+    },
+    "17": {
+     "net": 114.25,
+     "txns": 17,
+     "share": 0.2
+    }
+   },
+   "daypart": {
+    "Early (6-8a)": {
+     "net": 1582.23,
+     "txns": 200,
+     "share": 3.3,
+     "avg_ticket": 7.91,
+     "tip_rate": 12.4,
+     "share_prior": 4.3
+    },
+    "Rush (8-10a)": {
+     "net": 13029.23,
+     "txns": 1344,
+     "share": 27.5,
+     "avg_ticket": 9.69,
+     "tip_rate": 13.0,
+     "share_prior": 30.5
+    },
+    "Mid-morning (10-12p)": {
+     "net": 15989.81,
+     "txns": 1587,
+     "share": 33.8,
+     "avg_ticket": 10.08,
+     "tip_rate": 12.0,
+     "share_prior": 32.9
+    },
+    "Lunch (12-2p)": {
+     "net": 11942.41,
+     "txns": 1236,
+     "share": 25.2,
+     "avg_ticket": 9.66,
+     "tip_rate": 11.6,
+     "share_prior": 24.2
+    },
+    "Afternoon (2-5p)": {
+     "net": 4674.31,
+     "txns": 574,
+     "share": 9.9,
+     "avg_ticket": 8.14,
+     "tip_rate": 10.9,
+     "share_prior": 8.1
+    },
+    "Late (5p+)": {
+     "net": 114.25,
+     "txns": 17,
+     "share": 0.2,
+     "avg_ticket": 6.72,
+     "tip_rate": 7.4,
+     "share_prior": 0.0
+    }
+   },
+   "dow": {
+    "Mon": {
+     "net": 4585.23,
+     "txns": 523,
+     "days": 5,
+     "net_per_day": 917.05,
+     "txns_per_day": 104.6,
+     "avg_ticket": 8.77,
+     "share": 9.7,
+     "labor_hours": 79.2,
+     "labor_cost": 1587.03,
+     "labor_days": 4,
+     "labor_hours_per_day": 19.8,
+     "sales_per_labor_hour": 44.74,
+     "txns_per_labor_hour": 5.2,
+     "labor_pct_of_sales": 44.8,
+     "cost_per_hour": 20.04,
+     "labor_share": 11.4,
+     "sales_share_matched": 7.9,
+     "alignment_gap": 3.5
+    },
+    "Tue": {
+     "net": 3826.41,
+     "txns": 439,
+     "days": 4,
+     "net_per_day": 956.6,
+     "txns_per_day": 109.8,
+     "avg_ticket": 8.72,
+     "share": 8.1,
+     "labor_hours": 78.4,
+     "labor_cost": 1691.46,
+     "labor_days": 3,
+     "labor_hours_per_day": 26.1,
+     "sales_per_labor_hour": 48.55,
+     "txns_per_labor_hour": 5.6,
+     "labor_pct_of_sales": 44.4,
+     "cost_per_hour": 21.57,
+     "labor_share": 11.3,
+     "sales_share_matched": 8.5,
+     "alignment_gap": 2.8
+    },
+    "Wed": {
+     "net": 5818.21,
+     "txns": 644,
+     "days": 4,
+     "net_per_day": 1454.55,
+     "txns_per_day": 161.0,
+     "avg_ticket": 9.03,
+     "share": 12.3,
+     "labor_hours": 95.0,
+     "labor_cost": 1976.46,
+     "labor_days": 4,
+     "labor_hours_per_day": 23.7,
+     "sales_per_labor_hour": 61.26,
+     "txns_per_labor_hour": 6.8,
+     "labor_pct_of_sales": 34.0,
+     "cost_per_hour": 20.81,
+     "labor_share": 13.7,
+     "sales_share_matched": 13.0,
+     "alignment_gap": 0.7
+    },
+    "Thu": {
+     "net": 3126.7,
+     "txns": 344,
+     "days": 4,
+     "net_per_day": 781.68,
+     "txns_per_day": 86.0,
+     "avg_ticket": 9.09,
+     "share": 6.6,
+     "labor_hours": 73.1,
+     "labor_cost": 1538.11,
+     "labor_days": 3,
+     "labor_hours_per_day": 24.4,
+     "sales_per_labor_hour": 42.65,
+     "txns_per_labor_hour": 4.7,
+     "labor_pct_of_sales": 49.3,
+     "cost_per_hour": 21.03,
+     "labor_share": 10.5,
+     "sales_share_matched": 7.0,
+     "alignment_gap": 3.5
+    },
+    "Fri": {
+     "net": 7785.76,
+     "txns": 796,
+     "days": 4,
+     "net_per_day": 1946.44,
+     "txns_per_day": 199.0,
+     "avg_ticket": 9.78,
+     "share": 16.4,
+     "labor_hours": 115.5,
+     "labor_cost": 2427.15,
+     "labor_days": 4,
+     "labor_hours_per_day": 28.9,
+     "sales_per_labor_hour": 67.43,
+     "txns_per_labor_hour": 6.9,
+     "labor_pct_of_sales": 31.2,
+     "cost_per_hour": 21.02,
+     "labor_share": 16.6,
+     "sales_share_matched": 17.4,
+     "alignment_gap": -0.8
+    },
+    "Sat": {
+     "net": 9393.38,
+     "txns": 925,
+     "days": 4,
+     "net_per_day": 2348.34,
+     "txns_per_day": 231.2,
+     "avg_ticket": 10.16,
+     "share": 19.8,
+     "labor_hours": 116.1,
+     "labor_cost": 2401.88,
+     "labor_days": 4,
+     "labor_hours_per_day": 29.0,
+     "sales_per_labor_hour": 80.92,
+     "txns_per_labor_hour": 8.0,
+     "labor_pct_of_sales": 25.6,
+     "cost_per_hour": 20.69,
+     "labor_share": 16.7,
+     "sales_share_matched": 21.0,
+     "alignment_gap": -4.3
+    },
+    "Sun": {
+     "net": 12796.55,
+     "txns": 1287,
+     "days": 5,
+     "net_per_day": 2559.31,
+     "txns_per_day": 257.4,
+     "avg_ticket": 9.94,
+     "share": 27.0,
+     "labor_hours": 138.2,
+     "labor_cost": 2809.99,
+     "labor_days": 4,
+     "labor_hours_per_day": 34.5,
+     "sales_per_labor_hour": 80.83,
+     "txns_per_labor_hour": 8.1,
+     "labor_pct_of_sales": 25.2,
+     "cost_per_hour": 20.33,
+     "labor_share": 19.9,
+     "sales_share_matched": 25.0,
+     "alignment_gap": -5.1
+    }
+   },
+   "labor": {
+    "hours": 695.5,
+    "cost": 14432.08,
+    "days_covered": 26,
+    "open_days_in_month": 30,
+    "matched_days_net": 44638.02,
+    "matched_days_txns": 4680,
+    "admin_hours": 41.2,
+    "training_hours": 0.0,
+    "cost_per_hour": 20.75,
+    "labor_pct_of_sales": 32.3,
+    "sales_per_labor_hour": 64.18,
+    "txns_per_labor_hour": 6.7
+   },
+   "ticket_dist": {
+    "<$5": {
+     "txns": 877,
+     "share": 17.7
+    },
+    "$5-8": {
+     "txns": 1940,
+     "share": 39.1
+    },
+    "$8-10": {
+     "txns": 393,
+     "share": 7.9
+    },
+    "$10-15": {
+     "txns": 950,
+     "share": 19.2
+    },
+    "$15-25": {
+     "txns": 607,
+     "share": 12.2
+    },
+    "$25+": {
+     "txns": 191,
+     "share": 3.9
+    }
+   },
+   "median_ticket": 6.5,
+   "attach_proxy": 43.2,
+   "attach_proxy_prior": 43.8,
+   "attach_by_daypart": {
+    "Early (6-8a)": 28.5,
+    "Rush (8-10a)": 46.1,
+    "Mid-morning (10-12p)": 46.9,
+    "Lunch (12-2p)": 42.5,
+    "Afternoon (2-5p)": 33.4,
+    "Late (5p+)": 23.5
+   },
+   "dining": {
+    "IN_STORE": {
+     "txns": 2167,
+     "share": 43.7,
+     "avg_ticket": 9.99
+    },
+    "PICKUP": {
+     "txns": 2791,
+     "share": 56.3,
+     "avg_ticket": 9.2
+    }
+   },
+   "tip_rate": 12.1,
+   "tip_rate_prior": 12.4,
+   "lead_item_by_daypart": {
+    "Early (6-8a)": [
+     {
+      "item": "Cappuccino",
+      "txns": 32
+     },
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 28
+     },
+     {
+      "item": "Latte",
+      "txns": 27
+     },
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 21
+     },
+     {
+      "item": "Filter - Daily Selection",
+      "txns": 12
+     }
+    ],
+    "Rush (8-10a)": [
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 156
+     },
+     {
+      "item": "Latte",
+      "txns": 147
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 136
+     },
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 124
+     },
+     {
+      "item": "Americano",
+      "txns": 49
+     }
+    ],
+    "Mid-morning (10-12p)": [
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 181
+     },
+     {
+      "item": "Latte",
+      "txns": 148
+     },
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 129
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 117
+     },
+     {
+      "item": "Nitro Iced Coffee",
+      "txns": 79
+     }
+    ],
+    "Lunch (12-2p)": [
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 135
+     },
+     {
+      "item": "Nitro Iced Coffee",
+      "txns": 92
+     },
+     {
+      "item": "Latte",
+      "txns": 89
+     },
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 87
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 77
+     }
+    ],
+    "Afternoon (2-5p)": [
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 66
+     },
+     {
+      "item": "Latte",
+      "txns": 60
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 56
+     },
+     {
+      "item": "Chai",
+      "txns": 34
+     },
+     {
+      "item": "Magic Matcha",
+      "txns": 27
+     }
+    ],
+    "Late (5p+)": [
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 3
+     },
+     {
+      "item": "Latte",
+      "txns": 3
+     },
+     {
+      "item": "Magic Matcha",
+      "txns": 1
+     },
+     {
+      "item": "Miso Hot Chocolate",
+      "txns": 1
+     },
+     {
+      "item": "Pumpkin Cheesecake Iced Coffee",
+      "txns": 1
+     }
+    ]
+   },
+   "lead_category_by_daypart": {
+    "Afternoon (2-5p)": {
+     "coffee_bev": 80.8,
+     "food": 9.4,
+     "other": 9.6,
+     "retail_coffee": 0.2
+    },
+    "Early (6-8a)": {
+     "coffee_bev": 80.0,
+     "food": 12.0,
+     "other": 7.0,
+     "retail_coffee": 1.0
+    },
+    "Late (5p+)": {
+     "coffee_bev": 82.4,
+     "food": 11.8,
+     "other": 5.9,
+     "retail_coffee": 0.0
+    },
+    "Lunch (12-2p)": {
+     "coffee_bev": 70.7,
+     "food": 20.3,
+     "other": 8.6,
+     "retail_coffee": 0.4
+    },
+    "Mid-morning (10-12p)": {
+     "coffee_bev": 70.4,
+     "food": 24.4,
+     "other": 4.9,
+     "retail_coffee": 0.3
+    },
+    "Rush (8-10a)": {
+     "coffee_bev": 72.2,
+     "food": 22.2,
+     "other": 5.1,
+     "retail_coffee": 0.5
+    }
+   },
+   "top_lead_items": [
+    {
+     "item": "Tahitian Vanilla Latte",
+     "txns": 528
+    },
+    {
+     "item": "Latte",
+     "txns": 474
+    },
+    {
+     "item": "[Comfort] CRUISE CONTROL",
+     "txns": 427
+    },
+    {
+     "item": "Cappuccino",
+     "txns": 419
+    },
+    {
+     "item": "Nitro Iced Coffee",
+     "txns": 236
+    },
+    {
+     "item": "Americano",
+     "txns": 160
+    },
+    {
+     "item": "Chai",
+     "txns": 147
+    },
+    {
+     "item": "Cortado",
+     "txns": 138
+    },
+    {
+     "item": "Filter - Daily Selection",
+     "txns": 117
+    },
+    {
+     "item": "Thoughtful Mocha",
+     "txns": 116
+    },
+    {
+     "item": "Sweetie Pie Latte",
+     "txns": 111
+    },
+    {
+     "item": "Slipstream Breakfast Sandwich",
+     "txns": 103
+    },
+    {
+     "item": "Magic Matcha",
+     "txns": 102
+    },
+    {
+     "item": "Espresso",
+     "txns": 94
+    },
+    {
+     "item": "Jammy Bacon and Egg Sandwich",
+     "txns": 60
+    }
+   ],
+   "lead_category_mix": {
+    "coffee_bev": 72.6,
+    "food": 20.5,
+    "other": 6.5,
+    "retail_coffee": 0.4
+   },
+   "prior": {
+    "txns": 5826,
+    "net": 55332.36,
+    "avg_ticket": 9.5,
+    "open_days": 31
+   }
+  },
+  "1899": {
+   "txns": 2236,
+   "net": 17277.01,
+   "avg_ticket": 7.73,
+   "open_days": 19,
+   "hourly": {
+    "7": {
+     "net": 540.37,
+     "txns": 73,
+     "share": 3.1
+    },
+    "8": {
+     "net": 1897.93,
+     "txns": 258,
+     "share": 11.0
+    },
+    "9": {
+     "net": 2617.39,
+     "txns": 371,
+     "share": 15.1
+    },
+    "10": {
+     "net": 2816.7,
+     "txns": 306,
+     "share": 16.3
+    },
+    "11": {
+     "net": 1548.84,
+     "txns": 210,
+     "share": 9.0
+    },
+    "12": {
+     "net": 1756.95,
+     "txns": 243,
+     "share": 10.2
+    },
+    "13": {
+     "net": 2800.17,
+     "txns": 349,
+     "share": 16.2
+    },
+    "14": {
+     "net": 2663.38,
+     "txns": 345,
+     "share": 15.4
+    },
+    "15": {
+     "net": 635.28,
+     "txns": 81,
+     "share": 3.7
+    }
+   },
+   "daypart": {
+    "Early (6-8a)": {
+     "net": 540.37,
+     "txns": 73,
+     "share": 3.1,
+     "avg_ticket": 7.4,
+     "tip_rate": 9.5,
+     "share_prior": 5.1
+    },
+    "Rush (8-10a)": {
+     "net": 4515.32,
+     "txns": 629,
+     "share": 26.1,
+     "avg_ticket": 7.18,
+     "tip_rate": 10.7,
+     "share_prior": 30.2
+    },
+    "Mid-morning (10-12p)": {
+     "net": 4365.54,
+     "txns": 516,
+     "share": 25.3,
+     "avg_ticket": 8.46,
+     "tip_rate": 13.1,
+     "share_prior": 20.8
+    },
+    "Lunch (12-2p)": {
+     "net": 4557.12,
+     "txns": 592,
+     "share": 26.4,
+     "avg_ticket": 7.7,
+     "tip_rate": 10.5,
+     "share_prior": 29.8
+    },
+    "Afternoon (2-5p)": {
+     "net": 3298.66,
+     "txns": 426,
+     "share": 19.1,
+     "avg_ticket": 7.74,
+     "tip_rate": 11.6,
+     "share_prior": 14.1
+    },
+    "Late (5p+)": {
+     "net": 0.0,
+     "txns": 0,
+     "share": 0.0,
+     "avg_ticket": null,
+     "tip_rate": null,
+     "share_prior": 0.0
+    }
+   },
+   "dow": {
+    "Mon": {
+     "net": 3978.76,
+     "txns": 463,
+     "days": 5,
+     "net_per_day": 795.75,
+     "txns_per_day": 92.6,
+     "avg_ticket": 8.59,
+     "share": 23.0,
+     "labor_hours": 55.6,
+     "labor_cost": 1160.56,
+     "labor_days": 4,
+     "labor_hours_per_day": 13.9,
+     "sales_per_labor_hour": 50.5,
+     "txns_per_labor_hour": 6.4,
+     "labor_pct_of_sales": 41.3,
+     "cost_per_hour": 20.86,
+     "labor_share": 19.2,
+     "sales_share_matched": 17.4,
+     "alignment_gap": 1.8
+    },
+    "Tue": {
+     "net": 4552.68,
+     "txns": 611,
+     "days": 4,
+     "net_per_day": 1138.17,
+     "txns_per_day": 152.8,
+     "avg_ticket": 7.45,
+     "share": 26.4,
+     "labor_hours": 71.5,
+     "labor_cost": 1562.36,
+     "labor_days": 4,
+     "labor_hours_per_day": 17.9,
+     "sales_per_labor_hour": 63.72,
+     "txns_per_labor_hour": 8.6,
+     "labor_pct_of_sales": 34.3,
+     "cost_per_hour": 21.87,
+     "labor_share": 24.7,
+     "sales_share_matched": 28.3,
+     "alignment_gap": -3.6
+    },
+    "Wed": {
+     "net": 3628.6,
+     "txns": 481,
+     "days": 4,
+     "net_per_day": 907.15,
+     "txns_per_day": 120.2,
+     "avg_ticket": 7.54,
+     "share": 21.0,
+     "labor_hours": 62.6,
+     "labor_cost": 1414.8,
+     "labor_days": 4,
+     "labor_hours_per_day": 15.6,
+     "sales_per_labor_hour": 57.96,
+     "txns_per_labor_hour": 7.7,
+     "labor_pct_of_sales": 39.0,
+     "cost_per_hour": 22.6,
+     "labor_share": 21.6,
+     "sales_share_matched": 22.5,
+     "alignment_gap": -0.9
+    },
+    "Thu": {
+     "net": 3292.89,
+     "txns": 445,
+     "days": 3,
+     "net_per_day": 1097.63,
+     "txns_per_day": 148.3,
+     "avg_ticket": 7.4,
+     "share": 19.1,
+     "labor_hours": 51.8,
+     "labor_cost": 1134.04,
+     "labor_days": 3,
+     "labor_hours_per_day": 17.3,
+     "sales_per_labor_hour": 63.57,
+     "txns_per_labor_hour": 8.6,
+     "labor_pct_of_sales": 34.4,
+     "cost_per_hour": 21.89,
+     "labor_share": 17.9,
+     "sales_share_matched": 20.4,
+     "alignment_gap": -2.5
+    },
+    "Fri": {
+     "net": 1824.08,
+     "txns": 236,
+     "days": 3,
+     "net_per_day": 608.03,
+     "txns_per_day": 78.7,
+     "avg_ticket": 7.73,
+     "share": 10.6,
+     "labor_hours": 48.2,
+     "labor_cost": 1110.72,
+     "labor_days": 3,
+     "labor_hours_per_day": 16.1,
+     "sales_per_labor_hour": 37.84,
+     "txns_per_labor_hour": 4.9,
+     "labor_pct_of_sales": 60.9,
+     "cost_per_hour": 23.04,
+     "labor_share": 16.6,
+     "sales_share_matched": 11.3,
+     "alignment_gap": 5.3
+    }
+   },
+   "labor": {
+    "hours": 289.7,
+    "cost": 6382.48,
+    "days_covered": 18,
+    "open_days_in_month": 19,
+    "matched_days_net": 16107.94,
+    "matched_days_txns": 2130,
+    "admin_hours": 14.5,
+    "training_hours": 0.0,
+    "cost_per_hour": 22.03,
+    "labor_pct_of_sales": 39.6,
+    "sales_per_labor_hour": 55.61,
+    "txns_per_labor_hour": 7.4
+   },
+   "ticket_dist": {
+    "<$5": {
+     "txns": 544,
+     "share": 24.3
+    },
+    "$5-8": {
+     "txns": 985,
+     "share": 44.1
+    },
+    "$8-10": {
+     "txns": 238,
+     "share": 10.6
+    },
+    "$10-15": {
+     "txns": 351,
+     "share": 15.7
+    },
+    "$15-25": {
+     "txns": 83,
+     "share": 3.7
+    },
+    "$25+": {
+     "txns": 35,
+     "share": 1.6
+    }
+   },
+   "median_ticket": 6.0,
+   "attach_proxy": 32.3,
+   "attach_proxy_prior": 33.0,
+   "attach_by_daypart": {
+    "Early (6-8a)": 21.9,
+    "Rush (8-10a)": 25.1,
+    "Mid-morning (10-12p)": 31.0,
+    "Lunch (12-2p)": 37.8,
+    "Afternoon (2-5p)": 38.5,
+    "Late (5p+)": null
+   },
+   "dining": {
+    "IN_STORE": {
+     "txns": 1208,
+     "share": 54.0,
+     "avg_ticket": 8.22
+    },
+    "PICKUP": {
+     "txns": 1028,
+     "share": 46.0,
+     "avg_ticket": 7.14
+    }
+   },
+   "tip_rate": 11.4,
+   "tip_rate_prior": 11.2,
+   "lead_item_by_daypart": {
+    "Early (6-8a)": [
+     {
+      "item": "Cappuccino",
+      "txns": 11
+     },
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 10
+     },
+     {
+      "item": "Latte",
+      "txns": 9
+     },
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 9
+     },
+     {
+      "item": "Magic Matcha",
+      "txns": 4
+     }
+    ],
+    "Rush (8-10a)": [
+     {
+      "item": "Latte",
+      "txns": 129
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 93
+     },
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 70
+     },
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 47
+     },
+     {
+      "item": "Filter - Daily Selection",
+      "txns": 25
+     }
+    ],
+    "Mid-morning (10-12p)": [
+     {
+      "item": "Cappuccino",
+      "txns": 90
+     },
+     {
+      "item": "Latte",
+      "txns": 80
+     },
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 51
+     },
+     {
+      "item": "Americano",
+      "txns": 30
+     },
+     {
+      "item": "Cortado",
+      "txns": 28
+     }
+    ],
+    "Lunch (12-2p)": [
+     {
+      "item": "Cappuccino",
+      "txns": 77
+     },
+     {
+      "item": "Latte",
+      "txns": 65
+     },
+     {
+      "item": "Cortado",
+      "txns": 53
+     },
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 33
+     },
+     {
+      "item": "Espresso",
+      "txns": 29
+     }
+    ],
+    "Afternoon (2-5p)": [
+     {
+      "item": "Cappuccino",
+      "txns": 78
+     },
+     {
+      "item": "Cortado",
+      "txns": 50
+     },
+     {
+      "item": "Latte",
+      "txns": 41
+     },
+     {
+      "item": "[Comfort] CRUISE CONTROL",
+      "txns": 23
+     },
+     {
+      "item": "Americano",
+      "txns": 21
+     }
+    ],
+    "Late (5p+)": []
+   },
+   "lead_category_by_daypart": {
+    "Afternoon (2-5p)": {
+     "coffee_bev": 86.6,
+     "food": 5.2,
+     "other": 7.0,
+     "retail_coffee": 1.2
+    },
+    "Early (6-8a)": {
+     "coffee_bev": 84.9,
+     "food": 11.0,
+     "other": 2.7,
+     "retail_coffee": 1.4
+    },
+    "Lunch (12-2p)": {
+     "coffee_bev": 85.8,
+     "food": 7.1,
+     "other": 6.8,
+     "retail_coffee": 0.3
+    },
+    "Mid-morning (10-12p)": {
+     "coffee_bev": 80.8,
+     "food": 12.8,
+     "other": 6.0,
+     "retail_coffee": 0.4
+    },
+    "Rush (8-10a)": {
+     "coffee_bev": 82.7,
+     "food": 9.9,
+     "other": 7.0,
+     "retail_coffee": 0.5
+    }
+   },
+   "top_lead_items": [
+    {
+     "item": "Cappuccino",
+     "txns": 349
+    },
+    {
+     "item": "Latte",
+     "txns": 324
+    },
+    {
+     "item": "[Comfort] CRUISE CONTROL",
+     "txns": 156
+    },
+    {
+     "item": "Cortado",
+     "txns": 152
+    },
+    {
+     "item": "Tahitian Vanilla Latte",
+     "txns": 149
+    },
+    {
+     "item": "Americano",
+     "txns": 101
+    },
+    {
+     "item": "Espresso",
+     "txns": 74
+    },
+    {
+     "item": "Filter - Daily Selection",
+     "txns": 66
+    },
+    {
+     "item": "Magic Matcha",
+     "txns": 55
+    },
+    {
+     "item": "Thoughtful Mocha",
+     "txns": 49
+    },
+    {
+     "item": "Chai",
+     "txns": 48
+    },
+    {
+     "item": "Sweetie Pie Latte",
+     "txns": 42
+    },
+    {
+     "item": "Nitro Iced Coffee",
+     "txns": 33
+    },
+    {
+     "item": "Banana Bread",
+     "txns": 22
+    },
+    {
+     "item": "Birthday Cake Latte",
+     "txns": 20
+    }
+   ],
+   "lead_category_mix": {
+    "coffee_bev": 83.9,
+    "food": 8.9,
+    "other": 6.6,
+    "retail_coffee": 0.6
+   },
+   "prior": {
+    "txns": 2624,
+    "net": 19263.68,
+    "avg_ticket": 7.34,
+    "open_days": 21
+   }
+  },
+  "NMWA": {
+   "txns": 563,
+   "net": 5206.12,
+   "avg_ticket": 9.25,
+   "open_days": 17,
+   "hourly": {
+    "10": {
+     "net": 437.75,
+     "txns": 60,
+     "share": 8.4
+    },
+    "11": {
+     "net": 850.63,
+     "txns": 100,
+     "share": 16.3
+    },
+    "12": {
+     "net": 1477.22,
+     "txns": 145,
+     "share": 28.4
+    },
+    "13": {
+     "net": 1553.72,
+     "txns": 159,
+     "share": 29.8
+    },
+    "14": {
+     "net": 447.75,
+     "txns": 49,
+     "share": 8.6
+    },
+    "15": {
+     "net": 193.85,
+     "txns": 25,
+     "share": 3.7
+    },
+    "16": {
+     "net": 84.0,
+     "txns": 10,
+     "share": 1.6
+    },
+    "17": {
+     "net": 14.0,
+     "txns": 1,
+     "share": 0.3
+    },
+    "18": {
+     "net": 135.2,
+     "txns": 12,
+     "share": 2.6
+    },
+    "19": {
+     "net": 12.0,
+     "txns": 2,
+     "share": 0.2
+    }
+   },
+   "daypart": {
+    "Early (6-8a)": {
+     "net": 0.0,
+     "txns": 0,
+     "share": 0.0,
+     "avg_ticket": null,
+     "tip_rate": null,
+     "share_prior": 0.0
+    },
+    "Rush (8-10a)": {
+     "net": 0.0,
+     "txns": 0,
+     "share": 0.0,
+     "avg_ticket": null,
+     "tip_rate": null,
+     "share_prior": 0.0
+    },
+    "Mid-morning (10-12p)": {
+     "net": 1288.38,
+     "txns": 160,
+     "share": 24.7,
+     "avg_ticket": 8.05,
+     "tip_rate": 10.3,
+     "share_prior": 36.9
+    },
+    "Lunch (12-2p)": {
+     "net": 3030.94,
+     "txns": 304,
+     "share": 58.2,
+     "avg_ticket": 9.97,
+     "tip_rate": 13.4,
+     "share_prior": 48.1
+    },
+    "Afternoon (2-5p)": {
+     "net": 725.6,
+     "txns": 84,
+     "share": 13.9,
+     "avg_ticket": 8.64,
+     "tip_rate": 13.9,
+     "share_prior": 8.8
+    },
+    "Late (5p+)": {
+     "net": 161.2,
+     "txns": 15,
+     "share": 3.1,
+     "avg_ticket": 10.75,
+     "tip_rate": 5.5,
+     "share_prior": 6.2
+    }
+   },
+   "dow": {
+    "Wed": {
+     "net": 863.3,
+     "txns": 89,
+     "days": 2,
+     "net_per_day": 431.65,
+     "txns_per_day": 44.5,
+     "avg_ticket": 9.7,
+     "share": 16.6,
+     "labor_hours": 29.3,
+     "labor_cost": 701.53,
+     "labor_days": 2,
+     "labor_hours_per_day": 14.7,
+     "sales_per_labor_hour": 29.45,
+     "txns_per_labor_hour": 3.0,
+     "labor_pct_of_sales": 81.3,
+     "cost_per_hour": 23.93,
+     "labor_share": 25.6,
+     "sales_share_matched": 18.2,
+     "alignment_gap": 7.4
+    },
+    "Thu": {
+     "net": 746.4,
+     "txns": 78,
+     "days": 3,
+     "net_per_day": 248.8,
+     "txns_per_day": 26.0,
+     "avg_ticket": 9.57,
+     "share": 14.3,
+     "labor_hours": 11.1,
+     "labor_cost": 226.04,
+     "labor_days": 2,
+     "labor_hours_per_day": 5.6,
+     "sales_per_labor_hour": 45.63,
+     "txns_per_labor_hour": 4.2,
+     "labor_pct_of_sales": 44.4,
+     "cost_per_hour": 20.27,
+     "labor_share": 9.7,
+     "sales_share_matched": 10.7,
+     "alignment_gap": -1.0
+    },
+    "Fri": {
+     "net": 1414.35,
+     "txns": 151,
+     "days": 4,
+     "net_per_day": 353.59,
+     "txns_per_day": 37.8,
+     "avg_ticket": 9.37,
+     "share": 27.2,
+     "labor_hours": 27.6,
+     "labor_cost": 556.06,
+     "labor_days": 4,
+     "labor_hours_per_day": 6.9,
+     "sales_per_labor_hour": 51.21,
+     "txns_per_labor_hour": 5.5,
+     "labor_pct_of_sales": 39.3,
+     "cost_per_hour": 20.13,
+     "labor_share": 24.1,
+     "sales_share_matched": 29.8,
+     "alignment_gap": -5.7
+    },
+    "Sat": {
+     "net": 621.68,
+     "txns": 69,
+     "days": 3,
+     "net_per_day": 207.23,
+     "txns_per_day": 23.0,
+     "avg_ticket": 9.01,
+     "share": 11.9,
+     "labor_hours": 21.5,
+     "labor_cost": 477.22,
+     "labor_days": 3,
+     "labor_hours_per_day": 7.2,
+     "sales_per_labor_hour": 28.92,
+     "txns_per_labor_hour": 3.2,
+     "labor_pct_of_sales": 76.8,
+     "cost_per_hour": 22.2,
+     "labor_share": 18.8,
+     "sales_share_matched": 13.1,
+     "alignment_gap": 5.7
+    },
+    "Sun": {
+     "net": 1560.39,
+     "txns": 176,
+     "days": 5,
+     "net_per_day": 312.08,
+     "txns_per_day": 35.2,
+     "avg_ticket": 8.87,
+     "share": 30.0,
+     "labor_hours": 24.8,
+     "labor_cost": 539.46,
+     "labor_days": 4,
+     "labor_hours_per_day": 6.2,
+     "sales_per_labor_hour": 53.78,
+     "txns_per_labor_hour": 6.2,
+     "labor_pct_of_sales": 40.4,
+     "cost_per_hour": 21.72,
+     "labor_share": 21.7,
+     "sales_share_matched": 28.2,
+     "alignment_gap": -6.5
+    }
+   },
+   "labor": {
+    "hours": 114.4,
+    "cost": 2500.31,
+    "days_covered": 15,
+    "open_days_in_month": 17,
+    "matched_days_net": 4743.65,
+    "matched_days_txns": 510,
+    "admin_hours": 0.0,
+    "training_hours": 0.0,
+    "cost_per_hour": 21.85,
+    "labor_pct_of_sales": 52.7,
+    "sales_per_labor_hour": 41.46,
+    "txns_per_labor_hour": 4.5
+   },
+   "ticket_dist": {
+    "<$5": {
+     "txns": 150,
+     "share": 26.6
+    },
+    "$5-8": {
+     "txns": 136,
+     "share": 24.2
+    },
+    "$8-10": {
+     "txns": 77,
+     "share": 13.7
+    },
+    "$10-15": {
+     "txns": 111,
+     "share": 19.7
+    },
+    "$15-25": {
+     "txns": 71,
+     "share": 12.6
+    },
+    "$25+": {
+     "txns": 18,
+     "share": 3.2
+    }
+   },
+   "median_ticket": 7.5,
+   "attach_proxy": 49.4,
+   "attach_proxy_prior": 41.5,
+   "attach_by_daypart": {
+    "Early (6-8a)": null,
+    "Rush (8-10a)": null,
+    "Mid-morning (10-12p)": 39.4,
+    "Lunch (12-2p)": 53.0,
+    "Afternoon (2-5p)": 51.2,
+    "Late (5p+)": 73.3
+   },
+   "dining": {
+    "IN_STORE": {
+     "txns": 11,
+     "share": 2.0,
+     "avg_ticket": 10.07
+    },
+    "PICKUP": {
+     "txns": 552,
+     "share": 98.0,
+     "avg_ticket": 9.23
+    }
+   },
+   "tip_rate": 12.5,
+   "tip_rate_prior": 11.9,
+   "lead_item_by_daypart": {
+    "Early (6-8a)": [],
+    "Rush (8-10a)": [],
+    "Mid-morning (10-12p)": [
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 13
+     },
+     {
+      "item": "Mexican Coke",
+      "txns": 12
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 10
+     },
+     {
+      "item": "Thoughtful Mocha",
+      "txns": 9
+     },
+     {
+      "item": "Latte",
+      "txns": 8
+     }
+    ],
+    "Lunch (12-2p)": [
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 19
+     },
+     {
+      "item": "[Comfort] LAS ESMERALDAS",
+      "txns": 17
+     },
+     {
+      "item": "Open Water Still Bottled Water",
+      "txns": 15
+     },
+     {
+      "item": "Turkey Wrap",
+      "txns": 14
+     },
+     {
+      "item": "Chicken Salad Sandwich",
+      "txns": 13
+     }
+    ],
+    "Afternoon (2-5p)": [
+     {
+      "item": "Tahitian Vanilla Latte",
+      "txns": 8
+     },
+     {
+      "item": "Cappuccino",
+      "txns": 5
+     },
+     {
+      "item": "Spindrift Sparkling Water",
+      "txns": 4
+     },
+     {
+      "item": "Sweetie Pie Latte",
+      "txns": 4
+     },
+     {
+      "item": "Americano",
+      "txns": 4
+     }
+    ],
+    "Late (5p+)": [
+     {
+      "item": "NMWA - SNACKS",
+      "txns": 13
+     },
+     {
+      "item": "NMWA - COCKTAIL",
+      "txns": 1
+     },
+     {
+      "item": "2 x NMWA - SNACKS",
+      "txns": 1
+     }
+    ]
+   },
+   "lead_category_by_daypart": {
+    "Afternoon (2-5p)": {
+     "coffee_bev": 50.0,
+     "food": 25.0,
+     "other": 25.0,
+     "retail_coffee": 0.0
+    },
+    "Late (5p+)": {
+     "coffee_bev": 0.0,
+     "food": 46.7,
+     "other": 53.3,
+     "retail_coffee": 0.0
+    },
+    "Lunch (12-2p)": {
+     "coffee_bev": 48.7,
+     "food": 27.3,
+     "other": 23.7,
+     "retail_coffee": 0.3
+    },
+    "Mid-morning (10-12p)": {
+     "coffee_bev": 51.9,
+     "food": 26.9,
+     "other": 21.2,
+     "retail_coffee": 0.0
+    }
+   },
+   "top_lead_items": [
+    {
+     "item": "Tahitian Vanilla Latte",
+     "txns": 40
+    },
+    {
+     "item": "[Comfort] LAS ESMERALDAS",
+     "txns": 26
+    },
+    {
+     "item": "Cappuccino",
+     "txns": 25
+    },
+    {
+     "item": "Latte",
+     "txns": 23
+    },
+    {
+     "item": "Mexican Coke",
+     "txns": 22
+    },
+    {
+     "item": "Open Water Still Bottled Water",
+     "txns": 20
+    },
+    {
+     "item": "Thoughtful Mocha",
+     "txns": 19
+    },
+    {
+     "item": "NMWA - SNACKS",
+     "txns": 18
+    },
+    {
+     "item": "Sweetie Pie Latte",
+     "txns": 16
+    },
+    {
+     "item": "Brown Butter Chocolate Chip Cookie",
+     "txns": 15
+    },
+    {
+     "item": "Turkey Wrap",
+     "txns": 15
+    },
+    {
+     "item": "Red Jacket Orchard Apple Juice",
+     "txns": 15
+    },
+    {
+     "item": "Americano",
+     "txns": 15
+    },
+    {
+     "item": "Chicken Salad Sandwich",
+     "txns": 15
+    },
+    {
+     "item": "Chai",
+     "txns": 14
+    }
+   ],
+   "lead_category_mix": {
+    "coffee_bev": 48.5,
+    "food": 27.4,
+    "other": 24.0,
+    "retail_coffee": 0.2
+   },
+   "prior": {
+    "txns": 513,
+    "net": 4198.15,
+    "avg_ticket": 8.18,
+    "open_days": 18
+   }
+  }
+ },
+ "open3": {
+  "txns": 10875,
+  "net": 97444.06,
+  "avg_ticket": 8.96,
+  "open_days": 30,
+  "hourly": {
+   "6": {
+    "net": 10.25,
+    "txns": 2,
+    "share": 0.0
+   },
+   "7": {
+    "net": 3167.24,
+    "txns": 396,
+    "share": 3.3
+   },
+   "8": {
+    "net": 11357.93,
+    "txns": 1293,
+    "share": 11.7
+   },
+   "9": {
+    "net": 16394.9,
+    "txns": 1798,
+    "share": 16.8
+   },
+   "10": {
+    "net": 16308.44,
+    "txns": 1713,
+    "share": 16.7
+   },
+   "11": {
+    "net": 12896.47,
+    "txns": 1357,
+    "share": 13.2
+   },
+   "12": {
+    "net": 12025.5,
+    "txns": 1266,
+    "share": 12.3
+   },
+   "13": {
+    "net": 11459.75,
+    "txns": 1331,
+    "share": 11.8
+   },
+   "14": {
+    "net": 8384.94,
+    "txns": 1062,
+    "share": 8.6
+   },
+   "15": {
+    "net": 3988.69,
+    "txns": 489,
+    "share": 4.1
+   },
+   "16": {
+    "net": 1235.7,
+    "txns": 150,
+    "share": 1.3
+   },
+   "17": {
+    "net": 114.25,
+    "txns": 17,
+    "share": 0.1
+   },
+   "18": {
+    "net": 100.0,
+    "txns": 1,
+    "share": 0.1
+   }
+  },
+  "daypart": {
+   "Early (6-8a)": {
+    "net": 3177.49,
+    "txns": 398,
+    "share": 3.3,
+    "avg_ticket": 7.98,
+    "tip_rate": 12.5,
+    "share_prior": 4.6
+   },
+   "Rush (8-10a)": {
+    "net": 27752.83,
+    "txns": 3091,
+    "share": 28.5,
+    "avg_ticket": 8.98,
+    "tip_rate": 12.6,
+    "share_prior": 32.1
+   },
+   "Mid-morning (10-12p)": {
+    "net": 29204.91,
+    "txns": 3070,
+    "share": 30.0,
+    "avg_ticket": 9.51,
+    "tip_rate": 12.5,
+    "share_prior": 28.0
+   },
+   "Lunch (12-2p)": {
+    "net": 23485.25,
+    "txns": 2597,
+    "share": 24.1,
+    "avg_ticket": 9.04,
+    "tip_rate": 11.6,
+    "share_prior": 24.1
+   },
+   "Afternoon (2-5p)": {
+    "net": 13609.33,
+    "txns": 1701,
+    "share": 14.0,
+    "avg_ticket": 8.0,
+    "tip_rate": 11.9,
+    "share_prior": 11.1
+   },
+   "Late (5p+)": {
+    "net": 214.25,
+    "txns": 18,
+    "share": 0.2,
+    "avg_ticket": 11.9,
+    "tip_rate": 4.0,
+    "share_prior": 0.0
+   }
+  },
+  "dow": {
+   "Mon": {
+    "net": 15493.76,
+    "txns": 1797,
+    "days": 5,
+    "net_per_day": 3098.75,
+    "txns_per_day": 359.4,
+    "avg_ticket": 8.62,
+    "share": 15.9,
+    "labor_hours": 234.9,
+    "labor_cost": 5053.27,
+    "labor_days": 4,
+    "labor_hours_per_day": 58.7,
+    "sales_per_labor_hour": 50.05,
+    "txns_per_labor_hour": 6.0,
+    "labor_pct_of_sales": 43.0,
+    "cost_per_hour": 21.51,
+    "labor_share": 15.5,
+    "sales_share_matched": 12.8,
+    "alignment_gap": 2.7
+   },
+   "Tue": {
+    "net": 17226.33,
+    "txns": 1983,
+    "days": 4,
+    "net_per_day": 4306.58,
+    "txns_per_day": 495.8,
+    "avg_ticket": 8.69,
+    "share": 17.7,
+    "labor_hours": 279.7,
+    "labor_cost": 6035.41,
+    "labor_days": 4,
+    "labor_hours_per_day": 69.9,
+    "sales_per_labor_hour": 61.58,
+    "txns_per_labor_hour": 7.1,
+    "labor_pct_of_sales": 35.0,
+    "cost_per_hour": 21.58,
+    "labor_share": 18.5,
+    "sales_share_matched": 18.7,
+    "alignment_gap": -0.2
+   },
+   "Wed": {
+    "net": 16768.0,
+    "txns": 1963,
+    "days": 4,
+    "net_per_day": 4192.0,
+    "txns_per_day": 490.8,
+    "avg_ticket": 8.54,
+    "share": 17.2,
+    "labor_hours": 264.2,
+    "labor_cost": 5692.21,
+    "labor_days": 4,
+    "labor_hours_per_day": 66.0,
+    "sales_per_labor_hour": 63.48,
+    "txns_per_labor_hour": 7.4,
+    "labor_pct_of_sales": 33.9,
+    "cost_per_hour": 21.55,
+    "labor_share": 17.4,
+    "sales_share_matched": 18.2,
+    "alignment_gap": -0.8
+   },
+   "Thu": {
+    "net": 13257.39,
+    "txns": 1570,
+    "days": 4,
+    "net_per_day": 3314.35,
+    "txns_per_day": 392.5,
+    "avg_ticket": 8.44,
+    "share": 13.6,
+    "labor_hours": 238.0,
+    "labor_cost": 5120.66,
+    "labor_days": 3,
+    "labor_hours_per_day": 79.3,
+    "sales_per_labor_hour": 55.68,
+    "txns_per_labor_hour": 6.6,
+    "labor_pct_of_sales": 38.6,
+    "cost_per_hour": 21.52,
+    "labor_share": 15.7,
+    "sales_share_matched": 14.4,
+    "alignment_gap": 1.3
+   },
+   "Fri": {
+    "net": 12408.65,
+    "txns": 1349,
+    "days": 4,
+    "net_per_day": 3102.16,
+    "txns_per_day": 337.2,
+    "avg_ticket": 9.2,
+    "share": 12.7,
+    "labor_hours": 239.3,
+    "labor_cost": 5124.78,
+    "labor_days": 4,
+    "labor_hours_per_day": 59.8,
+    "sales_per_labor_hour": 51.84,
+    "txns_per_labor_hour": 5.6,
+    "labor_pct_of_sales": 41.3,
+    "cost_per_hour": 21.41,
+    "labor_share": 15.8,
+    "sales_share_matched": 13.5,
+    "alignment_gap": 2.3
+   },
+   "Sat": {
+    "net": 9393.38,
+    "txns": 925,
+    "days": 4,
+    "net_per_day": 2348.34,
+    "txns_per_day": 231.2,
+    "avg_ticket": 10.16,
+    "share": 9.6,
+    "labor_hours": 121.0,
+    "labor_cost": 2507.07,
+    "labor_days": 4,
+    "labor_hours_per_day": 30.3,
+    "sales_per_labor_hour": 77.61,
+    "txns_per_labor_hour": 7.6,
+    "labor_pct_of_sales": 26.7,
+    "cost_per_hour": 20.71,
+    "labor_share": 8.0,
+    "sales_share_matched": 10.2,
+    "alignment_gap": -2.2
+   },
+   "Sun": {
+    "net": 12896.55,
+    "txns": 1288,
+    "days": 5,
+    "net_per_day": 2579.31,
+    "txns_per_day": 257.6,
+    "avg_ticket": 10.01,
+    "share": 13.2,
+    "labor_hours": 138.2,
+    "labor_cost": 2809.99,
+    "labor_days": 4,
+    "labor_hours_per_day": 34.5,
+    "sales_per_labor_hour": 80.83,
+    "txns_per_labor_hour": 8.1,
+    "labor_pct_of_sales": 25.2,
+    "cost_per_hour": 20.33,
+    "labor_share": 9.1,
+    "sales_share_matched": 12.1,
+    "alignment_gap": -3.0
+   }
+  },
+  "labor": {
+   "hours": 1515.4,
+   "cost": 32343.39,
+   "days_covered": 27,
+   "open_days_in_month": 30,
+   "matched_days_net": 91975.67,
+   "matched_days_txns": 10323,
+   "admin_hours": 0,
+   "training_hours": 0,
+   "cost_per_hour": 21.34,
+   "labor_pct_of_sales": 35.2,
+   "sales_per_labor_hour": 60.69,
+   "txns_per_labor_hour": 6.8
+  },
+  "ticket_dist": {
+   "<$5": {
+    "txns": 2079,
+    "share": 19.1
+   },
+   "$5-8": {
+    "txns": 4412,
+    "share": 40.6
+   },
+   "$8-10": {
+    "txns": 965,
+    "share": 8.9
+   },
+   "$10-15": {
+    "txns": 2075,
+    "share": 19.1
+   },
+   "$15-25": {
+    "txns": 1039,
+    "share": 9.6
+   },
+   "$25+": {
+    "txns": 305,
+    "share": 2.8
+   }
+  },
+  "median_ticket": 6.25,
+  "attach_proxy": 40.5,
+  "attach_proxy_prior": 40.4,
+  "attach_by_daypart": {
+   "Early (6-8a)": 32.2,
+   "Rush (8-10a)": 40.7,
+   "Mid-morning (10-12p)": 43.6,
+   "Lunch (12-2p)": 41.6,
+   "Afternoon (2-5p)": 35.0,
+   "Late (5p+)": 27.8
+  },
+  "dining": {
+   "DELIVERY": {
+    "txns": 7,
+    "share": 0.1,
+    "avg_ticket": 11.86
+   },
+   "IN_STORE": {
+    "txns": 3425,
+    "share": 31.5,
+    "avg_ticket": 9.36
+   },
+   "PICKUP": {
+    "txns": 7439,
+    "share": 68.4,
+    "avg_ticket": 8.76
+   },
+   "UNKNOWN": {
+    "txns": 4,
+    "share": 0.0,
+    "avg_ticket": 38.75
+   }
+  },
+  "tip_rate": 12.2,
+  "tip_rate_prior": 12.2,
+  "lead_item_by_daypart": {
+   "Early (6-8a)": [
+    {
+     "item": "[Comfort] CRUISE CONTROL",
+     "txns": 59
+    },
+    {
+     "item": "Cappuccino",
+     "txns": 58
+    },
+    {
+     "item": "Latte",
+     "txns": 49
+    },
+    {
+     "item": "Tahitian Vanilla Latte",
+     "txns": 39
+    },
+    {
+     "item": "Filter - Daily Selection",
+     "txns": 18
+    }
+   ],
+   "Rush (8-10a)": [
+    {
+     "item": "Latte",
+     "txns": 419
+    },
+    {
+     "item": "[Comfort] CRUISE CONTROL",
+     "txns": 414
+    },
+    {
+     "item": "Cappuccino",
+     "txns": 305
+    },
+    {
+     "item": "Tahitian Vanilla Latte",
+     "txns": 265
+    },
+    {
+     "item": "Nitro Iced Coffee",
+     "txns": 130
+    }
+   ],
+   "Mid-morning (10-12p)": [
+    {
+     "item": "Latte",
+     "txns": 355
+    },
+    {
+     "item": "Tahitian Vanilla Latte",
+     "txns": 320
+    },
+    {
+     "item": "[Comfort] CRUISE CONTROL",
+     "txns": 277
+    },
+    {
+     "item": "Cappuccino",
+     "txns": 274
+    },
+    {
+     "item": "Nitro Iced Coffee",
+     "txns": 150
+    }
+   ],
+   "Lunch (12-2p)": [
+    {
+     "item": "Latte",
+     "txns": 230
+    },
+    {
+     "item": "Cappuccino",
+     "txns": 227
+    },
+    {
+     "item": "Tahitian Vanilla Latte",
+     "txns": 221
+    },
+    {
+     "item": "[Comfort] CRUISE CONTROL",
+     "txns": 184
+    },
+    {
+     "item": "Nitro Iced Coffee",
+     "txns": 137
+    }
+   ],
+   "Afternoon (2-5p)": [
+    {
+     "item": "Cappuccino",
+     "txns": 194
+    },
+    {
+     "item": "Latte",
+     "txns": 181
+    },
+    {
+     "item": "Tahitian Vanilla Latte",
+     "txns": 116
+    },
+    {
+     "item": "[Comfort] CRUISE CONTROL",
+     "txns": 103
+    },
+    {
+     "item": "Cortado",
+     "txns": 102
+    }
+   ],
+   "Late (5p+)": [
+    {
+     "item": "[Comfort] CRUISE CONTROL",
+     "txns": 3
+    },
+    {
+     "item": "Latte",
+     "txns": 3
+    },
+    {
+     "item": "Magic Matcha",
+     "txns": 1
+    },
+    {
+     "item": "Miso Hot Chocolate",
+     "txns": 1
+    },
+    {
+     "item": "Pumpkin Cheesecake Iced Coffee",
+     "txns": 1
+    }
+   ]
+  },
+  "lead_category_by_daypart": {
+   "Afternoon (2-5p)": {
+    "coffee_bev": 83.0,
+    "food": 8.0,
+    "other": 8.2,
+    "retail_coffee": 0.8
+   },
+   "Early (6-8a)": {
+    "coffee_bev": 77.1,
+    "food": 17.6,
+    "other": 4.5,
+    "retail_coffee": 0.8
+   },
+   "Late (5p+)": {
+    "coffee_bev": 77.8,
+    "food": 11.1,
+    "other": 11.1,
+    "retail_coffee": 0.0
+   },
+   "Lunch (12-2p)": {
+    "coffee_bev": 73.6,
+    "food": 18.4,
+    "other": 7.6,
+    "retail_coffee": 0.3
+   },
+   "Mid-morning (10-12p)": {
+    "coffee_bev": 73.9,
+    "food": 20.4,
+    "other": 5.3,
+    "retail_coffee": 0.4
+   },
+   "Rush (8-10a)": {
+    "coffee_bev": 73.6,
+    "food": 20.3,
+    "other": 5.7,
+    "retail_coffee": 0.5
+   }
+  },
+  "top_lead_items": [
+   {
+    "item": "Latte",
+    "txns": 1237
+   },
+   {
+    "item": "Cappuccino",
+    "txns": 1059
+   },
+   {
+    "item": "[Comfort] CRUISE CONTROL",
+    "txns": 1040
+   },
+   {
+    "item": "Tahitian Vanilla Latte",
+    "txns": 962
+   },
+   {
+    "item": "Nitro Iced Coffee",
+    "txns": 502
+   },
+   {
+    "item": "Cortado",
+    "txns": 387
+   },
+   {
+    "item": "Americano",
+    "txns": 372
+   },
+   {
+    "item": "Chai",
+    "txns": 292
+   },
+   {
+    "item": "Filter - Daily Selection",
+    "txns": 281
+   },
+   {
+    "item": "Magic Matcha",
+    "txns": 236
+   },
+   {
+    "item": "Sweetie Pie Latte",
+    "txns": 218
+   },
+   {
+    "item": "Espresso",
+    "txns": 211
+   },
+   {
+    "item": "Thoughtful Mocha",
+    "txns": 196
+   },
+   {
+    "item": "Slipstream Breakfast Sandwich",
+    "txns": 155
+   },
+   {
+    "item": "Snow Jasmine Tea",
+    "txns": 121
+   }
+  ],
+  "lead_category_mix": {
+   "coffee_bev": 75.3,
+   "food": 17.8,
+   "other": 6.4,
+   "retail_coffee": 0.5
+  },
+  "prior": {
+   "txns": 12639,
+   "net": 111513.67,
+   "avg_ticket": 8.82,
+   "open_days": 31
+  }
+ },
+ "walkin_ticket_by_month": {
+  "Downtown": {
+   "Jan": 8.44,
+   "Feb": 8.75,
+   "Mar": 8.56,
+   "Apr": 8.83,
+   "May": 8.86,
+   "Jun": 8.92,
+   "Jul": 8.72,
+   "Aug": 8.64,
+   "Sep": 8.57,
+   "Oct": 8.81,
+   "Nov": 8.92
+  },
+  "Studio": {
+   "Jan": 9.46,
+   "Feb": 9.45,
+   "Mar": 9.5,
+   "Apr": 9.76,
+   "May": 9.84,
+   "Jun": 9.8,
+   "Jul": 9.5,
+   "Aug": 9.56,
+   "Sep": 9.28,
+   "Oct": 9.5,
+   "Nov": 9.55
+  },
+  "1899": {
+   "Jan": 7.43,
+   "Feb": 7.05,
+   "Mar": 7.21,
+   "Apr": 7.82,
+   "May": 7.31,
+   "Jun": 7.5,
+   "Jul": 7.35,
+   "Aug": 7.37,
+   "Sep": 7.39,
+   "Oct": 7.34,
+   "Nov": 7.73
+  },
+  "NMWA": {
+   "Jan": null,
+   "Feb": null,
+   "Mar": null,
+   "Apr": null,
+   "May": 7.23,
+   "Jun": null,
+   "Jul": 7.08,
+   "Aug": 8.43,
+   "Sep": 8.67,
+   "Oct": 8.18,
+   "Nov": 9.25
+  }
+ },
+ "invoice_summary": {
+  "Downtown": {
+   "txns": 6,
+   "net": 2191.0
+  },
+  "Studio": {
+   "txns": 0,
+   "net": 0.0
+  },
+  "1899": {
+   "txns": 0,
+   "net": 0.0
+  },
+  "NMWA": {
+   "txns": 0,
+   "net": 0.0
+  }
+ },
+ "zero_dollar_txns": 216
+}
