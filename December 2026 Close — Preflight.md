@@ -50,3 +50,5 @@ Carried from the November 2026 close (Dec 1, 2026).
 - **NMWA report:** waiting on November guest counts (Ryan emailed Carin 12/1), reasons for the 11/4, 11/14 and 11/25 closures, and the December event calendar for page 4.
 - **1899 report:** Ryan writes Next Steps; December projection ($12,400) looks low, see the internal review.
 - **JLL report:** November "Other" excludes an $80 invoiced item.
+- **Chemicals (12/2):** Ryan confirmed the $300 shared cleaning supplies came from Studio, not Downtown. The Adj2-Nov26 credit line was moved to Studio in QuickBooks and the same $300 was corrected by hand on `QBO - Downtown` and `QBO - Studio` in model v21 (November NI: Downtown $7,784.34, Studio $9,835.87).
+- **NMWA cafe days:** Thursday to Sunday; Wednesdays only on community days.

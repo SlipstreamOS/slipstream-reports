@@ -51,7 +51,6 @@
  "schedule": {
   "month": "2026-12",
   "open_weekdays": [
-   2,
    3,
    4,
    5,
@@ -96,6 +95,6 @@
    "2026-12-31": "New Year's Eve",
    "2026-12-25": "Christmas Day"
   },
-  "footnote": "21 open days including 2 community days. Closed Christmas Day. 7 days require a full cafe break down after service."
+  "footnote": "18 open days including 2 community days. Closed Christmas Day. 7 days require a full cafe break down after service."
  }
 }

@@ -136,10 +136,10 @@ NARRATIVE = dict(
          "This is the first month without the accrual catch-up that inflated October."),
         ("Downtown: better, not yet healthy.",
          "Prime 72.9% → 65.8%. Coffee COGS fell back to 27.6% (32.6%) but food COGS rose to 38.9% (35.0%). Likely "
-         "causes are food sent to NMWA without an invoice and food bought on the card. Net income $8.1K ($6.2K)."),
+         "causes are food sent to NMWA without an invoice and food bought on the card. Net income $7.8K ($6.2K)."),
         ("Studio held its margins on lower sales.",
-         "Prime 56.4% (56.9%), coffee COGS 23.0%, labor 28.0%. Net income fell to $9.5K ($13.5K) on $9.1K less core "
-         "sales plus $1.3K of chemicals and $0.9K of repairs. Sales per core labor hour rose to $64."),
+         "Prime 56.4% (56.9%), coffee COGS 23.0%, labor 28.0%. Net income fell to $9.8K ($13.5K) on $9.1K less core "
+         "sales plus $1.0K of chemicals and $0.9K of repairs. Sales per core labor hour rose to $64."),
         ("1899: steady result on lower sales.",
          "Operating result $3,433 on $16.7K of sales ($2,396 on $19.9K in October). Prime 66.8% (66.0%); food COGS "
          "60.5% is still far above its band. Incentive fee $836; owner share $2,597."),
