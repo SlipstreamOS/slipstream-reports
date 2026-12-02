@@ -120,10 +120,12 @@ def main(path, through):
             put('B2', '1899 as % of Downtown:', S['label']); put('C2', ratio, S['inp_pct'])
             put('D2', "← each day = Downtown 2027 projection x this ratio (Sep to Nov 2026 actual); column D shows 1899's own 2026 for reference", S['txt'])
         else:
-            put('B2', 'Regular day $:', S['label']); put('C2', 248, inp_money, '$#,##0')
-            put('E2', 'Community day $:', S['label']); put('G2', 747, inp_money, '$#,##0')
-            put('H2', '← November 2026 averages. Open Thu to Sun plus community days (first Sunday, second Wednesday); closed Jan 1, Thanksgiving, Christmas', S['txt'])
-        put('B4', 'Color protocol: BLUE = inputs and manual overrides, GREEN = pulled from the 2026 tab, BLACK = formulas. v1.13 (Dec 2 2026): 2027 added. '
+            put('B2', 'Regular day $:', S['label']); put('C2', 225, inp_money, '$#,##0')
+            put('E2', 'Community Sun $:', S['label']); put('G2', 670, inp_money, '$#,##0')
+            put('I2', 'Community Wed $:', S['label']); put('K2', 525, inp_money, '$#,##0')
+            put('D3', '← labor target. Regular day = Oct to Nov 2026 average; community days = Aug to Nov 2026 averages (Sundays run higher than Wednesdays). '
+                      'Open Thu to Sun plus community days (first Sunday, second Wednesday); closed Jan 1, Thanksgiving, Christmas', S['txt'])
+        put('B4', 'Color protocol: BLUE = inputs and manual overrides, GREEN = pulled from the 2026 tab, BLACK = formulas. v1.14 (Dec 2 2026): 2027 added. '
                   'Base date is the same weekday 364 days earlier, moved for holidays (see notes).', S['txt'])
         heads = ['2026 Notes', '2026 Base Date', '2026 Net Sales', 'Wk', '2027 Date', '2027 Sales Proj', '2027 Labor Proj', '2027 Notes',
                  '2027 Sales Actual', '%', '2027 Labor Actual', '%']
@@ -150,7 +152,7 @@ def main(path, through):
                 g = f"=IF(N('Downtown 2027'!G{r})=0,\"\",'Downtown 2027'!G{r}*$C$2)"
             else:
                 if d in NMWA_CLOSED: g = None; note = NMWA_CLOSED[d]
-                elif d in comm: g = '=$G$2'; note = 'Community day' + (f'. {note}' if note else '')
+                elif d in comm: g = '=$G$2' if d.weekday() == 6 else '=$K$2'; note = 'Community day' + (f'. {note}' if note else '')
                 elif d.weekday() in (3, 4, 5, 6): g = '=$C$2'
                 else: g = None
             put(f'G{r}', g, S['proj'])
