@@ -13,9 +13,9 @@
  ],
  "open_from": "2026-07-09",
  "closed_days": {
-  "2026-11-04": "Cafe closed for museum event or museum closure",
-  "2026-11-14": "Cafe closed for museum event or museum closure",
-  "2026-11-25": "Cafe closed for museum event or museum closure",
+  "2026-11-04": "Cafe closed by museum",
+  "2026-11-14": "Cafe closed by museum",
+  "2026-11-25": "Cafe closed by museum",
   "2026-11-26": "Thanksgiving"
  },
  "headline": "Walk-in sales of $5,206 on 569 transactions across 17 open days",
@@ -24,7 +24,8 @@
   "Regular days averaged $248 and 27 transactions, against $203 and 25 in October",
   "The two community days (November 1 and 11) brought $1,493 and 168 transactions, 29% of the month's walk-in sales",
   "The average ticket rose to $9.15 from $8.18 in October",
-  "[Guest counts and conversion to be added when NMWA sends the November attendance file]"
+  "Museum guests on cafe open days rose 12% (3,627 to 4,062). Excluding NMWA staff, about 11% of guests bought from the cafe, level with October",
+  "Conversion was strongest on November 13 (25%) and November 19 and 20 (16 to 17%), and lowest on November 7, 8 and 28 (5 to 8%). The 7th and 8th had afternoon event setups"
  ],
  "events": [
   "[Ryan to add how the November events went]"
@@ -46,6 +47,12 @@
    "staff_net": 807.03,
    "member_tx": 15,
    "member_net": 162.23
+  },
+  "2026-11": {
+   "staff_tx": 118,
+   "staff_net": 911.26,
+   "member_tx": 16,
+   "member_net": 188.86
   }
  },
  "schedule": {
