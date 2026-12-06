@@ -27,13 +27,15 @@ import pandas as pd
 from _paths import DATA_DIR
 import transactions_store as txstore
 
-WEEK_LABEL = "nov22-nov28"
-DAYS = ["2026-11-22","2026-11-23","2026-11-24","2026-11-25",
-        "2026-11-26","2026-11-27","2026-11-28"]
+WEEK_LABEL = "nov29-dec5"
+DAYS = ["2026-11-29","2026-11-30","2026-12-01","2026-12-02",
+        "2026-12-03","2026-12-04","2026-12-05"]
 WEEK_JSON = os.path.join(DATA_DIR, f"week_{WEEK_LABEL}.json")
 CAFES = ["Downtown","Studio","1899 Penn","NMWA"]
 
 INVOICE_SOURCES = {"Invoices", "Invoice"}
+EVENT_FEE_ITEMS = {"Open Event", "Management Fee", "Equipment Fee", "Loss Pass-through",
+                   "Reimbursement for Opening Expenses"}
 
 def per_cafe_day_from_txstore(cafe, date):
     """Return totals for one cafe-day, split by Core (register) vs Catering (Invoices source).
@@ -49,7 +51,11 @@ def per_cafe_day_from_txstore(cafe, date):
     s = df[(df["cafe"] == cafe) & (df["date"] == date) & (df["event_type"] == "Payment")]
     if s.empty:
         return None
-    is_invoice = s["source"].isin(INVOICE_SOURCES)
+    # Event/fee orders entered through the API (source "MCP Server", first seen Dec 2026) are
+    # invoice-type revenue, not walk-in sales: e.g. two $1,500 "Open Event" orders at Downtown
+    # paid with an OTHER tender on 12/1. Catering food/coffee orders keep the register rule.
+    desc = s["description"].fillna("").str.replace(r"\s*\(Regular\)", "", regex=True).str.strip()
+    is_invoice = s["source"].isin(INVOICE_SOURCES) | desc.isin(EVENT_FEE_ITEMS)
     core = s[~is_invoice]
     cat  = s[is_invoice]
     # Discounts are stored as negative cents in the CSV (Square's convention).

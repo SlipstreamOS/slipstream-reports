@@ -1,0 +1,476 @@
+{
+  "week_start": "2026-11-29",
+  "week_end": "2026-12-05",
+  "generated_at": "2026-12-06T13:24:05.093426",
+  "per_cafe_per_day": {
+    "Downtown": {
+      "2026-11-29": {
+        "orders": 2,
+        "net_sales_cents": 10000,
+        "discount_cents": 500,
+        "tax_cents": 0,
+        "tip_cents": 0,
+        "grand_total_cents": 10000,
+        "by_category": {
+          "coffee_bev": 0,
+          "food": 0,
+          "retail_coffee": 0,
+          "other": 10000,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 5000.0,
+        "tip_pct_of_net": 0.0
+      },
+      "2026-11-30": {
+        "orders": 170,
+        "net_sales_cents": 151975,
+        "discount_cents": 3565,
+        "tax_cents": 14210,
+        "tip_cents": 21468,
+        "grand_total_cents": 173443,
+        "by_category": {
+          "coffee_bev": 98015,
+          "food": 35760,
+          "retail_coffee": 4175,
+          "other": 14025,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 893.9705882352941,
+        "tip_pct_of_net": 14.126007567034051
+      },
+      "2026-12-01": {
+        "orders": 264,
+        "net_sales_cents": 540614,
+        "discount_cents": 7711,
+        "tax_cents": 23835,
+        "tip_cents": 31312,
+        "grand_total_cents": 571926,
+        "by_category": {
+          "coffee_bev": 73954,
+          "food": 22790,
+          "retail_coffee": 0,
+          "other": 143869,
+          "catering": 300000
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 2032.3834586466166,
+        "tip_pct_of_net": 5.791932876322107
+      },
+      "2026-12-02": {
+        "orders": 260,
+        "net_sales_cents": 277137,
+        "discount_cents": 12063,
+        "tax_cents": 20887,
+        "tip_cents": 28138,
+        "grand_total_cents": 305275,
+        "by_category": {
+          "coffee_bev": 151909,
+          "food": 47053,
+          "retail_coffee": 3100,
+          "other": 75075,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 1065.9115384615384,
+        "tip_pct_of_net": 10.153101173787693
+      },
+      "2026-12-03": {
+        "orders": 235,
+        "net_sales_cents": 210714,
+        "discount_cents": 9361,
+        "tax_cents": 19538,
+        "tip_cents": 28824,
+        "grand_total_cents": 239538,
+        "by_category": {
+          "coffee_bev": 143370,
+          "food": 38075,
+          "retail_coffee": 0,
+          "other": 29269,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 896.6553191489362,
+        "tip_pct_of_net": 13.679204988752527
+      },
+      "2026-12-04": {
+        "orders": 117,
+        "net_sales_cents": 607816,
+        "discount_cents": 7059,
+        "tax_cents": 10645,
+        "tip_cents": 15895,
+        "grand_total_cents": 623711,
+        "by_category": {
+          "coffee_bev": 12652,
+          "food": 5727,
+          "retail_coffee": 0,
+          "other": 89436,
+          "catering": 500000
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 5150.983050847458,
+        "tip_pct_of_net": 2.6151006225568265
+      },
+      "2026-12-05": {
+        "orders": 2,
+        "net_sales_cents": 10000,
+        "discount_cents": 0,
+        "tax_cents": 0,
+        "tip_cents": 0,
+        "grand_total_cents": 10000,
+        "by_category": {
+          "coffee_bev": 0,
+          "food": 0,
+          "retail_coffee": 0,
+          "other": 10000,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 5000.0,
+        "tip_pct_of_net": 0.0
+      }
+    },
+    "NMWA": {
+      "2026-11-29": {
+        "orders": 22,
+        "net_sales_cents": 22482,
+        "discount_cents": 1218,
+        "tax_cents": 2185,
+        "tip_cents": 3654,
+        "grand_total_cents": 26136,
+        "by_category": {
+          "coffee_bev": 15375,
+          "food": 4632,
+          "retail_coffee": 0,
+          "other": 2475,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 1021.9090909090909,
+        "tip_pct_of_net": 16.253002401921538
+      },
+      "2026-12-01": {
+        "orders": 0,
+        "net_sales_cents": 904610,
+        "discount_cents": 125390,
+        "tax_cents": 0,
+        "tip_cents": 0,
+        "grand_total_cents": 904610,
+        "by_category": {
+          "coffee_bev": 0,
+          "food": 0,
+          "retail_coffee": 0,
+          "other": 904610,
+          "catering": 904610
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 452305.0,
+        "tip_pct_of_net": 0.0
+      },
+      "2026-12-03": {
+        "orders": 33,
+        "net_sales_cents": 33410,
+        "discount_cents": 3240,
+        "tax_cents": 3307,
+        "tip_cents": 4604,
+        "grand_total_cents": 38014,
+        "by_category": {
+          "coffee_bev": 18630,
+          "food": 8930,
+          "retail_coffee": 0,
+          "other": 5850,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 1012.4242424242424,
+        "tip_pct_of_net": 13.780305297815026
+      },
+      "2026-12-04": {
+        "orders": 16,
+        "net_sales_cents": 15135,
+        "discount_cents": 1365,
+        "tax_cents": 1479,
+        "tip_cents": 2740,
+        "grand_total_cents": 17875,
+        "by_category": {
+          "coffee_bev": 10045,
+          "food": 2040,
+          "retail_coffee": 0,
+          "other": 3050,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 945.9375,
+        "tip_pct_of_net": 18.10373306904526
+      },
+      "2026-12-05": {
+        "orders": 25,
+        "net_sales_cents": 22920,
+        "discount_cents": 955,
+        "tax_cents": 2265,
+        "tip_cents": 3485,
+        "grand_total_cents": 26405,
+        "by_category": {
+          "coffee_bev": 12830,
+          "food": 7400,
+          "retail_coffee": 0,
+          "other": 2690,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 916.8,
+        "tip_pct_of_net": 15.205061082024432
+      }
+    },
+    "Studio": {
+      "2026-11-29": {
+        "orders": 166,
+        "net_sales_cents": 162526,
+        "discount_cents": 2462,
+        "tax_cents": 16241,
+        "tip_cents": 18593,
+        "grand_total_cents": 181119,
+        "by_category": {
+          "coffee_bev": 116452,
+          "food": 32075,
+          "retail_coffee": 1200,
+          "other": 12799,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 979.0722891566265,
+        "tip_pct_of_net": 11.440015751325943
+      },
+      "2026-11-30": {
+        "orders": 109,
+        "net_sales_cents": 104234,
+        "discount_cents": 2616,
+        "tax_cents": 10413,
+        "tip_cents": 12935,
+        "grand_total_cents": 117169,
+        "by_category": {
+          "coffee_bev": 60710,
+          "food": 38599,
+          "retail_coffee": 1200,
+          "other": 3725,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 956.2752293577981,
+        "tip_pct_of_net": 12.409578448490896
+      },
+      "2026-12-01": {
+        "orders": 130,
+        "net_sales_cents": 113988,
+        "discount_cents": 3137,
+        "tax_cents": 11031,
+        "tip_cents": 14441,
+        "grand_total_cents": 128429,
+        "by_category": {
+          "coffee_bev": 75163,
+          "food": 21775,
+          "retail_coffee": 1950,
+          "other": 15100,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 876.8307692307692,
+        "tip_pct_of_net": 12.668877425693934
+      },
+      "2026-12-02": {
+        "orders": 140,
+        "net_sales_cents": 120210,
+        "discount_cents": 5315,
+        "tax_cents": 12007,
+        "tip_cents": 16888,
+        "grand_total_cents": 137098,
+        "by_category": {
+          "coffee_bev": 81155,
+          "food": 23775,
+          "retail_coffee": 1950,
+          "other": 13330,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 858.6428571428571,
+        "tip_pct_of_net": 14.048748024290825
+      },
+      "2026-12-03": {
+        "orders": 158,
+        "net_sales_cents": 141566,
+        "discount_cents": 7784,
+        "tax_cents": 14146,
+        "tip_cents": 18886,
+        "grand_total_cents": 160452,
+        "by_category": {
+          "coffee_bev": 96384,
+          "food": 32852,
+          "retail_coffee": 0,
+          "other": 12330,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 895.9873417721519,
+        "tip_pct_of_net": 13.340773914640522
+      },
+      "2026-12-04": {
+        "orders": 238,
+        "net_sales_cents": 201534,
+        "discount_cents": 6916,
+        "tax_cents": 20125,
+        "tip_cents": 24045,
+        "grand_total_cents": 225579,
+        "by_category": {
+          "coffee_bev": 132794,
+          "food": 52050,
+          "retail_coffee": 0,
+          "other": 16690,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 846.781512605042,
+        "tip_pct_of_net": 11.930989311977136
+      },
+      "2026-12-05": {
+        "orders": 308,
+        "net_sales_cents": 314243,
+        "discount_cents": 7657,
+        "tax_cents": 31278,
+        "tip_cents": 35323,
+        "grand_total_cents": 349566,
+        "by_category": {
+          "coffee_bev": 229210,
+          "food": 47800,
+          "retail_coffee": 1710,
+          "other": 35523,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 1020.2694805194806,
+        "tip_pct_of_net": 11.240664072071613
+      }
+    },
+    "1899 Penn": {
+      "2026-11-30": {
+        "orders": 106,
+        "net_sales_cents": 116907,
+        "discount_cents": 3018,
+        "tax_cents": 9384,
+        "tip_cents": 16368,
+        "grand_total_cents": 133275,
+        "by_category": {
+          "coffee_bev": 64908,
+          "food": 2075,
+          "retail_coffee": 2350,
+          "other": 47574,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 1102.8962264150944,
+        "tip_pct_of_net": 14.000872488388206
+      },
+      "2026-12-01": {
+        "orders": 152,
+        "net_sales_cents": 102235,
+        "discount_cents": 2015,
+        "tax_cents": 10158,
+        "tip_cents": 12744,
+        "grand_total_cents": 114979,
+        "by_category": {
+          "coffee_bev": 88310,
+          "food": 5575,
+          "retail_coffee": 0,
+          "other": 8350,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 672.5986842105264,
+        "tip_pct_of_net": 12.465398346945761
+      },
+      "2026-12-02": {
+        "orders": 130,
+        "net_sales_cents": 100409,
+        "discount_cents": 1466,
+        "tax_cents": 10026,
+        "tip_cents": 11352,
+        "grand_total_cents": 111761,
+        "by_category": {
+          "coffee_bev": 84604,
+          "food": 4700,
+          "retail_coffee": 2350,
+          "other": 8755,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 772.376923076923,
+        "tip_pct_of_net": 11.305759443874553
+      },
+      "2026-12-03": {
+        "orders": 163,
+        "net_sales_cents": 113590,
+        "discount_cents": 2885,
+        "tax_cents": 11345,
+        "tip_cents": 12120,
+        "grand_total_cents": 125710,
+        "by_category": {
+          "coffee_bev": 91237,
+          "food": 9225,
+          "retail_coffee": 1900,
+          "other": 11228,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 696.8711656441718,
+        "tip_pct_of_net": 10.669953340963113
+      },
+      "2026-12-04": {
+        "orders": 87,
+        "net_sales_cents": 67912,
+        "discount_cents": 3463,
+        "tax_cents": 6786,
+        "tip_cents": 7501,
+        "grand_total_cents": 75413,
+        "by_category": {
+          "coffee_bev": 50162,
+          "food": 7825,
+          "retail_coffee": 5325,
+          "other": 4600,
+          "catering": 0
+        },
+        "by_fulfillment": {},
+        "items": {},
+        "avg_ticket_cents": 780.5977011494252,
+        "tip_pct_of_net": 11.045176110260337
+      }
+    }
+  },
+  "summary": {
+    "orders_in_week_total": 3038,
+    "source": "daily_metrics.csv (built by scheduled task slipstream-weekly-data-pull)"
+  },
+  "txstore_patched": true
+}

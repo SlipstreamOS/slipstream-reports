@@ -19,9 +19,9 @@ from _paths import DATA_DIR, RAW_DIR
 
 # Week config
 EDT = timezone(timedelta(hours=-4))
-WEEK_START = "2026-11-22"
-WEEK_END = "2026-11-28"
-WEEK_LABEL = "nov22-nov28"  # used in filenames
+WEEK_START = "2026-11-29"
+WEEK_END = "2026-12-05"
+WEEK_LABEL = "nov29-dec5"  # used in filenames
 
 IN  = os.path.join(RAW_DIR, "labor_week.json")         # raw MCP response extracted from transcript
 OUT = os.path.join(DATA_DIR, f"labor_{WEEK_LABEL}.json")

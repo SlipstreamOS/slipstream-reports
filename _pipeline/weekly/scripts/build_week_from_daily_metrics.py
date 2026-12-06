@@ -24,9 +24,9 @@ from collections import defaultdict
 from _paths import DATA_DIR
 
 # ---- Week config ----------
-WEEK_START = "2026-11-22"
-WEEK_END   = "2026-11-28"
-WEEK_LABEL = "nov22-nov28"
+WEEK_START = "2026-11-29"
+WEEK_END   = "2026-12-05"
+WEEK_LABEL = "nov29-dec5"
 # ---------------------------
 
 HERE = os.path.dirname(os.path.abspath(__file__))
