@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """November 2026 month-end inventory valuation (counts from the Slipstream inventory app, Supabase, all accepted 12/1).
-Writes `November Sales JEs/November Inventory Counts v2.xlsx` and `inventory_nov26.json`.
+Writes `November Sales JEs/November Inventory Counts v3.xlsx` and `inventory_nov26.json`.
 Quantities are in the app's count unit, after Ryan's note fixes (12/1). Prices = last price paid, same basis as
 October v12 (SRP and Commissary transfer prices, vendor bills, cost sheets). Opening = Inv-Baseline-Oct26 (QBO JE 10357).
 Retail merchandise (mugs, hats, tumbler) is not in 12110/12150 and is left out, as in October.
@@ -150,9 +150,19 @@ P = {
  "I0162": ("Joe's chips", "bag", "Food", 1.00, "Estimate"),
  "I0163": ("Lay's", "bag", "Food", 0.75, "Estimate"),
  "I0164": ("PB&J protein balls", "each", "Food", 1.50, "Estimate"),
+ # Retail tea boxes (added 12/8/26; missed in the 11/30 counts and never in the 10/31 baseline). Cost = 50% of Square retail until
+ # Song Tea wholesale prices are known. I0165 to I0167 are in the count app; the R codes are Downtown items not in the app yet.
+ "I0165": ("Snow Jasmine, retail box", "box", "Coffee", 19.00, "Estimate: 50% of $38 retail"),
+ "I0166": ("Meadow, retail box", "box", "Coffee", 12.00, "Estimate: 50% of $24 retail"),
+ "I0167": ("Song Red, retail box", "box", "Coffee", 12.00, "Estimate: 50% of $24 retail"),
+ "R0001": ("Wild Tree Yunnan Red, retail box", "box", "Coffee", 14.00, "Estimate: 50% of $28 retail"),
+ "R0002": ("Carrot Ginger, retail box", "box", "Coffee", 11.00, "Estimate: 50% of $22 retail"),
+ "R0003": ("A Box of Botanical", "box", "Coffee", 20.00, "Estimate: 50% of $40 retail"),
 }
 
 # location: {code: qty or (qty, note, price override)}
+RT_DT = "Retail tea: Ryan's 12/7 count; none sold 12/1 to 12/7. Added to the baseline (JE 10715), no effect on Nov COGS"
+RT_ST = "Retail tea: Ryan's 12/8 count; none sold 12/1 to 12/7. Added to the baseline (JE 10718), no effect on Nov COGS"
 C = {
  "Downtown": {"I0001":5.8953,"I0002":1.1488,"I0003":0.1323,"I0005":4,"I0006":4,"I0007":1,
    "I0008":(0.2511,"570 g counted with container; 114 g net is an estimate (Ryan OK 12/1)"),"I0009":1.27,"I0010":11,"I0011":87,
@@ -161,14 +171,16 @@ C = {
    "I0017":4,"I0018":61,"I0019":2,"I0020":4,"I0021":2,"I0022":3,"I0024":3,"I0026":3,"I0028":21,"I0031":10,"I0033":18,"I0034":9,"I0035":17,
    "I0037":25,"I0046":35,"I0047":18,"I0048":24,"I0049":3.1667,"I0050":3.3333,"I0051":0.3333,"I0052":24,"I0053":3,"I0054":8,"I0055":8,
    "I0056":40,"I0057":2,"I0058":3,"I0059":2,"I0060":2,"I0061":1,"I0062":1,"I0063":2,"I0064":2,"I0065":2,"I0066":1,"I0067":2,"I0068":2,
-   "I0069":(5.9525,"30 portions x 90 g = 5.95 lb"),"I0071":0.9333,"I0072":1,"I0073":3,"I0074":1,"I0075":22,"I0076":0.0006,"I0077":72,"I0079":5},
+   "I0069":(5.9525,"30 portions x 90 g = 5.95 lb"),"I0071":0.9333,"I0072":1,"I0073":3,"I0074":1,"I0075":22,"I0076":0.0006,"I0077":72,"I0079":5,
+   "R0001":(2,RT_DT),"R0002":(3,RT_DT),"I0166":(4,RT_DT),"R0003":(6,RT_DT)},
  "Studio": {"I0001":26,"I0003":1,"I0004":8,"I0005":26,"I0006":5.5,"I0007":0.75,"I0008":1.4119,"I0009":1.595,"I0010":2,"I0011":27,
    "I0013":7.3965,"I0014":7.6762,"I0015":(16.6211,"8 x 16 oz bags + 141 g = 3,773 g (app unit is 8 oz)"),
    "I0017":10,"I0018":34,"I0019":4,"I0020":4,"I0021":10,"I0022":6,"I0024":3,"I0026":1,"I0028":21,"I0029":64,"I0032":23,"I0038":7,"I0039":48,"I0040":24,
    "I0046":110,"I0047":84,"I0048":42,"I0049":1,"I0050":4,"I0051":0.5,"I0052":58,"I0053":2,"I0054":2,"I0055":5,"I0056":52,"I0058":3,"I0059":2,
    "I0060":2,"I0061":2,"I0063":2,"I0064":6,"I0065":3,"I0066":17,"I0067":3,"I0068":16.53,"I0069":(3,"Counted as 3 lb, not 3 portions"),
    "I0070":3,"I0071":4.7333,"I0072":2,"I0073":3,"I0075":42,"I0076":1.0016,"I0077":35,
-   "I0078":(64,"One 50 lb bag + 8 qt (about 14 lb, estimate)"),"I0079":10},
+   "I0078":(64,"One 50 lb bag + 8 qt (about 14 lb, estimate)"),"I0079":10,
+   "I0165":(5,RT_ST),"I0166":(5,RT_ST),"I0167":(5,RT_ST)},
  "1899 Penn": {"I0001":7.0006,"I0002":1.5006,"I0003":0.5004,"I0005":23,"I0006":2,"I0007":1,"I0008":1.0044,"I0009":1.0003,"I0010":2,"I0011":20,
    "I0013":3.0022,"I0014":1.0022,"I0015":4.5044,"I0016":1,"I0017":7,"I0018":18,"I0020":2,"I0021":3.5,"I0022":2.5,"I0024":6,"I0028":24,"I0029":51,
    "I0031":32,"I0032":20,"I0037":1,"I0047":9,"I0048":15,"I0049":1.5,"I0052":13,"I0053":2,"I0054":3,"I0055":1,"I0060":1,"I0061":1,"I0062":1.5,
@@ -185,7 +197,8 @@ C = {
    "I0131":2,"I0132":3,"I0133":10,"I0134":4,"I0135":2,"I0136":1,"I0137":5,"I0138":10,"I0139":1,"I0140":1,"I0141":10,"I0142":0.5,"I0143":6,
    "I0144":20,"I0146":5,"I0149":5},
 }
-OPEN = {"Downtown":(4296.58,989.11),"NMWA":(1789.24,220.81),"Commissary":(16.28,2151.27),"Studio":(1570.41,1196.02),"1899 Penn":(2230.24,306.71)}
+# Opening = Inv-Baseline-Oct26 plus the retail tea baseline additions of 12/7 and 12/8 (Downtown +229.00, JE 10715; Studio +215.00, JE 10718)
+OPEN = {"Downtown":(4296.58+229.00,989.11),"NMWA":(1789.24,220.81),"Commissary":(16.28,2151.27),"Studio":(1570.41+215.00,1196.02),"1899 Penn":(2230.24,306.71)}
 
 # Tea held at the Oct 31 count (Ryan review 12/1): the app's tea unit ("16 oz bag" / "8 oz bag") gives about $3,000 more tea
 # across Studio, NMWA and Downtown than October with no tea purchase in QuickBooks. Until the real bag size is confirmed,
@@ -233,7 +246,7 @@ for loc, items in C.items():
         ws.append([None, f"{lab} change (to COGS: increase lowers COGS)", None, None, None, None, f"=G{r}-G{r+1}"])
         for i in range(3): ws.cell(r + i, 2).font = BOLD
     for col, w in zip("ABCDEFGHI", (8, 40, 14, 10, 12, 10, 12, 52, 34)): ws.column_dimensions[col].width = w
-    res[loc] = {"coffee_close": round(tot["Coffee"], 2), "food_close": round(tot["Food"], 2), "coffee_open": oc, "food_open": of,
+    res[loc] = {"coffee_close": round(tot["Coffee"], 2), "food_close": round(tot["Food"], 2), "coffee_open": round(oc, 2), "food_open": of,
                 "coffee_chg": round(tot["Coffee"] - oc, 2), "food_chg": round(tot["Food"] - of, 2)}
 ws = wb.create_sheet("Summary", 0)
 ws.append(["November 2026 inventory change by location"]); ws["A1"].font = BOLD; ws.append([])
@@ -246,6 +259,6 @@ ws.append(["Total"] + [f"=SUM({c}4:{c}{n})" for c in "BCDEFGH"])
 for c in ws[n + 1]: c.font = BOLD
 ws.column_dimensions["A"].width = 14
 for c in "BCDEFGH": ws.column_dimensions[c].width = 15
-wb.save(os.path.join(OUT, "November Inventory Counts v2.xlsx"))
+wb.save(os.path.join(OUT, "November Inventory Counts v3.xlsx"))
 json.dump(res, open(os.path.join(OUT, "inventory_nov26.json"), "w"), indent=1)
 for k, v in res.items(): print(k, v)

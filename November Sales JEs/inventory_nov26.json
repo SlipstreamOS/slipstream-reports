@@ -1,16 +1,16 @@
 {
  "Downtown": {
-  "coffee_close": 3559.8,
+  "coffee_close": 3788.8,
   "food_close": 962.37,
-  "coffee_open": 4296.58,
+  "coffee_open": 4525.58,
   "food_open": 989.11,
   "coffee_chg": -736.78,
   "food_chg": -26.74
  },
  "Studio": {
-  "coffee_close": 3234.96,
+  "coffee_close": 3449.96,
   "food_close": 1647.88,
-  "coffee_open": 1570.41,
+  "coffee_open": 1785.41,
   "food_open": 1196.02,
   "coffee_chg": 1664.55,
   "food_chg": 451.86
