@@ -53,10 +53,10 @@ for case in 'ab':
         hrs+=ph; added+=daycost(k,ph); per[k]=dict(lead_hours=ph,lead_pay=pl,raise_all_hours=pr*(1+TAX),added_cost=daycost(k,ph))
     c26=sum(R[k]['c26'] for k in P)
     out[case]=dict(lead=lead,raises=rais,lead_hours=hrs,days_added_2027=added,days_added_2026=c26,days_new=added-c26,levels=lv*(1+TAX),lm=lm*(1+TAX),people=per)
-# Hospitality 2 (primary certification, +$0.50 an hour): half the team holds it for half the year -> July to December, 50% of floor hours
+# Hospitality 2 (primary certification, +$0.50 an hour): 50% of floor hours, all year
 H2_BUMP,H2_SHARE=0.50,0.50
 flr={c:sum(t['hours'] for t in T if t['loc']==c and t['job'] not in ADM and W0<=t['date']<=W1)/13 for c in CAFES}   # weekly floor hours, last 13 weeks
-hosp={c:[(flr[c]*wk(m)*H2_BUMP*H2_SHARE if m>=7 else 0.0) for m in range(1,13)] for c in CAFES}
+hosp={c:[flr[c]*wk(m)*H2_BUMP*H2_SHARE for m in range(1,13)] for c in CAFES}   # Ryan 12/11: +$0.50 on all floor shifts, 50% of the team, full year
 for case in 'ab':
     for c in CAFES: out[case]['raises'][c]=[a+b for a,b in zip(out[case]['raises'][c],hosp[c])]
     out[case]['hospitality2']=sum(sum(v) for v in hosp.values())*(1+TAX)
