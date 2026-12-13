@@ -25,11 +25,11 @@ from _paths import DATA_DIR, WORKSPACE
 from projections import load_projections
 
 # --- Week config --------------------------------------------------------------
-WEEK_LABEL = "nov29-dec5"  # must match the filenames in data/
-DAYS = ["2026-11-29","2026-11-30","2026-12-01","2026-12-02",
-        "2026-12-03","2026-12-04","2026-12-05"]
-DAY_LABELS = ["Sun 11/29","Mon 11/30","Tue 12/1","Wed 12/2",
-              "Thu 12/3","Fri 12/4","Sat 12/5"]
+WEEK_LABEL = "dec6-dec12"  # must match the filenames in data/
+DAYS = ["2026-12-06","2026-12-07","2026-12-08","2026-12-09",
+        "2026-12-10","2026-12-11","2026-12-12"]
+DAY_LABELS = ["Sun 12/6","Mon 12/7","Tue 12/8","Wed 12/9",
+              "Thu 12/10","Fri 12/11","Sat 12/12"]
 CAFES = ["Downtown", "Studio", "1899 Penn", "NMWA"]
 
 SALES_JSON    = os.path.join(DATA_DIR, f"week_{WEEK_LABEL}.json")
