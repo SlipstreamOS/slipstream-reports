@@ -159,7 +159,7 @@ ROSTER = [
     ("Romero",          "Amy",         "Romero, Amy",                21.25, "Studio",     "21.25 per Asana 2026-09-07", "45", "Y"),
     ("Sandroni",        "Aryana",      "Sandroni, Aryana",           18.50, "1899",       "", "54", "?"),
     ("Schug",           "Eli",         "Schug, Elijah",              24.25, "1899",       "ADP spells Elijah; Square Eli — 24.25 per Asana 2026-10-05 (was 23.75)", "40", "Y"),
-    ("Singleton",       "Jay",         "Singleton, J'andre M",       21.25, "Studio",     "Square first name 'Jay'; ADP first name J'andre — 21.25 per Asana 2026-10-20 (was 20.75)", "56", "?"),
+    ("Singleton",       "Jay",         "Singleton, J'andre M",       21.75, "Studio",     "Square first name 'Jay'; ADP first name J'andre — 21.75 per Asana 2026-12-07 (was 21.25)", "56", "?"),
     ("Sung",            "Kat",         "Sung, Katherine",            21.25, "1899",       "ADP spells Katherine; Square Kat — 21.25 per Asana 2026-10-20 (was 20.25)", "55", "?"),
 ]
 
