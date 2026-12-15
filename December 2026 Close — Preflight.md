@@ -71,3 +71,9 @@ Carried from the November 2026 close (Dec 1, 2026).
 - The food and beverage task had already added the three Studio retail box items to the count app (I0165 Snow Jasmine, I0166 Meadow, I0167 Song Red) and entered 5 / 5 / 5 on Studio's November count. It posted nothing in QuickBooks. Downtown's boxes (Wild Tree Yunnan Red, Carrot Ginger, A Box of Botanical, and Meadow at Downtown) are not in the app yet.
 - `November Inventory Counts v3.xlsx` and `inventory_nov26.json` now include the retail tea (opening and closing both raised, November change unchanged). QuickBooks ties at 11/30: Coffee Inventory $11,465.64, Food Inventory $6,269.00. Use v3 as the opening for the December valuation.
 - At the December count, retail tea boxes must be counted at every cafe (add the items to the count app), valued at the same unit costs.
+
+## T-shirts and hats (Ryan, 12/15/2026)
+- Shirts were ordered in December on a credit card (not in QuickBooks yet as of 12/15) and some were delivered to each cafe. Tracking sheet: Google Sheet "T-shirt inventory 2026" (id 1ktBj6sKLqhe6EhV0nWxsA7zOaFy_1wpT5vkeJ8phw_g); snapshot saved at `_pipeline/monthly/data/merch/tshirt_inventory_2026-12-15.csv`.
+- Counts on 12/15: 162 shirts received. 79 sent out: Studio 27, Downtown 25, 1899 Penn 25, other 2 (for Mo). 83 left over, stored at SRP. Hats: 7 received, Downtown 4, 1899 Penn 3, none left.
+- The sheet's own check shows 144 expected (72 per design) against 162 counted: Coffee Deserve Better 67 (5 short), Slipstream Logo 95 (23 over). Compare with the vendor invoice before setting a unit cost.
+- At close: find the card charge, get the unit cost from the invoice, and split it. The 83 leftover shirts are inventory at SRP on 12/31 (per Ryan). The shirts at the cafes follow Ryan's answer on whether they are for sale (count unsold ones in each cafe's December inventory) or staff shirts (expense at each cafe; 1899's share is the owner's cost).

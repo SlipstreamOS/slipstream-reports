@@ -1,0 +1,33 @@
+Design,Color,Size,Studio,Downtown,1899 Penn,Other,Total Sent,Total Received,Leftover,Notes
+Coffee Deserve Better,Grey,S,0,0,0,,0,1,1
+Coffee Deserve Better,Grey,M,2,2,2,,6,8,2
+Coffee Deserve Better,Grey,L,2,2,2,,6,10,4
+Coffee Deserve Better,Grey,XL,0,0,0,1,1,2,1,1 for Mo 😄
+Coffee Deserve Better,Teal,S,0,0,0,,0,2,2
+Coffee Deserve Better,Teal,M,2,2,2,,6,9,3
+Coffee Deserve Better,Teal,L,2,2,2,,6,10,4
+Coffee Deserve Better,Teal,XL,0,0,0,1,1,3,2,1 for Mo 😄
+Coffee Deserve Better,Purple,S,0,0,0,,0,2,2
+Coffee Deserve Better,Purple,M,2,2,2,,6,8,2
+Coffee Deserve Better,Purple,L,2,2,2,,6,10,4
+Coffee Deserve Better,Purple,XL,0,0,0,,0,2,2
+Slipstream Logo,Grey,S,0,0,0,,0,1,1
+Slipstream Logo,Grey,M,2,2,2,,6,7,1
+Slipstream Logo,Grey,L,1,1,1,,3,12,9
+Slipstream Logo,Grey,XL,0,0,0,,0,2,2
+Slipstream Logo,Teal,S,0,0,0,,0,6,6
+Slipstream Logo,Teal,M,2,2,2,,6,11,5
+Slipstream Logo,Teal,L,2,2,2,,6,15,9
+Slipstream Logo,Teal,XL,2,2,2,,6,8,2
+Slipstream Logo,Purple,S,0,0,0,,0,4,4
+Slipstream Logo,Purple,M,2,2,2,,6,10,4
+Slipstream Logo,Purple,L,4,2,2,,8,15,7
+Slipstream Logo,Purple,XL,0,0,0,,0,4,4
+Total,,,27,25,25,2,79,162,83
+
+Check vs. Ryan's count
+Design,Expected,Counted,Difference
+Coffee Deserve Better,72,67,-5
+Slipstream Logo,72,95,23
+
+Slipstream Hat,,,0,4,3,0,7,7,0
