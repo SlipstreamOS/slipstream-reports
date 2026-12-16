@@ -78,3 +78,9 @@ Carried from the November 2026 close (Dec 1, 2026).
 - The sheet's own check shows 144 expected (72 per design) against 162 counted: Coffee Deserve Better 67 (5 short), Slipstream Logo 95 (23 over). Compare with the vendor invoice before setting a unit cost.
 - Treatment (Ryan, 12/15): the shirts are SRP inventory, and cafes order them from SRP the way they order coffee. So the card charge is an SRP purchase; the 79 shirts and 7 hats already delivered are transfers from SRP to Studio, Downtown and 1899 (1899's share is the owner's cost); the 83 left over are SRP inventory on 12/31.
 - At close: find the card charge, get the unit cost from the vendor invoice, book the transfers for the delivered shirts and hats, and add the leftover shirts to the SRP inventory count. Open with Ryan: the price SRP charges the cafes (cost or a markup), where the 2 shirts for Mo go, and whether cafes sell them (then unsold shirts are counted in each cafe's December inventory).
+
+## Projections v1.15 and Model v26 (12/15/2026)
+- NMWA 2027 walk-in is now visitors x $ per visitor by day type (new tab `NMWA Visitors`, columns V:AC on `NMWA 2027`; script `_pipeline/monthly/scripts/nmwa_visitor_projection.py`). 2027 = $51,080 (was $57,990). Rerun the script when the museum sends attendance for Dec 14 to 31, 2026: those days use 2025 as the base for now.
+- Studio, Downtown and 1899 2027 tabs now match the 12/11 budget (Studio growth 7.93%, Downtown 6.16%, 1899 = 53.4% of Downtown).
+- Drive: the projections workbook is a new file (id 1lE7kGMGWPT9zqVmz2hi1btQjr7o21UwU); the old one is renamed "2026 Projections v1.14 (superseded 12-15).xlsx".
+- Model v26 = v25 with Projections!O5:Z8 set from the workbook (`model_set_2027_sales.py`). 2027 net income $175,676.
