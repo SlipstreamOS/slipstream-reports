@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""2027 budget summary from the recalculated Model v25 (~/rc). Writes 2027 Planning/2027 Budget - Summary (12-16) v1.3.md"""
+"""2027 budget summary from the recalculated Model v25 (~/rc). Writes 2027 Planning/2027 Budget - Summary (12-16) v1.4.md"""
 import openpyxl,os,json,warnings
 from openpyxl.utils import column_index_from_string as ci
 warnings.simplefilter('ignore')
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..')); D=ROOT+'/2027 Planning/'
-wb=openpyxl.load_workbook(os.path.expanduser('~/rc/Slipstream Consolidated Model 2026 v28.xlsx'),data_only=True)
+wb=openpyxl.load_workbook(os.path.expanduser('~/rc/Slipstream Consolidated Model 2026 v29.xlsx'),data_only=True)
 PK=json.load(open(D+'package_2027_numbers.json')); a=PK['cases']['a']; TAX=PK['tax']; MT=0.087
 C=wb['Consolidated']; g=lambda ref: float(C[ref].value or 0)
 def s(cafe,r,a_='AF',b_='AQ'): ws=wb[f'Income Statement - {cafe}']; return sum(float(ws.cell(r,c).value or 0) for c in range(ci(a_),ci(b_)+1))
@@ -14,7 +14,7 @@ ni=g('AT106'); ni26=g('AS106'); inc=sum(float(wb['Income Statement - Cafe Mgmt']
 mo=PK['mo']['raise_']*(1+MT); ines=PK['ines']['raise_']*(1+MT); H=PK['health']; tot=a['days_new']+a['levels']+a['lm']+mo+ines+H['added']+a['hospitality2']
 o=[]; w=o.append
 w("# 2027 budget: summary\n")
-w("From the financial chat, Wed 12/16/2026, v1.3. This is Model v28: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16). It is the baseline the Slipstream Share would be measured against.\n")
+w("From the financial chat, Wed 12/16/2026, v1.4. This is Model v29: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16), and Studio closed on Saturday April 17, 2027 for an event. Other Studio closures in 2027 (a few event days, and about a week in January or February for upgrades) are not in the budget because the dates are not set. It is the baseline the Slipstream Share would be measured against.\n")
 w("## Result\n")
 w("| | 2026 (11 months actual, December projected) | 2027 budget |\n|---|---|---|")
 w(f"| Net income, all entities | {d(ni26)} | **{d(ni)}** |")
@@ -58,4 +58,4 @@ w("1. Theoretical COGS from the Menu & Costing workbook, to decide whether 28.5%
 w("2. Slipstream Share: go or no go, and the guardrails.")
 w("3. Health care: number enrolled today and Claire's actual premium.")
 w("4. Re-read the price increase in mid-January with four clean weeks, as your price study says.\n")
-out=D+'2027 Budget - Summary (12-16) v1.3.md'; open(out,'w').write("\n".join(o)+"\n"); print(out)
+out=D+'2027 Budget - Summary (12-16) v1.4.md'; open(out,'w').write("\n".join(o)+"\n"); print(out)

@@ -91,3 +91,10 @@ Carried from the November 2026 close (Dec 1, 2026).
 - NMWA: visitor counts from the storm days (Jan 22 to Feb 1 and Feb 22 to 23, 2026) are replaced by the median of the same weekday in the weeks around them; Christmas Eve and New Year's Eve use the same date in 2025.
 - 2027 walk-in: Studio $637,185, Downtown $451,592, 1899 $236,996, NMWA $52,056. Model v28 net income $181,737.
 - Not confirmed with Ryan: why Studio was low on Mar 23 and Jul 17 and closed Nov 16 and 17, 2026, why Downtown was low on Mar 16, 2026, and whether Downtown and 1899 close Dec 24 to 31, 2027 as they did in 2026.
+
+## Projections v1.18 and Model v29 (12/16/2026)
+
+- Ryan: Studio closes Saturday April 17, 2027 for an event. `_pipeline/monthly/scripts/projections_closures_2027.py` sets that day's 2027 Sales Proj to a blue 0 (v1.18 note). Add a line to its CLOSED list when Ryan gives another date, then rerun `model_set_2027_sales.py` on a new model version.
+- Not planned, on Ryan's instruction, because the dates are not known: a handful more Studio closure days in 2027, and about a week closed in January or February 2027 for upgrades. Ask for dates at each close until they are set. A normal Studio week is about $12,000 of sales.
+- 2027 walk-in: Studio $633,326, Downtown $451,592, 1899 $236,996, NMWA $52,056. Model v29 net income $180,603.
+- Still unanswered from the 12/16 audit: why Studio was low on March 23 and July 17, 2026 and Downtown on March 16, 2026; whether Studio's November 16 and 17, 2026 closure was the upgrade work; whether Downtown and 1899 close December 24 to 31, 2027.
