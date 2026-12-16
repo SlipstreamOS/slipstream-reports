@@ -1,17 +1,17 @@
 # 2027 budget: summary
 
-From the financial chat, Tue 12/15/2026, v1.1. This is Model v26: the 12/11 budget with NMWA walk-in sales rebuilt from museum visitor counts (12/15). It is the baseline the Slipstream Share would be measured against.
+From the financial chat, Tue 12/15/2026, v1.2. This is Model v27: the 12/11 budget with NMWA walk-in sales rebuilt from museum visitor counts (12/15). It is the baseline the Slipstream Share would be measured against.
 
 ## Result
 
 | | 2026 (11 months actual, December projected) | 2027 budget |
 |---|---|---|
-| Net income, all entities | $164,537 | **$175,676** |
-| After a $120K founder salary | | **$55,676** |
-| Cafes (Studio, Downtown, NMWA) | $298,524 | $253,794 |
+| Net income, all entities | $164,537 | **$175,927** |
+| After a $120K founder salary | | **$55,927** |
+| Cafes (Studio, Downtown, NMWA) | $298,524 | $254,008 |
 | Cafe Mgmt (1899 fee and incentive) | $66,975 | $72,343 |
-| Commissary | -$43,533 | $2,813 |
-| SRP | -$4,316 | $4,614 |
+| Commissary | -$43,533 | $2,840 |
+| SRP | -$4,316 | $4,625 |
 | Central | -$153,113 | -$157,888 |
 
 The founder salary is before employer payroll tax (about $9,600 if paid as wages). Cafe net income falls and the Commissary rises mostly because the Commissary price increases move cost from one to the other; the people plan is the rest of the cafe decline.
@@ -23,8 +23,8 @@ The founder salary is before employer payroll tax (about $9,600 if paid as wages
 | Studio | $585,154 | $628,130 | +7.3% | 2026 + price 3.2% + guests 4% | $3,375 | $8,000 |
 | Downtown | $420,235 | $443,779 | +5.6% | 2026 + price 3.0% + guests 2.5% | $43,932 | $46,400 |
 | 1899 | $189,864 | $236,978 | +24.8% | second-half 2026 run rate + price 3.2% + guests 7% | $6,854 | $10,000 |
-| NMWA | $19,222 | $51,080 | +165.7% | 2026 museum visitors x $ per visitor by day type | $67,826 | $74,600 |
-| Total | $1,214,476 | $1,359,967 | +12.0% | | $121,986 | $139,000 |
+| NMWA | $19,222 | $51,723 | +169.1% | 2026 museum visitors x conversion x average ticket, plus staff purchases | $67,826 | $74,600 |
+| Total | $1,214,476 | $1,360,611 | +12.0% | | $121,986 | $139,000 |
 
 ## Cost lines by cafe, 2027
 
@@ -33,7 +33,7 @@ The founder salary is before employer payroll tax (about $9,600 if paid as wages
 | Studio | 29.9% | 29.3% | 35.3% | 30 to 34% | 34.7% | 3.8% | 1.5% | $105,010 |
 | Downtown | 30.6% | 31.3% | 37.6% | 32 to 36% | 38.0% | 4.5% | 1.5% | $67,235 |
 | 1899 | 33.6% | 36.4% | 42.7% | 35 to 40% | 44.3% | 4.8% | 1.5% | $16,090 to MRP |
-| NMWA | 37.1% | | staffing rule | | | | | $81,549 |
+| NMWA | 37.0% | | staffing rule | | | | | $81,763 |
 
 - **COGS** is the model's 2026-based cost ratios with the November 23 price increase taken out (about one point lower). It is not yet a theoretical build from the Menu & Costing workbook with the December Commissary prices; December's close is the first clean month to check it against.
 - **Core labor** is budgeted at the top of each range plus the pay plan on floor hours and slow-month minimum staffing. Ranges are unchanged.
@@ -60,7 +60,7 @@ To lower it further: COGS from 33.6% to 30% is worth $736 a month; core labor fr
 
 ## Slipstream Share
 
-Not in the budget: it pays only on results better than this budget. Q2 to Q4 cafe sales are $1,115,319, so each point better is $11,153: $5,577 to the team, $6,104 with employer tax.
+Not in the budget: it pays only on results better than this budget. Q2 to Q4 cafe sales are $1,116,263, so each point better is $11,163: $5,581 to the team, $6,109 with employer tax.
 
 ## Still open
 

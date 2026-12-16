@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""2027 budget summary from the recalculated Model v25 (~/rc). Writes 2027 Planning/2027 Budget - Summary (12-15) v1.1.md"""
+"""2027 budget summary from the recalculated Model v25 (~/rc). Writes 2027 Planning/2027 Budget - Summary (12-15) v1.2.md"""
 import openpyxl,os,json,warnings
 from openpyxl.utils import column_index_from_string as ci
 warnings.simplefilter('ignore')
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..')); D=ROOT+'/2027 Planning/'
-wb=openpyxl.load_workbook(os.path.expanduser('~/rc/Slipstream Consolidated Model 2026 v26.xlsx'),data_only=True)
+wb=openpyxl.load_workbook(os.path.expanduser('~/rc/Slipstream Consolidated Model 2026 v27.xlsx'),data_only=True)
 PK=json.load(open(D+'package_2027_numbers.json')); a=PK['cases']['a']; TAX=PK['tax']; MT=0.087
 C=wb['Consolidated']; g=lambda ref: float(C[ref].value or 0)
 def s(cafe,r,a_='AF',b_='AQ'): ws=wb[f'Income Statement - {cafe}']; return sum(float(ws.cell(r,c).value or 0) for c in range(ci(a_),ci(b_)+1))
@@ -14,7 +14,7 @@ ni=g('AT106'); ni26=g('AS106'); inc=sum(float(wb['Income Statement - Cafe Mgmt']
 mo=PK['mo']['raise_']*(1+MT); ines=PK['ines']['raise_']*(1+MT); H=PK['health']; tot=a['days_new']+a['levels']+a['lm']+mo+ines+H['added']+a['hospitality2']
 o=[]; w=o.append
 w("# 2027 budget: summary\n")
-w("From the financial chat, Tue 12/15/2026, v1.1. This is Model v26: the 12/11 budget with NMWA walk-in sales rebuilt from museum visitor counts (12/15). It is the baseline the Slipstream Share would be measured against.\n")
+w("From the financial chat, Tue 12/15/2026, v1.2. This is Model v27: the 12/11 budget with NMWA walk-in sales rebuilt from museum visitor counts (12/15). It is the baseline the Slipstream Share would be measured against.\n")
 w("## Result\n")
 w("| | 2026 (11 months actual, December projected) | 2027 budget |\n|---|---|---|")
 w(f"| Net income, all entities | {d(ni26)} | **{d(ni)}** |")
@@ -24,7 +24,7 @@ for lab,ref in (('Cafes (Studio, Downtown, NMWA)','96'),('Cafe Mgmt (1899 fee an
 w("\nThe founder salary is before employer payroll tax (about $9,600 if paid as wages). Cafe net income falls and the Commissary rises mostly because the Commissary price increases move cost from one to the other; the people plan is the rest of the cafe decline.\n")
 w("## Sales\n")
 w("| Cafe | 2026 walk-in | 2027 walk-in | Growth | Built from | 2026 catering | 2027 catering |\n|---|---|---|---|---|---|---|")
-basis={'Studio':'2026 + price 3.2% + guests 4%','Downtown':'2026 + price 3.0% + guests 2.5%','1899':'second-half 2026 run rate + price 3.2% + guests 7%','NMWA':'2026 museum visitors x $ per visitor by day type'}
+basis={'Studio':'2026 + price 3.2% + guests 4%','Downtown':'2026 + price 3.0% + guests 2.5%','1899':'second-half 2026 run rate + price 3.2% + guests 7%','NMWA':'2026 museum visitors x conversion x average ticket, plus staff purchases'}
 tw6=tw7=tc6=tc7=0
 for c in ('Studio','Downtown','1899','NMWA'):
     w6=s(c,35,'S','AD')-s(c,30,'S','AD'); w7=s(c,35)-s(c,30); c6=s(c,30,'S','AD'); c7=s(c,30); tw6+=w6; tw7+=w7; tc6+=c6; tc7+=c7
@@ -58,4 +58,4 @@ w("1. Theoretical COGS from the Menu & Costing workbook, to decide whether 28.5%
 w("2. Slipstream Share: go or no go, and the guardrails.")
 w("3. Health care: number enrolled today and Claire's actual premium.")
 w("4. Re-read the price increase in mid-January with four clean weeks, as your price study says.\n")
-out=D+'2027 Budget - Summary (12-15) v1.1.md'; open(out,'w').write("\n".join(o)+"\n"); print(out)
+out=D+'2027 Budget - Summary (12-15) v1.2.md'; open(out,'w').write("\n".join(o)+"\n"); print(out)
