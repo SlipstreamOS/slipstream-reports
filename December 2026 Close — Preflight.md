@@ -84,3 +84,10 @@ Carried from the November 2026 close (Dec 1, 2026).
 - Studio, Downtown and 1899 2027 tabs match the 12/11 budget (Studio growth 7.93%, Downtown 6.16%, 1899 = 53.4% of Downtown).
 - Model v27 = v25 with Projections!O5:Z8 set from the workbook (`model_set_2027_sales.py`).
 - Drive: the projections workbook is replaced by a new file each version; the current id is in CLAUDE.md.
+
+## Projections v1.17 and Model v28 (12/16/2026)
+- Ryan asked for a check that 2027 does not blindly repeat 2026. It did in places: each 2027 day took its sales from the same weekday in 2026, including storm closures and the Studio closure in November.
+- `_pipeline/monthly/scripts/projections_oneoffs_2027.py` moves the 2026 base date (blue, with a v1.17 note in the 2027 Notes column) for one-off low days and for the July 4 and New Year's Eve weeks. Studio: Jan 24 and 25, Feb 22, Mar 22, Jul 3, 4 and 16, Nov 15 and 16, Dec 30. Downtown: Jan 25 to 28, Feb 22, Mar 15, May 30, Jul 1 and 2, Dec 30. 1899 follows Downtown; its ratio is reset so the year stays $237,000.
+- NMWA: visitor counts from the storm days (Jan 22 to Feb 1 and Feb 22 to 23, 2026) are replaced by the median of the same weekday in the weeks around them; Christmas Eve and New Year's Eve use the same date in 2025.
+- 2027 walk-in: Studio $637,185, Downtown $451,592, 1899 $236,996, NMWA $52,056. Model v28 net income $181,737.
+- Not confirmed with Ryan: why Studio was low on Mar 23 and Jul 17 and closed Nov 16 and 17, 2026, why Downtown was low on Mar 16, 2026, and whether Downtown and 1899 close Dec 24 to 31, 2027 as they did in 2026.

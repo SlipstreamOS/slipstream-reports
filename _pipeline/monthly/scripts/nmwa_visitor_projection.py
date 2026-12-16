@@ -8,11 +8,12 @@ usage: python3 nmwa_visitor_projection.py <workbook.xlsx> <museum attendance.xls
 Base year is 2026 (same weekday, 364 days earlier; community days map to the 2026 community day of the same month),
 because 2025 was distorted by the government shutdown. Days after the last attendance date use 2025 until 2026 is in.
 Inputs blue, pulls green, formulas black. Re-running replaces everything it wrote."""
-import sys, os, csv, json, datetime, collections
+import sys, os, csv, json, datetime, collections, statistics
 from copy import copy
 import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment
 D=datetime.date
+STORM=[(D(2026,1,22),D(2026,2,1)),(D(2026,2,22),D(2026,2,23))]   # 2026 winter storm days: visitor counts not representative
 BLUE=Font(color='0000FF'); GREEN=Font(color='008000'); BOLD=Font(bold=True)
 def main(path,att):
     wb=openpyxl.load_workbook(path)
@@ -92,12 +93,21 @@ def main(path,att):
         cbase=ws.cell(r,3).value
         if base is None and isinstance(cbase,datetime.datetime) and 'ommunity' not in note and V.get(cbase.date(),(0,None))[1]:
             base=cbase.date()-datetime.timedelta(7); bnote='Base moved a week earlier (holiday base was a 2026 community day)'
-        if base is None and default>last: base=default-datetime.timedelta(364); bnote='2025 base: 2026 not in the attendance file yet'
+        if base is None and default>last:
+            if isinstance(cbase,datetime.datetime) and (cbase.month,cbase.day)==(d.month,d.day): base=D(2025,d.month,d.day); bnote='2025 base, same holiday date: 2026 not in the attendance file yet'
+            else: base=default-datetime.timedelta(364); bnote='2025 base: 2026 not in the attendance file yet'
+        storm_val=None
+        eff=base or (cbase.date() if isinstance(cbase,datetime.datetime) else default)
+        if 'ommunity' not in note and any(a_<=eff<=b_ for a_,b_ in STORM):
+            nb=[V[eff+datetime.timedelta(7*k)][0] for k in (-4,-3,-2,-1,1,2,3,4) if (eff+datetime.timedelta(7*k)) in V and not V[eff+datetime.timedelta(7*k)][1]
+                and V[eff+datetime.timedelta(7*k)][0]>0 and not any(a_<=eff+datetime.timedelta(7*k)<=b_ for a_,b_ in STORM)]
+            if nb: storm_val=round(statistics.median(nb)); bnote=f'Storm period in 2026 ({V.get(eff,(0,))[0]} visitors on {eff.strftime("%b %-d")}): median of the same weekday in the weeks around it'
         cV=ws.cell(r,22)
         if base is not None: cV.value=datetime.datetime(base.year,base.month,base.day); cV.font=BLUE; ws.cell(r,28).value=bnote
         else: cV.value=f'=C{r}'; cV.font=Font(color='000000')
         cV.number_format='m/d/yyyy'
         cW=ws.cell(r,23); cW.value=f'=IFERROR(VLOOKUP(V{r},{RNG},2,FALSE),"")'; cW.font=GREEN
+        if storm_val is not None: cW.value=storm_val; cW.font=BLUE; ws.cell(r,28).value=bnote
         ws.cell(r,24).value=f'=IF(N(W{r})>0,W{r}*(1+$Y$3),"")'; ws.cell(r,24).number_format='0'
         if 'ommunity' in note: yf,tf=f'=IF(WEEKDAY(F{r})=1,$AE$10,$AE$11)',f'=IF(WEEKDAY(F{r})=1,$AF$10,$AF$11)'
         else: yf,tf=f'=CHOOSE(WEEKDAY(F{r}),$AE$9,$AE$6,$AE$6,$AE$6,$AE$6,$AE$7,$AE$8)',f'=CHOOSE(WEEKDAY(F{r}),$AF$9,$AF$6,$AF$6,$AF$6,$AF$6,$AF$7,$AF$8)'
