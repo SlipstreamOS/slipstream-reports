@@ -1,14 +1,14 @@
 # 2027 budget: summary
 
-From the financial chat, Wed 12/16/2026, v1.4. This is Model v29: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16), and Studio closed on Saturday April 17, 2027 for an event. Other Studio closures in 2027 (a few event days, and about a week in January or February for upgrades) are not in the budget because the dates are not set. It is the baseline the Slipstream Share would be measured against.
+From the financial chat, Fri 12/18/2026, v1.5. This is Model v30: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16), and Studio closed on Saturday April 17, 2027 for an event. Other Studio closures in 2027 (a few event days, and about a week in January or February for upgrades) are not in the budget because the dates are not set. Health care now has Claire and Josias enrolled (12/18). It is the baseline the Slipstream Share would be measured against. Ryan reviewed the assumptions on 12/18 and is keeping them for now.
 
 ## Result
 
 | | 2026 (11 months actual, December projected) | 2027 budget |
 |---|---|---|
-| Net income, all entities | $164,537 | **$180,603** |
-| After a $120K founder salary | | **$60,603** |
-| Cafes (Studio, Downtown, NMWA) | $298,524 | $257,575 |
+| Net income, all entities | $164,537 | **$177,426** |
+| After a $120K founder salary | | **$57,426** |
+| Cafes (Studio, Downtown, NMWA) | $298,524 | $254,398 |
 | Cafe Mgmt (1899 fee and incentive) | $66,975 | $72,916 |
 | Commissary | -$43,533 | $3,044 |
 | SRP | -$4,316 | $4,956 |
@@ -31,7 +31,7 @@ The founder salary is before employer payroll tax (about $9,600 if paid as wages
 | Cafe | COGS | 2026 | Core labor | Range | 2026 | Leadership | Training | Net income |
 |---|---|---|---|---|---|---|---|---|
 | Studio | 29.9% | 29.3% | 35.3% | 30 to 34% | 34.7% | 3.8% | 1.5% | $106,273 |
-| Downtown | 30.6% | 31.3% | 37.6% | 32 to 36% | 38.0% | 4.5% | 1.5% | $69,429 |
+| Downtown | 30.6% | 31.3% | 37.6% | 32 to 36% | 38.0% | 4.5% | 1.5% | $66,251 |
 | 1899 | 33.6% | 36.4% | 42.7% | 35 to 40% | 44.3% | 4.8% | 1.5% | $16,254 to MRP |
 | NMWA | 37.0% | | staffing rule | | | | | $81,874 |
 
@@ -47,10 +47,10 @@ The founder salary is before employer payroll tax (about $9,600 if paid as wages
 | Level moves on the +3 / +4.50 / +6 chart | $18,201 |
 | LM1 at +8: Gee January, Colin March, Eli July | $8,662 |
 | Hospitality 2: +$0.50 on floor shifts, half the team, all year | $6,239 |
-| Health care at 35% with Claire | $3,630 |
+| Health care at 35%, Claire and Josias added | $6,808 |
 | Mo 5% from mid-January | $4,024 |
 | Ines 5% from June 1 | $1,807 |
-| **Total** | **$69,735** |
+| **Total** | **$72,912** |
 
 ## 1899 and MRP
 
@@ -66,6 +66,20 @@ Not in the budget: it pays only on results better than this budget. Q2 to Q4 caf
 
 1. Theoretical COGS from the Menu & Costing workbook, to decide whether 28.5% is a budget or a stretch.
 2. Slipstream Share: go or no go, and the guardrails.
-3. Health care: number enrolled today and Claire's actual premium.
-4. Re-read the price increase in mid-January with four clean weeks, as your price study says.
+3. 1899 catering at $10,000: set by the financial chat, not yet confirmed by Ryan.
+4. Whether Downtown and 1899 close December 24 to 31, 2027, as they did in 2026 (the budget assumes yes).
+5. Studio closures without dates: a handful of event days and about a week in January or February for upgrades. Not in the budget. A normal Studio week is about $12,000 of sales and roughly $3,500 of profit.
+6. Re-read the price increase in mid-January with four clean weeks, as your price study says.
+
+## Health care detail
+
+Employer share goes from 25% to 35%. Claire and Josias join at the same cost as Michelle and Mo today, taken as the current bill, so the premium doubles from $13,618 to $27,237 a year. Slipstream pays $9,533 in 2027 against $2,725 in 2026, $6,808 more. Of the 2027 cost, $4,766 is for the two new people.
+
+## Comments from the financial chat
+
+1. **Labor is the biggest lever.** Core labor is budgeted above the ranges (35.3% at Studio against a 34% top, 37.6% at Downtown against 36%). The ranges stay the target the team sees in the weekly report; the budget is the conservative case to beat.
+2. **The cushion is thin.** $57,426 after the founder salary is about 4% of cafe sales. Prices are already in place, so the risk sits in guest growth: 4% at Studio, 2.5% at Downtown.
+3. **NMWA is concentrated.** It earns $81,874, second only to Studio, and $74,600 of its sales is catering from one client.
+4. **1899 does not reach the MRP goal on this budget.** Net cost stays about $4,572 a month even with strong sales growth. Getting it lower needs the COGS and labor moves above, or a separate plan.
+5. **Freeze the budget once, at the December close in mid-January.** That pass picks up December actuals (December 2026 is still a projection in the base), the first clean read on the price increase, theoretical COGS and any closure dates. After that it should not move, so the Share and monthly variances have a fixed baseline.
 

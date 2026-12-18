@@ -98,3 +98,9 @@ Carried from the November 2026 close (Dec 1, 2026).
 - Not planned, on Ryan's instruction, because the dates are not known: a handful more Studio closure days in 2027, and about a week closed in January or February 2027 for upgrades. Ask for dates at each close until they are set. A normal Studio week is about $12,000 of sales.
 - 2027 walk-in: Studio $633,326, Downtown $451,592, 1899 $236,996, NMWA $52,056. Model v29 net income $180,603.
 - Still unanswered from the 12/16 audit: why Studio was low on March 23 and July 17, 2026 and Downtown on March 16, 2026; whether Studio's November 16 and 17, 2026 closure was the upgrade work; whether Downtown and 1899 close December 24 to 31, 2027.
+
+## Model v30 and budget summary v1.5 (12/18/2026)
+
+- Ryan 12/18: Claire and Josias signed up for health care at the same cost as Michelle and Mo today. Priced as the current DC Health Link bill ($1,134.86 a month) again for the two of them, employer share 35%: $9,533 for 2027 (Projections row 36, `model_set_health_2027.py`). Check the January DC Health Link bill against $2,269.72 a month and the ADP deductions against 65% of it.
+- Ryan is keeping the other budget assumptions for now. Model v30 net income $177,426. Plan: freeze the budget once at the December close (December actuals, price increase read, theoretical COGS, closure dates), then leave it fixed.
+- Budget summary v1.5 is the version shared with the 2027 planning chat.

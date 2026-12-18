@@ -15,7 +15,8 @@ D_H1={'Colin':2,'Claire':1,'Gee':2,'Eli':1,'Opal':.25,'Josias':.25}            #
 D_REL={'Colin':2,'Claire':1.5,'Gee':2.5,'Eli':1.5,'Opal':.25,'Josias':.25}      # FINAL PLAN (Ryan 12/11): 8 a week from July
 MO,INES=77000,57000; RAISE=0.05; MGMT_TAX=0.087
 MO_FRAC=(dt.date(2027,12,31)-dt.date(2027,1,15)).days/365+1/365; INES_FRAC=7/12   # mid-January; June 1
-PREMIUM_MO=1134.86; ENROLLED=3; EMP_DEDUCT_YR=418.97*26; SHARE_NOW=0.25; SHARE_NEW=0.35   # DC Health Link bill, ADP deductions
+PREMIUM_MO=1134.86; ADDED_PREMIUM_MO=1134.86;   # Ryan 12/18: Claire and Josias signed up, same cost as Michelle and Mo today (the current bill)
+EMP_DEDUCT_YR=418.97*26; SHARE_NOW=0.25; SHARE_NEW=0.35   # DC Health Link bill, ADP deductions
 def level(k,m,case):
     if k=='Gee': return 'LM'
     if k=='Colin': return 'LM' if m>=3 else 'ALL3'      # FINAL PLAN: Colin LM1 March, Eli LM1 July
@@ -61,7 +62,8 @@ for case in 'ab':
     for c in CAFES: out[case]['raises'][c]=[a+b for a,b in zip(out[case]['raises'][c],hosp[c])]
     out[case]['hospitality2']=sum(sum(v) for v in hosp.values())*(1+TAX)
 mo=MO*RAISE*MO_FRAC; ines=INES*RAISE*INES_FRAC
-prem_yr=PREMIUM_MO*12; claire=prem_yr/ENROLLED; er_now=prem_yr-EMP_DEDUCT_YR; er_new=SHARE_NEW*(prem_yr+claire)
+prem_yr=PREMIUM_MO*12; claire=ADDED_PREMIUM_MO*12;   # Claire and Josias together
+er_now=prem_yr-EMP_DEDUCT_YR; er_new=SHARE_NEW*(prem_yr+claire)
 health=dict(premium_now=prem_yr,employee_deductions=EMP_DEDUCT_YR,employer_now=er_now,claire_premium=claire,employer_new=er_new,added=er_new-er_now,
             rate_change=(SHARE_NEW-SHARE_NOW)*prem_yr,claire_cost=SHARE_NEW*claire)
 res=dict(cases=out,mo=dict(raise_=mo,loaded=mo*(1+MGMT_TAX),monthly=[MO*RAISE/12*(0.5 if m==1 else 1) for m in range(1,13)]),

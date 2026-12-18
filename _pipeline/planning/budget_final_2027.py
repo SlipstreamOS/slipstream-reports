@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""2027 budget summary from the recalculated Model v25 (~/rc). Writes 2027 Planning/2027 Budget - Summary (12-16) v1.4.md"""
+"""2027 budget summary from the recalculated Model v25 (~/rc). Writes 2027 Planning/2027 Budget - Summary (12-18) v1.5.md"""
 import openpyxl,os,json,warnings
 from openpyxl.utils import column_index_from_string as ci
 warnings.simplefilter('ignore')
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..')); D=ROOT+'/2027 Planning/'
-wb=openpyxl.load_workbook(os.path.expanduser('~/rc/Slipstream Consolidated Model 2026 v29.xlsx'),data_only=True)
+wb=openpyxl.load_workbook(os.path.expanduser('~/rc/Slipstream Consolidated Model 2026 v30.xlsx'),data_only=True)
 PK=json.load(open(D+'package_2027_numbers.json')); a=PK['cases']['a']; TAX=PK['tax']; MT=0.087
 C=wb['Consolidated']; g=lambda ref: float(C[ref].value or 0)
 def s(cafe,r,a_='AF',b_='AQ'): ws=wb[f'Income Statement - {cafe}']; return sum(float(ws.cell(r,c).value or 0) for c in range(ci(a_),ci(b_)+1))
@@ -14,7 +14,7 @@ ni=g('AT106'); ni26=g('AS106'); inc=sum(float(wb['Income Statement - Cafe Mgmt']
 mo=PK['mo']['raise_']*(1+MT); ines=PK['ines']['raise_']*(1+MT); H=PK['health']; tot=a['days_new']+a['levels']+a['lm']+mo+ines+H['added']+a['hospitality2']
 o=[]; w=o.append
 w("# 2027 budget: summary\n")
-w("From the financial chat, Wed 12/16/2026, v1.4. This is Model v29: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16), and Studio closed on Saturday April 17, 2027 for an event. Other Studio closures in 2027 (a few event days, and about a week in January or February for upgrades) are not in the budget because the dates are not set. It is the baseline the Slipstream Share would be measured against.\n")
+w("From the financial chat, Fri 12/18/2026, v1.5. This is Model v30: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16), and Studio closed on Saturday April 17, 2027 for an event. Other Studio closures in 2027 (a few event days, and about a week in January or February for upgrades) are not in the budget because the dates are not set. Health care now has Claire and Josias enrolled (12/18). It is the baseline the Slipstream Share would be measured against. Ryan reviewed the assumptions on 12/18 and is keeping them for now.\n")
 w("## Result\n")
 w("| | 2026 (11 months actual, December projected) | 2027 budget |\n|---|---|---|")
 w(f"| Net income, all entities | {d(ni26)} | **{d(ni)}** |")
@@ -43,7 +43,7 @@ pt=lambda c: LB[c][1]/100*(1+TAX)
 w(f"- **Labor upside:** each point of core labor is worth {d(pt('Studio'))} at Studio and {d(pt('Downtown'))} at Downtown. Landing at the top of the range itself is worth {d((LB['Studio'][0]-34)*pt('Studio')+(LB['Downtown'][0]-36)*pt('Downtown'))}; the midpoint {d((LB['Studio'][0]-32)*pt('Studio')+(LB['Downtown'][0]-34)*pt('Downtown'))}.\n")
 w("## People plan in the budget\n")
 w("| Line | New money against 2026 |\n|---|---|")
-for lab,v in (("Leadership shifts: 6.5 a week, 8 from July",a['days_new']),("Level moves on the +3 / +4.50 / +6 chart",a['levels']),("LM1 at +8: Gee January, Colin March, Eli July",a['lm']),("Hospitality 2: +$0.50 on floor shifts, half the team, all year",a['hospitality2']),("Health care at 35% with Claire",H['added']),("Mo 5% from mid-January",mo),("Ines 5% from June 1",ines)): w(f"| {lab} | {d(v)} |")
+for lab,v in (("Leadership shifts: 6.5 a week, 8 from July",a['days_new']),("Level moves on the +3 / +4.50 / +6 chart",a['levels']),("LM1 at +8: Gee January, Colin March, Eli July",a['lm']),("Hospitality 2: +$0.50 on floor shifts, half the team, all year",a['hospitality2']),("Health care at 35%, Claire and Josias added",H['added']),("Mo 5% from mid-January",mo),("Ines 5% from June 1",ines)): w(f"| {lab} | {d(v)} |")
 w(f"| **Total** | **{d(tot)}** |\n")
 n99=s('1899',89); fee=60000+inc-n99
 w("## 1899 and MRP\n")
@@ -56,6 +56,16 @@ w(f"Not in the budget: it pays only on results better than this budget. Q2 to Q4
 w("## Still open\n")
 w("1. Theoretical COGS from the Menu & Costing workbook, to decide whether 28.5% is a budget or a stretch.")
 w("2. Slipstream Share: go or no go, and the guardrails.")
-w("3. Health care: number enrolled today and Claire's actual premium.")
-w("4. Re-read the price increase in mid-January with four clean weeks, as your price study says.\n")
-out=D+'2027 Budget - Summary (12-16) v1.4.md'; open(out,'w').write("\n".join(o)+"\n"); print(out)
+w("3. 1899 catering at $10,000: set by the financial chat, not yet confirmed by Ryan.")
+w("4. Whether Downtown and 1899 close December 24 to 31, 2027, as they did in 2026 (the budget assumes yes).")
+w("5. Studio closures without dates: a handful of event days and about a week in January or February for upgrades. Not in the budget. A normal Studio week is about $12,000 of sales and roughly $3,500 of profit.")
+w("6. Re-read the price increase in mid-January with four clean weeks, as your price study says.\n")
+w("## Health care detail\n")
+w(f"Employer share goes from 25% to 35%. Claire and Josias join at the same cost as Michelle and Mo today, taken as the current bill, so the premium doubles from {d(H['premium_now'])} to {d(H['premium_now']+H['claire_premium'])} a year. Slipstream pays {d(H['employer_new'])} in 2027 against {d(H['employer_now'])} in 2026, {d(H['added'])} more. Of the 2027 cost, {d(H['claire_cost'])} is for the two new people.\n")
+w("## Comments from the financial chat\n")
+w(f"1. **Labor is the biggest lever.** Core labor is budgeted above the ranges ({LB['Studio'][0]:.1f}% at Studio against a 34% top, {LB['Downtown'][0]:.1f}% at Downtown against 36%). The ranges stay the target the team sees in the weekly report; the budget is the conservative case to beat.")
+w(f"2. **The cushion is thin.** {d(ni-120000)} after the founder salary is about {100*(ni-120000)/(tw7+tc7):.0f}% of cafe sales. Prices are already in place, so the risk sits in guest growth: 4% at Studio, 2.5% at Downtown.")
+w(f"3. **NMWA is concentrated.** It earns {d(s('NMWA',96))}, second only to Studio, and {d(s('NMWA',30))} of its sales is catering from one client.")
+w(f"4. **1899 does not reach the MRP goal on this budget.** Net cost stays about {d(fee/12)} a month even with strong sales growth. Getting it lower needs the COGS and labor moves above, or a separate plan.")
+w("5. **Freeze the budget once, at the December close in mid-January.** That pass picks up December actuals (December 2026 is still a projection in the base), the first clean read on the price increase, theoretical COGS and any closure dates. After that it should not move, so the Share and monthly variances have a fixed baseline.\n")
+out=D+'2027 Budget - Summary (12-18) v1.5.md'; open(out,'w').write("\n".join(o)+"\n"); print(out)
