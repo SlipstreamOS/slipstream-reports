@@ -38,9 +38,9 @@ from projections import (load_projections, load_forward_week_targets, load_labor
 import transactions_store as txn_store
 
 # --- Week config --------------------------------------------------------------
-WEEK_LABEL = "dec6-dec12"
-WEEK_TITLE = "Week of Sunday Dec 6 – Saturday Dec 12, 2026"
-WEEK_FILE_TAG = "Dec 6-Dec 12 2026"
+WEEK_LABEL = "dec13-dec19"
+WEEK_TITLE = "Week of Sunday Dec 13 – Saturday Dec 19, 2026"
+WEEK_FILE_TAG = "Dec 13-Dec 19 2026"
 VERSION = "v1.2"
 SHOW_OUTSIDE_CORE = False   # Admin/Training table under the scorecard
 
@@ -51,10 +51,10 @@ OUT = os.path.join(WORKSPACE, f"Slipstream Weekly Report - {WEEK_FILE_TAG} {VERS
 
 CAFES = ["Downtown", "Studio", "1899 Penn", "NMWA"]
 OPEN_CAFES = ["Downtown", "Studio", "1899 Penn"]   # "Open Cafes" totals column — excludes pre-open NMWA
-DAYS = ["2026-12-06","2026-12-07","2026-12-08","2026-12-09",
-        "2026-12-10","2026-12-11","2026-12-12"]
-DAY_LABELS = ["Sun 12/6","Mon 12/7","Tue 12/8","Wed 12/9",
-              "Thu 12/10","Fri 12/11","Sat 12/12"]
+DAYS = ["2026-12-13","2026-12-14","2026-12-15","2026-12-16",
+        "2026-12-17","2026-12-18","2026-12-19"]
+DAY_LABELS = ["Sun 12/13","Mon 12/14","Tue 12/15","Wed 12/16",
+              "Thu 12/17","Fri 12/18","Sat 12/19"]
 
 COGS_PCT = {"coffee_bev":0.22,"food":0.32,"retail_coffee":0.55,"catering":0.30,"other":0.30}
 
@@ -581,8 +581,8 @@ def main():
 
     p = doc.add_paragraph()
     set_font(p.add_run(
-        "ALL THREE GREEN FOR THE SECOND WEEK RUNNING. Downtown 34.4%, Studio 27.0% and 1899 Penn 35.2%, and Prime Cost is Healthy at all three. "
-        "Open-cafe core labor 31.0% (was 33.1%). Sales beat plan by $3,247 across the three cafes, $2,627 of it at Studio, so labor ran $843 over its dollar plan and still landed in range."
+        "DOWNTOWN AMBER at 36.5%, just over its 36% range; Studio 32.1% and 1899 Penn 39.6% are green. Prime Cost is Healthy at Studio and 1899 Penn and Watch at Downtown (62.8%). "
+        "Open-cafe core labor 33.7% (was 31.0%). Sales beat plan by $900 across the three cafes, all of it at Studio ($1,239 over), and labor ran $1,086 over its dollar plan, mostly on Monday and Friday shifts."
     ), size=8, color=RGBColor(0x66,0x66,0x66))
 
     # ==== Headlines (Income Statement read; Open Cafes basis) ================
@@ -610,26 +610,24 @@ def main():
     # (best avg-ticket day, tip% YoY direction, prime-% bands, labor-vs-target gap, etc.).
     doc.add_heading("Wins & Watch-outs", level=1)
     wins = [
-        "ALL THREE CAFES GREEN: Downtown 34.4%, Studio 27.0% (under its range) and 1899 Penn 35.2%. Prime Cost is Healthy at all three (59.9%, 52.7% and 59.8%).",
-        "STUDIO $13,713 of core sales, $2,627 over plan, and ahead of plan every day but Saturday (even). Sun 12/6 did $3,057 ($431 over) at 21.3% labor and Fri 12/11 did $2,147 ($734 over) at 29.1%.",
-        "DOWNTOWN $10,283 of core sales, $131 over plan. Tue 12/8 did $2,417 ($411 over) at 28.3% labor and Wed 12/9 did $2,473 at 29.3%.",
-        "1899 PENN $5,123 of core sales, $489 over plan, ahead of plan Mon to Thu. Wed 12/9 did $1,338 at 30.0% labor and Tue 12/8 did $1,207 at 33.2%.",
-        "NMWA SUNDAY: Sun 12/6 did $1,477 on 168 transactions against a $747 plan.",
-        "FILTER COFFEE: Studio poured 311 hot filter cups, its most in seven weeks. Downtown edged up to 22% beyond Cruise Control (from 20%).",
+        "STUDIO GREEN at 32.1% on $11,681 of core sales, $1,239 over plan. Sat 12/19 did $2,798 ($744 over plan) at 21.6% labor, Sun 12/13 did $2,626 at 24.3% and Fri 12/18 did $1,748 ($321 over) at 35.0%. Prime Cost Healthy at 57.8%.",
+        "1899 PENN GREEN at 39.6%, with Prime Cost Healthy at 64.1%. Thu 12/17 ran 35.8% ($338 on $946) and Tue 12/15 36.1% ($336 on $930).",
+        "DOWNTOWN MIDWEEK: Tue 12/15 did $2,329 ($162 over plan) at 33.3% labor, Wed 12/16 $2,159 at 31.9% and Thu 12/17 $2,121 at 32.1%, all inside the range.",
+        "LOYALTY: 384 loyalty visits at Downtown, 473 at Studio and 227 at 1899 Penn this week.",
     ]
     for w in wins:
         p = doc.add_paragraph(style="List Bullet")
         r = p.add_run("WIN — "); set_font(r, size=10, bold=True, color=RGBColor(0x2E,0x7D,0x32))
         set_font(p.add_run(w), size=10)
     watches = [
-        "STUDIO WEEKDAYS: Mon 12/7 ran 40.9% ($502 of labor on $1,228) and Tue 12/8 37.3% ($514 on $1,378). Monday to Friday ran $928 over the labor plan; the weekend ran $554 under. The $2,250 catering order (150 people, all-day coffee and tea) was paid Mon 12/7 and is outside core.",
-        "DOWNTOWN THURSDAY ran 38.7% ($1,008 of labor on six shifts, $218 over plan) and Friday 42.9% ($502 on $1,171). Mon 12/7 ran 38.0% with sales $149 under plan. Downtown labor was $285 over its dollar plan for the week.",
-        "1899 PENN FRIDAY ran 48.5% ($262 of labor on $540, $146 under the sales plan) and Mon 12/7 ran 41.7% ($354 on $850).",
-        "NMWA STAFFING: two people on Sun 12/6 (the rule is one; $287 of labor on $1,477). Fri 12/11 did $68 and Sat 12/12 $46 of sales on one person each.",
-        "PRIME COST at Downtown (59.9%) and 1899 Penn (59.8%) is Healthy but close to the 60% line.",
-        "HOLIDAY WEEKS AHEAD: Downtown's plan for Dec 20 to 26 is $1,412 and 1899 Penn's is $1,373, with no plan after that; the projections have no plan for any cafe from Jan 3. Schedule to section 5.",
-        "FILTER COFFEE: Studio slipped to 28% beyond Cruise Control (from 34%); 1899 Penn held at 30%.",
-        "TIMECARD: (1) Ines Chavez, Studio Production Line Sat 12/12, 7:13 am to 3:13 pm (8.0h), has no wage rate in Square, so the shift is left out of Studio's labor (about $150 at $18.50); set the rate before payroll. (2) NMWA Thu 12/10 had 25 sales ($214) and no timecard; who worked? (3) Opal Payne, 1899 Penn Shift Lead Tue 12/8, 7:08 am to 6:29 pm (11.3h), out 3.5 hours after the 3 pm close. (4) Other 1899 Penn clock-outs after close: Kesi Harford Mon 12/7 4:01 pm, Wed 12/9 3:51 pm and Thu 12/10 3:41 pm; Eli Schug Wed 12/9 3:49 pm (9.5h) and Thu 12/10 3:39 pm; Ryan Moore Tue 12/8 3:40 pm. (5) Long Production Line shifts at Downtown: Melvin Gutierrez Mon 12/7, 6:21 am to 4:38 pm (10.3h), the third Monday in a row; Nely Alcantara Fri 12/11, 6:15 am to 4:05 pm (9.8h).",
+        "DOWNTOWN AMBER: 36.5% for the week ($3,210 of core labor on $8,793, $386 over the labor plan). Mon 12/14 ran 49.7% ($588 on $1,183, sales $123 under plan) and Fri 12/18 ran 50.1% ($477 on $951). Prime Cost 62.8% is in Watch.",
+        "STUDIO WEEKDAYS: Mon 12/14 ran 53.0% ($457 of labor on $863), Tue 12/15 44.7% ($499 on $1,117) and Wed 12/16 41.4% ($474 on $1,143). Monday to Friday ran $798 over the labor plan; the weekend ran $187 under.",
+        "1899 PENN at 39.6% is near the top of its range, with sales $304 under plan (under plan Mon to Thu). Mon 12/14 ran 45.5% ($329 on $723) and Fri 12/18 47.6% ($309 on $648).",
+        "NMWA SALES: $620 of core sales on 63 transactions against a $992 plan. Sun 12/13 did $80 against a $248 plan (Sun 12/6 did $1,477), Thu 12/17 $219, Fri 12/18 $116 and Sat 12/19 $204.",
+        "NMWA STAFFING: two people on Sat 12/19 (the rule is one): a barista shift plus a 5.4 hour Manager shift ($136, counted as Admin), on $204 of sales.",
+        "FILTER COFFEE slipped at all three cafes: Downtown 12% beyond Cruise Control (from 22%, 193 hot filter cups), Studio 20% (from 28%) and 1899 Penn 28% (from 30%).",
+        "HOLIDAY WEEKS AHEAD: Downtown's plan for Dec 20 to 26 is $1,412 and 1899 Penn's is $1,373, with no plan for either after that; Studio is $6,048 then $5,273. The projections have no 2027 days, so Jan 3 on shows no plan. Schedule to section 5.",
+        "TIMECARD: (1) Long shifts at Downtown: Melvin Gutierrez Mon 12/14, Production Line 6:16 am to 4:32 pm (10.3h), the fourth Monday in a row, and Tue 12/15, 6:27 am to 4:34 pm (10.1h); Nely Alcantara Fri 12/18, 6:16 am to 4:06 pm (9.8h) and Thu 12/17 to 3:22 pm (9.1h). (2) 1899 Penn clock-outs after the 3 pm close: Kesi Harford Thu 12/17 out 4:07 pm (8.2h); Eli Schug Mon 12/14 3:33 pm, Wed 12/16 3:29 pm (9.3h) and Fri 12/18 3:43 pm; Opal Payne Tue 12/15 3:35 pm; Ryan Moore Tue 12/15 3:26 pm. (3) Gricelda Hernandez punched Production Barista or Production Line at Downtown Mon 12/14 to Wed 12/16 (about 22.8h, about $576 at her $25.25 rate, counted in core) and Manager Thu, Fri and at NMWA Sat; confirm the job titles. (4) Daisy Hand, Studio Mon 12/14: the 6:30 am clock-in was entered at 8:47 am and edited; confirm the hours. (5) Eli Schug, 1899 Penn Tue 12/15, a Manager shift 9:05 am to 12:59 pm (counted as Admin); confirm.",
     ]
     for w in watches:
         p = doc.add_paragraph(style="List Bullet")
@@ -1176,14 +1174,14 @@ def main():
     # ==== 7. Caveats ========================================================
     doc.add_heading("7. Caveats & Notes", level=1)
     caveats = [
-        "DATA: sales were pulled straight from Square on Sat 12/12 (3,387 completed orders plus 157 paid online or mobile orders still open in Square; payments built from each order's tenders; 3,518 transaction rows; 22 cafe-days). Labor was pulled live from Square on Dec 12 (64 timecards, all closed). Loyalty events were pulled for the week (Downtown 417 visits, Studio 555, 1899 Penn 246; NMWA has none, as usual).",
-        "CATERING AND FEE PAYMENTS are outside core: the $5,000 Downtown management fee paid Fri 12/11, and a $2,250 Studio invoice (150 people, all-day coffee and tea service) paid Mon 12/7.",
-        "UNPAID ORDERS still open in Square are not counted: an NMWA Equipment Fee and Management Fee order for $5,041 (created Mon 12/7), a $297 Downtown Open Event order (created Sat 12/12) and a $73 commissary grab-and-go order at 1899 Penn (Wed 12/9).",
-        "OPEN DAYS: Downtown Mon to Fri, Studio every day, 1899 Penn Mon to Fri, NMWA Sun and Wed to Sat.",
+        "DATA: sales were pulled straight from Square on Sat 12/19 (2,725 completed orders plus 158 paid online or mobile orders still open in Square; payments built from each order's tenders; 2,869 transaction rows; 22 cafe-days). Labor was pulled live from Square on Dec 19 (62 timecards, all closed). Loyalty events were pulled for the week (Downtown 384 visits, Studio 473, 1899 Penn 227; NMWA has none, as usual).",
+        "CATERING is outside core: $170 of Downtown coffee service paid through invoices (two air pots Tue 12/15, two boxes of coffee and a decaf carafe Fri 12/18). No management fee or event payments this week.",
+        "UNPAID ORDERS still open in Square are not counted: a $101 Downtown air-pot invoice order created Mon 12/14 (the same order amount was paid Tue 12/15) and two Downtown commissary grab-and-go invoice orders ($42 Thu 12/17 and $24 Fri 12/18).",
+        "OPEN DAYS: Downtown Mon to Fri (Sun 12/13 shows only a $50 online eGift card sale, counted in core), Studio every day, 1899 Penn Mon to Fri, NMWA Sun and Thu to Sat.",
         "Targets: core wages divided by core walk-in sales. Downtown 32% to 36% (max 38%), Studio 30% to 34% (max 36%), 1899 Penn 35% to 40% (max 42%). NMWA: staffing rule, no %. Green = inside range or better; amber = over range, under max; red = over max (needs Ryan's pre-approval).",
-        "Core excludes Admin (Manager or admin job title: Downtown $171, Studio $532, 1899 Penn $139) and Training; salaried pay is not in Square timecards.",
+        "Core excludes Admin (Manager or admin job title: Downtown $347, Studio $334, 1899 Penn $95, NMWA $136) and Training; salaried pay is not in Square timecards.",
         "Prime Cost uses CORE labor, the same basis as the labor scorecard. 1899 Penn's Prime band runs to 65% healthy, in line with its labor range.",
-        "PROJECTIONS: plans and section 5 read 2026 Projections.xlsx from the Slipstream Projections folder in Drive (downloaded Dec 12). It has no 2027 days yet, so Jan 3 to 9 shows no plan.",
+        "PROJECTIONS: plans and section 5 read 2026 Projections.xlsx from the Slipstream Projections folder in Drive (downloaded Dec 19). It has no 2027 days yet, so Jan 3 on shows no plan.",
         "Section 5 dollars = projected sales times the cafe's low/high/max %. The workbook's Labor Proj column is not used.",
     ]
     for c in caveats:
