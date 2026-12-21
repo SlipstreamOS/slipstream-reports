@@ -46,7 +46,7 @@ hh=lambda c,f: sum(x.get(f,0) for x in HR[c]['months']); RGX={'Studio':'30 to 34
 for c in ('Studio','Downtown','1899'):
     w(f"| {c} | {hh(c,'hours'):,.0f} | ${HR[c]['rate']:.2f} | {d(hh(c,'raises'))} | {d(hh(c,'wages'))} | **{100*hh(c,'wages')/hh(c,'walkin'):.1f}%** | {RGX[c]} | {100*hh(c,'wages_template')/hh(c,'walkin'):.1f}% | {hh(c,'hours')-hh(c,'hours_template'):,.0f} ({(hh(c,'hours')-hh(c,'hours_template'))/52:.0f} a week) |")
 w("\n**The ranges do not hold on 2026 hours once the raises are in.** Studio is just over the top of its range, 1899 over the top, and Downtown is above its 38% maximum. The September templates fit the ranges, but need about 8 fewer hours a week at Studio, 20 at Downtown and 10 at 1899 than 2026 actually used. Downtown's hours also produce about $46,000 of catering that the walk-in % does not count.\n")
-w("Decision needed: move the ranges to where real hours land (about Studio 31 to 35%, Downtown 35 to 39%, 1899 37 to 42%), or keep the ranges and ask the cafes to schedule to the templates. The budget carries 2026 hours either way; scheduling to the templates would be worth about $9,000 at Studio, $23,000 at Downtown and $12,000 at 1899.\n")
+w("Decided (Ryan 12/21): the scheduling targets stay as they are. The budget carries 2026 hours as the realistic case; scheduling to target is the upside, about $9,000 at Studio, $23,000 at Downtown and $12,000 at 1899 if the templates were met in full.\n")
 w("## How each cafe's 2027 line is built\n")
 w("| Line | How the budget sets it | Where to change it |\n|---|---|---|")
 w("| Walk-in sales | Day by day in the projections workbook: the 2026 same weekday (one-off days and holiday shifts taken out), times menu price and guest growth. 1899 from its second-half 2026 run rate. NMWA from museum visitors x conversion x average ticket. | Projections workbook, 2027 tabs |")
@@ -77,7 +77,6 @@ q=sum(sum(float(wb[f'Income Statement - {c}'].cell(35,k).value or 0) for k in ra
 w("## Slipstream Share\n")
 w(f"Not in the budget: it pays only on results better than this budget. Q2 to Q4 cafe sales are {d(q)}, so each point better is {d(q/100)}: {d(q/200)} to the team, {d(q/200*(1+TAX))} with employer tax.\n")
 w("## Still open\n")
-w("1. Labor ranges: move them to real hours, or schedule to the templates (see above).")
 w("1b. The Commissary price increase by cafe: an estimate until the December close; cafe cost of goods could move about a point either way between cafes.")
 w("2. Slipstream Share: go or no go, and the guardrails.")
 w("3. 1899 catering at $10,000: set by the financial chat, not yet confirmed by Ryan.")

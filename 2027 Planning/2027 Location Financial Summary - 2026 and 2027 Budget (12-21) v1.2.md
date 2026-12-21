@@ -1,6 +1,6 @@
 # Location financial summary: 2026 and the 2027 budget
 
-From the financial chat, Mon 12/21/2026, v1.1. Budget Model v33 (realistic basis: core labor from hours and rates, training 1.5%, cost of goods with the menu price increase and the Commissary price increases). Dollars in thousands. 2026 is January to November actual plus a December projection. No individual pay.
+From the financial chat, Mon 12/21/2026, v1.2. Budget Model v34 (realistic basis: core labor from hours and rates, training 1.5%, cost of goods with the menu price increase and the Commissary price increases). Dollars in thousands. 2026 is January to November actual plus a December projection. No individual pay.
 
 **Prime cost is cost of goods plus core labor**, the basis the cafes budget and schedule on and the weekly report uses. Leadership shifts and training are shown below the prime lines and are not part of it.
 
@@ -118,7 +118,7 @@ NMWA 2026 percentages are not comparable: the cafe was not trading normally unti
 ## Notes
 
 - **Labor is gross:** wages before card tips are applied, the basis the weekly report and scheduling use. Payroll tax and health care are left out. 2026 is Square timecards.
-- **2027 core labor is hours x rate:** the core hours worked on each day's 2026 base date, plus template hours where sales move a week into a higher tier, at current rates plus the pay plan raises. On these hours core labor lands above the top of the range at Studio, Downtown and 1899; whether the ranges move or schedules tighten to the templates is Ryan's open decision.
+- **2027 core labor is hours x rate:** the core hours worked on each day's 2026 base date, plus template hours where sales move a week into a higher tier, at current rates plus the pay plan raises. The scheduling targets are unchanged (Ryan 12/21): Studio 30 to 34%, Downtown 32 to 36%, 1899 35 to 40%. The budget sits a little above them because it carries 2026 hours and slow weeks that run over with Ryan's approval. The target is what the cafes schedule to; the budget is the realistic case, and scheduling to target beats it.
 - **Cost of goods** uses 2026 ratios with the November menu price increase taken out and the Commissary price increases in. The Commissary now charges the cafes more (about $40,000 a year in total, estimated), which offsets most of the price increase. Beverage and food cost lines exclude catering cost, which is its own line in the model.
 - **Guests and average ticket** are walk-in transactions (no invoices); December 2026 is month to date through December 18. 2027 takes each month's 2026 average ticket plus the menu price effect, and derives guests from budgeted walk-in sales.
 - **Months are lumpy** in 2026 cost of goods because inventory is counted monthly. Read the quarter and the year.

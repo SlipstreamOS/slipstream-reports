@@ -118,3 +118,9 @@ Carried from the November 2026 close (Dec 1, 2026).
 - Findings Ryan must decide on: (1) on 2026 hours plus raises core labor is Studio 34.6%, Downtown 38.9%, 1899 41.7% of walk-in, above the ranges; the Sep templates fit the ranges but need 8 / 20 / 10 fewer hours a week. (2) The Commissary price increases move an estimated $40K to $48K a year onto the cafes, so Studio and Downtown prime profit is below 2026 as booked.
 - At the December close: measure the real Commissary charge by cafe for December (Commissary food sales by cafe against each cafe's food sales) and reset each cafe's food cost ratio; rerun `core_labor_hours_2027.py` with full December timecards; check the December 38.5% Commissary ratio (D21 on the Commissary income statement).
 - Projections workbook v1.19 still shows range tops as the 2027 labor target (C3); update it when Ryan decides on the ranges.
+
+## Budget accepted in principle: Model v34 (12/21/2026, end of day)
+
+- Ryan: likes the realistic budget; scheduling targets stay as they are (Studio 30 to 34%, Downtown 32 to 36%, 1899 35 to 40%); 1899 labor left as budgeted; prime cost for the cafes = COGS + core labor only (leadership and training outside); NMWA COGS 35% of walk-in + catering at its 2026 rate; 1899 management fee fixed at $5,000.
+- Shared with the 2027 planning chat: `2027 Location Financial Summary - 2026 and 2027 Budget (12-21) v1.2.md` (no pay detail).
+- Model v34: 2027 net income $202,297. Projections workbook C3 (range tops) is right as is.

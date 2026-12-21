@@ -4,7 +4,7 @@ usage: location_summary_2027.py <model version> <recalculated projections workbo
 Prime cost = cost of goods + CORE labor (the weekly report's basis). Leadership shifts and training are shown below it and are not in prime."""
 import os,sys,json,csv,collections,datetime as dt,warnings,openpyxl
 warnings.simplefilter('ignore')
-ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..')); D=ROOT+'/2027 Planning/'; V=sys.argv[1]; VER='v1.1'
+ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..')); D=ROOT+'/2027 Planning/'; V=sys.argv[1]; VER='v1.2'
 J=json.load(open(D+'labor_gross_2026_2027.json')); wb=openpyxl.load_workbook(os.path.expanduser(f'~/rc/Slipstream Consolidated Model 2026 v{V}.xlsx'),data_only=True); pw=openpyxl.load_workbook(sys.argv[2],data_only=True)
 CAFES=['Studio','Downtown','1899','NMWA']; DM={'Studio':'Studio','Downtown':'Downtown','1899':'1899 Penn','NMWA':'NMWA'}; TOP={'Studio':.34,'Downtown':.36,'1899':.40}; PRICE={'Studio':.0322,'Downtown':.0303,'1899':.032,'NMWA':0}
 WKND={'Studio':True,'Downtown':False,'1899':False,'NMWA':True}
@@ -84,7 +84,7 @@ w("## Prime profit, all locations\n"); w("| Cafe | 2026 | 2027 budget | Change |
 for c,p6,p7,s6,s7 in SUM: w(f"| {c} | ${p6:,.0f} | ${p7:,.0f} | {'-' if p7<p6 else '+'}${abs(p7-p6):,.0f} ({100*(p7/p6-1):+.1f}%) | {pct(p6,s6)} | {pct(p7,s7)} |")
 w("\n## Notes\n")
 w("- **Labor is gross:** wages before card tips are applied, the basis the weekly report and scheduling use. Payroll tax and health care are left out. 2026 is Square timecards.")
-w("- **2027 core labor is hours x rate:** the core hours worked on each day's 2026 base date, plus template hours where sales move a week into a higher tier, at current rates plus the pay plan raises. On these hours core labor lands above the top of the range at Studio, Downtown and 1899; whether the ranges move or schedules tighten to the templates is Ryan's open decision.")
+w("- **2027 core labor is hours x rate:** the core hours worked on each day's 2026 base date, plus template hours where sales move a week into a higher tier, at current rates plus the pay plan raises. The scheduling targets are unchanged (Ryan 12/21): Studio 30 to 34%, Downtown 32 to 36%, 1899 35 to 40%. The budget sits a little above them because it carries 2026 hours and slow weeks that run over with Ryan's approval. The target is what the cafes schedule to; the budget is the realistic case, and scheduling to target beats it.")
 w("- **Cost of goods** uses 2026 ratios with the November menu price increase taken out and the Commissary price increases in. The Commissary now charges the cafes more (about $40,000 a year in total, estimated), which offsets most of the price increase. Beverage and food cost lines exclude catering cost, which is its own line in the model.")
 w("- **Guests and average ticket** are walk-in transactions (no invoices); December 2026 is month to date through December 18. 2027 takes each month's 2026 average ticket plus the menu price effect, and derives guests from budgeted walk-in sales.")
 w("- **Months are lumpy** in 2026 cost of goods because inventory is counted monthly. Read the quarter and the year.")
