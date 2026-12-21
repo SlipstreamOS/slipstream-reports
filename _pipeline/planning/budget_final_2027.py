@@ -4,7 +4,7 @@ import openpyxl,os,json,warnings
 from openpyxl.utils import column_index_from_string as ci
 warnings.simplefilter('ignore')
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..')); D=ROOT+'/2027 Planning/'
-wb=openpyxl.load_workbook(os.path.expanduser('~/rc/Slipstream Consolidated Model 2026 v33.xlsx'),data_only=True)
+wb=openpyxl.load_workbook(os.path.expanduser('~/rc/Slipstream Consolidated Model 2026 v34.xlsx'),data_only=True)
 HR=json.load(open(D+'core_labor_hours_2027.json')); PK=json.load(open(D+'package_2027_numbers.json')); LG=json.load(open(D+'labor_gross_2026_2027.json')); a=PK['cases']['a']; TAX=PK['tax']; MT=0.087
 C=wb['Consolidated']; g=lambda ref: float(C[ref].value or 0)
 def s(cafe,r,a_='AF',b_='AQ'): ws=wb[f'Income Statement - {cafe}']; return sum(float(ws.cell(r,c).value or 0) for c in range(ci(a_),ci(b_)+1))
@@ -14,7 +14,7 @@ ni=g('AT106'); ni26=g('AS106'); inc=sum(float(wb['Income Statement - Cafe Mgmt']
 mo=PK['mo']['raise_']*(1+MT); ines=PK['ines']['raise_']*(1+MT); H=PK['health']; tot=a['days_new']+a['levels']+a['lm']+mo+ines+H['added']+a['hospitality2']
 o=[]; w=o.append
 w("# 2027 budget: summary\n")
-w("From the financial chat, Mon 12/21/2026, v1.8. This is Model v33, the realistic budget (Ryan 12/21): core labor built from hours and rates, training at 1.5%, cost of goods on 2026 ratios with the menu price increase taken out and the Commissary price increases in (NMWA at 35% of walk-in sales, catering cost at its 2026 rate). The 28.5% cost of goods figure is a stretch target, not in the budget. Underneath it is Model v30: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16), and Studio closed on Saturday April 17, 2027 for an event. Other Studio closures in 2027 (a few event days, and about a week in January or February for upgrades) are not in the budget because the dates are not set. Health care now has Claire and Josias enrolled (12/18). It is the baseline the Slipstream Share would be measured against. Ryan reviewed the assumptions on 12/18 and is keeping them for now.\n")
+w("From the financial chat, Mon 12/21/2026, v1.9. This is Model v34, the realistic budget (Ryan 12/21): core labor built from hours and rates, training at 1.5%, cost of goods on 2026 ratios with the menu price increase taken out and the Commissary price increases in (NMWA at 35% of walk-in sales, catering cost at its 2026 rate). The 28.5% cost of goods figure is a stretch target, not in the budget. Underneath it is Model v30: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16), and Studio closed on Saturday April 17, 2027 for an event. Other Studio closures in 2027 (a few event days, and about a week in January or February for upgrades) are not in the budget because the dates are not set. Health care now has Claire and Josias enrolled (12/18). It is the baseline the Slipstream Share would be measured against. Ryan reviewed the assumptions on 12/18 and is keeping them for now.\n")
 w("## Result\n")
 w("| | 2026 (11 months actual, December projected) | 2027 budget |\n|---|---|---|")
 w(f"| Net income, all entities | {d(ni26)} | **{d(ni)}** |")
@@ -70,7 +70,7 @@ for lab,v in (("Leadership shifts: 6.5 a week, 8 from July",a['days_new']),("Lev
 w(f"| **Total** | **{d(tot)}** |\n")
 n99=s('1899',89); fee=60000+inc-n99
 w("## 1899 and MRP\n")
-w(f"1899 sales {d(s('1899',35))}; cafe profit to MRP {d(n99)}; fees to Slipstream $60,000 plus {d(inc)} incentive. **MRP's net cost averages {d(fee/12)} a month** ({d(fee)} for the year), against about $4,475 a month in 2026.\n")
+w(f"1899 sales {d(s('1899',35))}; cafe profit to MRP {d(n99)}; fees to Slipstream $60,000 (fixed at $5,000 a month) plus {d(inc)} incentive. **MRP's net cost averages {d(fee/12)} a month** ({d(fee)} for the year), against about $4,475 a month in 2026.\n")
 S9=s('1899',35); cg=(s('1899',43)/S9-0.30)*S9; lb=(LB['1899'][0]-37.5)/100*LB['1899'][1]*(1+TAX)
 w(f"To lower it further: COGS from {100*s('1899',43)/S9:.1f}% to 30% is worth {d(cg/12)} a month; core labor from {LB['1899'][0]:.1f}% to the 37.5% midpoint is worth {d(lb/12)} a month. Both together would bring MRP to about {d((fee-cg-lb)/12)} a month.\n")
 q=sum(sum(float(wb[f'Income Statement - {c}'].cell(35,k).value or 0) for k in range(ci('AI'),ci('AQ')+1)) for c in ('Studio','Downtown','1899','NMWA'))
@@ -92,4 +92,4 @@ w(f"2. **The cushion is thin.** {d(ni-120000)} after the founder salary is about
 w(f"3. **NMWA is concentrated.** It earns {d(s('NMWA',96))}, second only to Studio, and {d(s('NMWA',30))} of its sales is catering from one client.")
 w(f"4. **1899 does not reach the MRP goal on this budget.** Net cost stays about {d(fee/12)} a month even with strong sales growth. Getting it lower needs the COGS and labor moves above, or a separate plan.")
 w("5. **Freeze the budget once, at the December close in mid-January.** That pass picks up December actuals (December 2026 is still a projection in the base), the first clean read on the price increase, theoretical COGS and any closure dates. After that it should not move, so the Share and monthly variances have a fixed baseline.\n")
-out=D+'2027 Budget - Summary (12-21) v1.8.md'; open(out,'w').write("\n".join(o)+"\n"); print(out)
+out=D+'2027 Budget - Summary (12-21) v1.9.md'; open(out,'w').write("\n".join(o)+"\n"); print(out)
