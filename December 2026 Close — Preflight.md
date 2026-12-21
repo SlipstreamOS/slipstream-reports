@@ -111,3 +111,10 @@ Carried from the November 2026 close (Dec 1, 2026).
 - Result: every cafe ahead of 2026 on prime profit; 2027 net income $239,758 ($119,758 after the founder salary).
 - Rule from now on: the budget's core labor must equal what the team schedules to (gross wages vs projected walk-in, projections workbook labor column); every budget version is checked cafe by cafe against 2026 prime profit.
 - At the December close: check theoretical COGS (Menu & Costing workbook, December Commissary prices) against the 28.5% glide.
+
+## Model v32 replaces v31 (12/21/2026, later)
+
+- Ryan rejected the goal budget: labor must be built on real hours and schedules, training stays 1.5%, COGS 28.5% is a stretch only, budget must be realistic. Model v32: core labor = hours x rate (`core_labor_hours_2027.py`), COGS back on the v30 basis, NMWA held at 26.7%. 2027 net income $201,264.
+- Findings Ryan must decide on: (1) on 2026 hours plus raises core labor is Studio 34.6%, Downtown 38.9%, 1899 41.7% of walk-in, above the ranges; the Sep templates fit the ranges but need 8 / 20 / 10 fewer hours a week. (2) The Commissary price increases move an estimated $40K to $48K a year onto the cafes, so Studio and Downtown prime profit is below 2026 as booked.
+- At the December close: measure the real Commissary charge by cafe for December (Commissary food sales by cafe against each cafe's food sales) and reset each cafe's food cost ratio; rerun `core_labor_hours_2027.py` with full December timecards; check the December 38.5% Commissary ratio (D21 on the Commissary income statement).
+- Projections workbook v1.19 still shows range tops as the 2027 labor target (C3); update it when Ryan decides on the ranges.
