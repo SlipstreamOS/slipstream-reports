@@ -104,3 +104,10 @@ Carried from the November 2026 close (Dec 1, 2026).
 - Ryan 12/18: Claire and Josias signed up for health care at the same cost as Michelle and Mo today. Priced as the current DC Health Link bill ($1,134.86 a month) again for the two of them, employer share 35%: $9,533 for 2027 (Projections row 36, `model_set_health_2027.py`). Check the January DC Health Link bill against $2,269.72 a month and the ADP deductions against 65% of it.
 - Ryan is keeping the other budget assumptions for now. Model v30 net income $177,426. Plan: freeze the budget once at the December close (December actuals, price increase read, theoretical COGS, closure dates), then leave it fixed.
 - Budget summary v1.5 is the version shared with the 2027 planning chat.
+
+## Model v31, Projections v1.19, budget summary v1.6 (12/21/2026)
+
+- Ryan 12/21: the v30 budget had every cafe below 2026 on prime profit. Rebuilt as a goal budget (Model v31): core labor = gross wages incl. raises at the range top (Studio 34%, Downtown 36%, 1899 40%) on walk-in sales, no labor on catering, training 1%, COGS gliding to 28.5% by July (1899 30%, NMWA 26.5%). Projections workbook C3 on the 2027 tabs set to the same range tops (Studio was 36%, 1899 50%).
+- Result: every cafe ahead of 2026 on prime profit; 2027 net income $239,758 ($119,758 after the founder salary).
+- Rule from now on: the budget's core labor must equal what the team schedules to (gross wages vs projected walk-in, projections workbook labor column); every budget version is checked cafe by cafe against 2026 prime profit.
+- At the December close: check theoretical COGS (Menu & Costing workbook, December Commissary prices) against the 28.5% glide.

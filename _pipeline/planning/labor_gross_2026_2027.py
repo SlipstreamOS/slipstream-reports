@@ -2,8 +2,8 @@
 """Gross labor by cafe and month, 2026 (Jan-Nov books + Square, Dec model projection) and 2027 budget (Model v30), for the 2027 people plans.
 Gross = wages before tips are applied: QuickBooks 60105 FOH is net of credit card tips (tips count toward the guaranteed rate),
 so core gross = 60105 + tips. 60130 leadership shifts and 60145 training carry no tips and are already gross.
-2026 Jan-Jul: the books had no 60130/60145 yet, so 60105 + tips is split by each month's Square timecard wages (Manager/admin -> leadership, Training -> training).
-2026 Aug-Nov: books as posted, tips from Square. Dec 2026 and 2027: model; tips at the model's own rate (Studio 12.3%, Downtown 12.8%, 1899 11.2% of total sales,
+2026 Jan-Nov: Square timecard wages (hours x rate), the weekly report's basis (Ryan 12/21: the team schedules gross rates against projected sales).
+Books basis (60105 + card tips + 60130 + 60145) is kept per month as a check. Dec 2026 and 2027: model; tips at the model's own rate (Studio 12.3%, Downtown 12.8%, 1899 11.2% of total sales,
 the model's IS!D48 rate); here tips are the 2026 actual card-tip rate on walk-in sales (NMWA: Sep-Nov), since catering carries no card tips.
 Writes 2027 Planning/labor_gross_2026_2027.json and prints the tables."""
 import os,sys,json,csv,glob,collections,datetime as dt,warnings,openpyxl
@@ -49,11 +49,10 @@ for c in CAFES:
             if actual: tp=tips[(c,m)]; src='books + Square tips'
             else: tp=nr*(S[i]-CAT[i]); src='model, tips at the 2026 rate on walk-in sales'
             core,lead,train=F[i]+tp,L[i],T[i]
-            if actual and m<=7:
-                pool=F[i]+tp; q=[sq[(c,m,b)] for b in ('core','lead','train')]; qs=sum(q)
-                if qs>0: core,lead,train=pool*q[0]/qs,pool*q[1]/qs,pool*q[2]/qs
-                src='books + Square tips, split by Square timecards'
-            M.append(dict(tiprate=nr,month=m,sales=S[i],walkin=S[i]-CAT[i],tips=tp,core=core,lead=lead,train=train,gross=core+lead+train,tax=TAX[i],health=HL[i],lm60125=LM[i],
+            books=F[i]+tp+L[i]+T[i]                                        # books basis: 60105 + card tips + 60130 + 60145
+            if actual:                                                     # the team's basis (weekly report): Square timecard wages, hours x rate
+                core,lead,train=sq[(c,m,'core')],sq[(c,m,'lead')],sq[(c,m,'train')]; src='Square timecards (weekly report basis)'
+            M.append(dict(books_gross=books if actual else None,tiprate=nr,month=m,sales=S[i],walkin=S[i]-CAT[i],tips=tp,core=core,lead=lead,train=train,gross=core+lead+train,tax=TAX[i],health=HL[i],lm60125=LM[i],
                           total_labor_model=TOT[i],sq_core=sq[(c,m,'core')] if actual else None,sq_lead=sq[(c,m,'lead')] if actual else None,sq_train=sq[(c,m,'train')] if actual else None,src=src))
         o[y]=M
     out[c]=o
