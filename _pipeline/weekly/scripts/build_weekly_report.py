@@ -626,7 +626,7 @@ def main():
         "NMWA SALES: $620 of core sales on 63 transactions against a $992 plan. Sun 12/13 did $80 against a $248 plan (Sun 12/6 did $1,477), Thu 12/17 $219, Fri 12/18 $116 and Sat 12/19 $204.",
         "NMWA STAFFING: two people on Sat 12/19 (the rule is one): a barista shift plus a 5.4 hour Manager shift ($136, counted as Admin), on $204 of sales.",
         "FILTER COFFEE slipped at all three cafes: Downtown 12% beyond Cruise Control (from 22%, 193 hot filter cups), Studio 20% (from 28%) and 1899 Penn 28% (from 30%).",
-        "HOLIDAY WEEKS AHEAD: Downtown's plan for Dec 20 to 26 is $1,412 and 1899 Penn's is $1,373, with no plan for either after that; Studio is $6,048 then $5,273. The projections have no 2027 days, so Jan 3 on shows no plan. Schedule to section 5.",
+        "HOLIDAY WEEKS AHEAD: Downtown's plan for Dec 20 to 26 is $1,412 and 1899 Penn's is $1,373, and both have no plan Dec 27 to Jan 2 (planned holiday closure). Studio is $6,048 then $8,340. The 2027 plan picks up Jan 4: Downtown $7,200, Studio $10,346 and 1899 Penn $3,779 for Jan 3 to 9. Schedule to section 5.",
         "TIMECARD: (1) Long shifts at Downtown: Melvin Gutierrez Mon 12/14, Production Line 6:16 am to 4:32 pm (10.3h), the fourth Monday in a row, and Tue 12/15, 6:27 am to 4:34 pm (10.1h); Nely Alcantara Fri 12/18, 6:16 am to 4:06 pm (9.8h) and Thu 12/17 to 3:22 pm (9.1h). (2) 1899 Penn clock-outs after the 3 pm close: Kesi Harford Thu 12/17 out 4:07 pm (8.2h); Eli Schug Mon 12/14 3:33 pm, Wed 12/16 3:29 pm (9.3h) and Fri 12/18 3:43 pm; Opal Payne Tue 12/15 3:35 pm; Ryan Moore Tue 12/15 3:26 pm. (3) Gricelda Hernandez punched Production Barista or Production Line at Downtown Mon 12/14 to Wed 12/16 (about 22.8h, about $576 at her $25.25 rate, counted in core) and Manager Thu, Fri and at NMWA Sat; confirm the job titles. (4) Daisy Hand, Studio Mon 12/14: the 6:30 am clock-in was entered at 8:47 am and edited; confirm the hours. (5) Eli Schug, 1899 Penn Tue 12/15, a Manager shift 9:05 am to 12:59 pm (counted as Admin); confirm.",
     ]
     for w in watches:
@@ -1181,7 +1181,7 @@ def main():
         "Targets: core wages divided by core walk-in sales. Downtown 32% to 36% (max 38%), Studio 30% to 34% (max 36%), 1899 Penn 35% to 40% (max 42%). NMWA: staffing rule, no %. Green = inside range or better; amber = over range, under max; red = over max (needs Ryan's pre-approval).",
         "Core excludes Admin (Manager or admin job title: Downtown $347, Studio $334, 1899 Penn $95, NMWA $136) and Training; salaried pay is not in Square timecards.",
         "Prime Cost uses CORE labor, the same basis as the labor scorecard. 1899 Penn's Prime band runs to 65% healthy, in line with its labor range.",
-        "PROJECTIONS: plans and section 5 read 2026 Projections.xlsx from the Slipstream Projections folder in Drive (downloaded Dec 19). It has no 2027 days yet, so Jan 3 on shows no plan.",
+        "PROJECTIONS: plans and section 5 read 2026 Projections.xlsx from the Slipstream Projections folder in Drive (downloaded Dec 19), now reading both the 2026 and 2027 cafe tabs.",
         "Section 5 dollars = projected sales times the cafe's low/high/max %. The workbook's Labor Proj column is not used.",
     ]
     for c in caveats:

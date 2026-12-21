@@ -4,8 +4,9 @@ Single source of truth: `Weekly and Monthly Reports/Projections/2026 Projections
 Auto-picks the highest v-number in the folder so future drops (v1.2, v1.3, ...)
 are picked up without pipeline edits.
 
-Workbook layout (verified v1.1, 2026-04-22):
-  Per-cafe tabs:  "Downtown 2026", "Studio 2026", "1899 2026", "NMWA 2026"
+Workbook layout (verified v1.1, 2026-04-22; 2027 tabs added Dec 2026):
+  Per-cafe tabs:  "Downtown 2026", "Studio 2026", "1899 2026", "NMWA 2026",
+                  plus "<cafe> 2027" etc. (same columns; all year tabs are read)
   Row 5 header row. Row 6+ daily rows.
   Col F (6) = 2026 date (datetime)
   Col G (7) = Sales projection ($)
@@ -179,22 +180,28 @@ def load_projections(start_date, end_date, cafes=None):
 
     out = {c: {} for c in cafes}
     for cafe in cafes:
-        sheet = CAFE_TO_SHEET.get(cafe)
-        if sheet is None or sheet not in wb.sheetnames:
+        # Read every year tab for the cafe ("Downtown 2026", "Downtown 2027", ...)
+        # so windows that cross New Year pick up next year's plan (Dec 2026).
+        base = CAFE_TO_SHEET.get(cafe)
+        if base is None:
             continue
-        ws = wb[sheet]
-        for r in range(DATA_START_ROW, ws.max_row + 1):
-            d = ws.cell(r, COL_DATE).value
-            if not isinstance(d, datetime):
-                continue
-            day = d.date()
-            if start_date <= day <= end_date:
-                s = ws.cell(r, COL_SALES).value
-                l = ws.cell(r, COL_LABOR).value
-                out[cafe][day.isoformat()] = {
-                    "sales": float(s) if isinstance(s, (int, float)) else 0.0,
-                    "labor": float(l) if isinstance(l, (int, float)) else 0.0,
-                }
+        prefix = base.rsplit(" ", 1)[0]
+        year_tabs = sorted(n for n in wb.sheetnames
+                           if re.fullmatch(re.escape(prefix) + r" \d{4}", n))
+        for sheet in year_tabs:
+          ws = wb[sheet]
+          for r in range(DATA_START_ROW, ws.max_row + 1):
+              d = ws.cell(r, COL_DATE).value
+              if not isinstance(d, datetime):
+                  continue
+              day = d.date()
+              if start_date <= day <= end_date:
+                  s = ws.cell(r, COL_SALES).value
+                  l = ws.cell(r, COL_LABOR).value
+                  out[cafe][day.isoformat()] = {
+                      "sales": float(s) if isinstance(s, (int, float)) else 0.0,
+                      "labor": float(l) if isinstance(l, (int, float)) else 0.0,
+                  }
 
     # Fill any missing day with zeros so callers can iterate cleanly.
     day = start_date
