@@ -124,3 +124,9 @@ Carried from the November 2026 close (Dec 1, 2026).
 - Ryan: likes the realistic budget; scheduling targets stay as they are (Studio 30 to 34%, Downtown 32 to 36%, 1899 35 to 40%); 1899 labor left as budgeted; prime cost for the cafes = COGS + core labor only (leadership and training outside); NMWA COGS 35% of walk-in + catering at its 2026 rate; 1899 management fee fixed at $5,000.
 - Shared with the 2027 planning chat: `2027 Location Financial Summary - 2026 and 2027 Budget (12-21) v1.2.md` (no pay detail).
 - Model v34: 2027 net income $202,297. Projections workbook C3 (range tops) is right as is.
+
+## Model v35: Commissary at a $7,500 loss (12/21/2026)
+
+- Ryan: a $5K to $10K Commissary loss for 2027 is more realistic than breakeven. v35 lowers the Commissary food sales share from 38.48% to 36.24% of cafe food sales with cost dollars unchanged. Cafe food cost not changed. 2027 net income $191,753.
+- Checked in Square 12/21: October to November Commissary prices rose 18 to 19% like for like (matches 17.7%); November volume was 24% below October at constant prices. December Commissary orders are not in Square until the close.
+- At the December close: measure the December price increase item by item against November (the 21.2%), December Commissary sales as a share of cafe food sales, by cafe, and true up the Commissary and the cafes' food cost together.
