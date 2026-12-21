@@ -1,14 +1,14 @@
 # 2027 budget: summary
 
-From the financial chat, Mon 12/21/2026, v1.7. This is Model v32, the realistic budget (Ryan 12/21): core labor built from hours and rates, training at 1.5%, cost of goods on 2026 ratios with the menu price increase taken out and the Commissary price increases in (NMWA held at its 2026 level). The 28.5% cost of goods figure is a stretch target, not in the budget. Underneath it is Model v30: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16), and Studio closed on Saturday April 17, 2027 for an event. Other Studio closures in 2027 (a few event days, and about a week in January or February for upgrades) are not in the budget because the dates are not set. Health care now has Claire and Josias enrolled (12/18). It is the baseline the Slipstream Share would be measured against. Ryan reviewed the assumptions on 12/18 and is keeping them for now.
+From the financial chat, Mon 12/21/2026, v1.8. This is Model v33, the realistic budget (Ryan 12/21): core labor built from hours and rates, training at 1.5%, cost of goods on 2026 ratios with the menu price increase taken out and the Commissary price increases in (NMWA at 35% of walk-in sales, catering cost at its 2026 rate). The 28.5% cost of goods figure is a stretch target, not in the budget. Underneath it is Model v30: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16), and Studio closed on Saturday April 17, 2027 for an event. Other Studio closures in 2027 (a few event days, and about a week in January or February for upgrades) are not in the budget because the dates are not set. Health care now has Claire and Josias enrolled (12/18). It is the baseline the Slipstream Share would be measured against. Ryan reviewed the assumptions on 12/18 and is keeping them for now.
 
 ## Result
 
 | | 2026 (11 months actual, December projected) | 2027 budget |
 |---|---|---|
-| Net income, all entities | $164,537 | **$201,264** |
-| After a $120K founder salary | | **$81,264** |
-| Cafes (Studio, Downtown, NMWA) | $298,524 | $278,451 |
+| Net income, all entities | $164,537 | **$204,097** |
+| After a $120K founder salary | | **$84,097** |
+| Cafes (Studio, Downtown, NMWA) | $298,524 | $281,284 |
 | Cafe Mgmt (1899 fee and incentive) | $66,975 | $72,701 |
 | Commissary | -$43,533 | $3,044 |
 | SRP | -$4,316 | $4,956 |
@@ -33,9 +33,9 @@ The founder salary is before employer payroll tax (about $9,600 if paid as wages
 | Studio | 29.9% | 29.3% | 34.6% | 30 to 34% | 34.2% | 3.8% | 1.5% | $112,893 |
 | Downtown | 30.6% | 31.3% | 38.9% | 32 to 36% | 37.6% | 4.5% | 1.5% | $72,011 |
 | 1899 | 33.6% | 36.4% | 41.7% | 35 to 40% | 45.0% | 4.8% | 1.5% | $21,998 to MRP |
-| NMWA | 26.7% | | staffing rule | | | | | $93,547 |
+| NMWA | 24.5% | | staffing rule | | | | | $96,380 |
 
-- **COGS** is the 2026 cost ratios with the November 23 menu price increase taken out and the Commissary price increases in. The two are about the same size, so cost of goods % does not fall at Studio. The stretch target stays 28.5%; it is not budgeted. NMWA is held at its 2026 level.
+- **COGS** is the 2026 cost ratios with the November 23 menu price increase taken out and the Commissary price increases in. The two are about the same size, so cost of goods % does not fall at Studio. The stretch target stays 28.5%; it is not budgeted. NMWA is 35% of walk-in sales plus catering cost at its 2026 rate (17.1% of catering sales).
 - **Core labor** is hours x rate: the core hours worked on each day's 2026 base date, plus template hours where sales move up a tier, at current rates plus the pay plan raises. See the table below. No separate labor for catering.
 - **Training** is 1.5% of sales.
 
@@ -57,7 +57,7 @@ Decision needed: move the ranges to where real hours land (about Studio 31 to 35
 |---|---|---|
 | Walk-in sales | Day by day in the projections workbook: the 2026 same weekday (one-off days and holiday shifts taken out), times menu price and guest growth. 1899 from its second-half 2026 run rate. NMWA from museum visitors x conversion x average ticket. | Projections workbook, 2027 tabs |
 | Catering and events | A yearly plan per cafe, spread by the 2026 monthly shape. | Model Projections D39:D41 (NMWA row 14) |
-| Cost of goods | Coffee and food cost from 2026 ratios less the November menu price increase, with food cost raised for the Commissary price increases; catering cost as a % of catering sales. NMWA held at 26.7% of sales. | Model income statements D37, D39, D41; Projections D43:D45 and row 56 |
+| Cost of goods | Coffee and food cost from 2026 ratios less the November menu price increase, with food cost raised for the Commissary price increases; catering cost as a % of catering sales. NMWA: 35% of walk-in sales plus 17.1% of catering sales. | Model income statements D37, D39, D41; Projections D43:D45 and row 56 |
 | Core labor (FOH) | Hours x rate by month (2026 hours on each base day, template step-ups, current rates, pay plan raises), less expected card tips because the books show FOH net of tips. | Model Projections rows 63 to 71; _pipeline/planning/core_labor_hours_2027.py |
 | Leadership shifts (60130) | The people plan: shifts a week per leader x their rate x level timeline. | _pipeline/planning/people_package_2027.py |
 | Training (60145) | 1.5% of sales. | Model Projections D51 |
@@ -115,8 +115,8 @@ Employer share goes from 25% to 35%. Claire and Josias join at the same cost as 
 ## Comments from the financial chat
 
 1. **The budget is realistic on labor and cost of goods.** The upside is in hours (scheduling to the templates) and in the 28.5% cost of goods stretch, neither of which is counted.
-2. **The cushion is thin.** $81,264 after the founder salary is about 5% of cafe sales. Prices are already in place, so the risk sits in guest growth (4% at Studio, 2.5% at Downtown).
-3. **NMWA is concentrated.** It earns $93,547, second only to Studio, and $74,600 of its sales is catering from one client.
+2. **The cushion is thin.** $84,097 after the founder salary is about 6% of cafe sales. Prices are already in place, so the risk sits in guest growth (4% at Studio, 2.5% at Downtown).
+3. **NMWA is concentrated.** It earns $96,380, second only to Studio, and $74,600 of its sales is catering from one client.
 4. **1899 does not reach the MRP goal on this budget.** Net cost stays about $4,075 a month even with strong sales growth. Getting it lower needs the COGS and labor moves above, or a separate plan.
 5. **Freeze the budget once, at the December close in mid-January.** That pass picks up December actuals (December 2026 is still a projection in the base), the first clean read on the price increase, theoretical COGS and any closure dates. After that it should not move, so the Share and monthly variances have a fixed baseline.
 

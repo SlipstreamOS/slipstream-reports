@@ -4,7 +4,7 @@ usage: location_summary_2027.py <model version> <recalculated projections workbo
 Prime cost = cost of goods + CORE labor (the weekly report's basis). Leadership shifts and training are shown below it and are not in prime."""
 import os,sys,json,csv,collections,datetime as dt,warnings,openpyxl
 warnings.simplefilter('ignore')
-ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..')); D=ROOT+'/2027 Planning/'; V=sys.argv[1]; VER='v1.0'
+ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..')); D=ROOT+'/2027 Planning/'; V=sys.argv[1]; VER='v1.1'
 J=json.load(open(D+'labor_gross_2026_2027.json')); wb=openpyxl.load_workbook(os.path.expanduser(f'~/rc/Slipstream Consolidated Model 2026 v{V}.xlsx'),data_only=True); pw=openpyxl.load_workbook(sys.argv[2],data_only=True)
 CAFES=['Studio','Downtown','1899','NMWA']; DM={'Studio':'Studio','Downtown':'Downtown','1899':'1899 Penn','NMWA':'NMWA'}; TOP={'Studio':.34,'Downtown':.36,'1899':.40}; PRICE={'Studio':.0322,'Downtown':.0303,'1899':.032,'NMWA':0}
 WKND={'Studio':True,'Downtown':False,'1899':False,'NMWA':True}
@@ -54,7 +54,12 @@ for c in CAFES:
     for nm,we in G:
         R.append((f'{nm} guests per day',[guests(y,rg,we)[0] for _,y,rg in cols],guests(2026,range(12),we)[0],guests(2027,range(12),we)[0],'n'))
         R.append((f'{nm} average ticket',[guests(y,rg,we)[1] for _,y,rg in cols],guests(2026,range(12),we)[1],guests(2027,range(12),we)[1],'$'))
-    R.append(line('Beverage cost, % of beverage sales',lambda y,rg: (sum(BV[y][0][i] for i in rg),sum(BV[y][1][i] for i in rg)),'r')); R.append(line('Food cost, % of food sales',lambda y,rg: (sum(FD[y][0][i] for i in rg),sum(FD[y][1][i] for i in rg)),'r'))
+    CC={y:[a+b+x for a,b,x in zip(row(c,37,y),row(c,39,y),row(c,42,y))] for y in (2026,2027)}; KC={y:row(c,41,y) for y in (2026,2027)}
+    if c=='NMWA':
+        CC[2027]=[0.35*(x-y) for x,y in zip(S[2027],CAT[2027])]; KC[2027]=[t-x for t,x in zip(CG[2027],CC[2027])]   # the model scales its lines to this blend; show the inputs
+        R.append(line('Core cost of goods, % of walk-in sales',lambda y,rg: (sum(CC[y][i] for i in rg if S[y][i]-CAT[y][i]>0),sum(S[y][i]-CAT[y][i] for i in rg if S[y][i]-CAT[y][i]>0)),'r')); R.append(line('Catering cost, % of catering sales',lambda y,rg: (sum(KC[y][i] for i in rg),sum(CAT[y][i] for i in rg)),'r'))
+    else: R.append(line('Beverage cost, % of beverage sales',lambda y,rg: (sum(BV[y][0][i] for i in rg),sum(BV[y][1][i] for i in rg)),'r')); 
+    if c!='NMWA': R.append(line('Food cost, % of food sales',lambda y,rg: (sum(FD[y][0][i] for i in rg),sum(FD[y][1][i] for i in rg)),'r'))
     R.append(line('Cost of goods',lambda y,rg: sm(CG,y,rg),'pct')); R.append(line('Cost of goods, % of sales',lambda y,rg: (sm(CG,y,rg),sm(S,y,rg)),'r'))
     R.append(line('Core labor (gross)',lambda y,rg: lb('core',y,rg),'pct'))
     if c in TOP:
@@ -73,7 +78,7 @@ for c in CAFES:
         if c=='NMWA' and lab.startswith(('Weekday','Weekend')) : ch=''
         w(f"| {lab} | "+" | ".join(cells)+f" | {ch} |")
     p6=sum(S[2026])-sum(CG[2026])-lb('core',2026,range(12)); p7=sum(S[2027])-sum(CG[2027])-lb('core',2027,range(12)); SUM.append((c,p6,p7,sum(S[2026]),sum(S[2027])))
-    note={'Studio':'Studio is closed April 17, 2027 for an event. Other closures (event days, the upgrade week) are not in the budget yet.','Downtown':"Downtown's core hours also produce its catering, which the walk-in % does not count; the % of total sales line shows it with catering included.",'1899':'1899 sales are built from its second-half 2026 run rate. 2026 first-half months were still ramping up.','NMWA':'NMWA 2026 percentages are not comparable: the cafe was not trading normally until the summer and most 2026 sales were catering for the museum. Labor follows the staffing rule (one person a day, two on community days), not a % target. Cost of goods is held at its 2026 level.'}[c]
+    note={'Studio':'Studio is closed April 17, 2027 for an event. Other closures (event days, the upgrade week) are not in the budget yet.','Downtown':"Downtown's core hours also produce its catering, which the walk-in % does not count; the % of total sales line shows it with catering included.",'1899':'1899 sales are built from its second-half 2026 run rate. 2026 first-half months were still ramping up.','NMWA':'NMWA 2026 percentages are not comparable: the cafe was not trading normally until the summer and most 2026 sales were catering for the museum. Labor follows the staffing rule (one person a day, two on community days), not a % target. 2027 cost of goods is 35% of walk-in sales (2026 ran in the mid 40s once the cafe was open) and catering cost at its 2026 share of catering sales. 2026 catering cost posts in different months from the sales, so read its year figure.'}[c]
     w(f"\n{note}\n")
 w("## Prime profit, all locations\n"); w("| Cafe | 2026 | 2027 budget | Change | Prime margin 2026 | Prime margin 2027 |\n|---|---|---|---|---|---|")
 for c,p6,p7,s6,s7 in SUM: w(f"| {c} | ${p6:,.0f} | ${p7:,.0f} | {'-' if p7<p6 else '+'}${abs(p7-p6):,.0f} ({100*(p7/p6-1):+.1f}%) | {pct(p6,s6)} | {pct(p7,s7)} |")

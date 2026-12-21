@@ -4,7 +4,7 @@ import openpyxl,os,json,warnings
 from openpyxl.utils import column_index_from_string as ci
 warnings.simplefilter('ignore')
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..')); D=ROOT+'/2027 Planning/'
-wb=openpyxl.load_workbook(os.path.expanduser('~/rc/Slipstream Consolidated Model 2026 v32.xlsx'),data_only=True)
+wb=openpyxl.load_workbook(os.path.expanduser('~/rc/Slipstream Consolidated Model 2026 v33.xlsx'),data_only=True)
 HR=json.load(open(D+'core_labor_hours_2027.json')); PK=json.load(open(D+'package_2027_numbers.json')); LG=json.load(open(D+'labor_gross_2026_2027.json')); a=PK['cases']['a']; TAX=PK['tax']; MT=0.087
 C=wb['Consolidated']; g=lambda ref: float(C[ref].value or 0)
 def s(cafe,r,a_='AF',b_='AQ'): ws=wb[f'Income Statement - {cafe}']; return sum(float(ws.cell(r,c).value or 0) for c in range(ci(a_),ci(b_)+1))
@@ -14,7 +14,7 @@ ni=g('AT106'); ni26=g('AS106'); inc=sum(float(wb['Income Statement - Cafe Mgmt']
 mo=PK['mo']['raise_']*(1+MT); ines=PK['ines']['raise_']*(1+MT); H=PK['health']; tot=a['days_new']+a['levels']+a['lm']+mo+ines+H['added']+a['hospitality2']
 o=[]; w=o.append
 w("# 2027 budget: summary\n")
-w("From the financial chat, Mon 12/21/2026, v1.7. This is Model v32, the realistic budget (Ryan 12/21): core labor built from hours and rates, training at 1.5%, cost of goods on 2026 ratios with the menu price increase taken out and the Commissary price increases in (NMWA held at its 2026 level). The 28.5% cost of goods figure is a stretch target, not in the budget. Underneath it is Model v30: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16), and Studio closed on Saturday April 17, 2027 for an event. Other Studio closures in 2027 (a few event days, and about a week in January or February for upgrades) are not in the budget because the dates are not set. Health care now has Claire and Josias enrolled (12/18). It is the baseline the Slipstream Share would be measured against. Ryan reviewed the assumptions on 12/18 and is keeping them for now.\n")
+w("From the financial chat, Mon 12/21/2026, v1.8. This is Model v33, the realistic budget (Ryan 12/21): core labor built from hours and rates, training at 1.5%, cost of goods on 2026 ratios with the menu price increase taken out and the Commissary price increases in (NMWA at 35% of walk-in sales, catering cost at its 2026 rate). The 28.5% cost of goods figure is a stretch target, not in the budget. Underneath it is Model v30: the 12/11 budget with NMWA walk-in sales from museum visitors and conversion (12/15), and 2026 one-off days and holiday shifts taken out of the 2027 base (12/16), and Studio closed on Saturday April 17, 2027 for an event. Other Studio closures in 2027 (a few event days, and about a week in January or February for upgrades) are not in the budget because the dates are not set. Health care now has Claire and Josias enrolled (12/18). It is the baseline the Slipstream Share would be measured against. Ryan reviewed the assumptions on 12/18 and is keeping them for now.\n")
 w("## Result\n")
 w("| | 2026 (11 months actual, December projected) | 2027 budget |\n|---|---|---|")
 w(f"| Net income, all entities | {d(ni26)} | **{d(ni)}** |")
@@ -37,7 +37,7 @@ for c in ('Studio','Downtown','1899'):
     S=s(c,35); Wk=t_(c,'2027','walkin'); core=100*t_(c,'2027','core')/Wk; LB[c]=(core,Wk)
     w(f"| {c} | {100*s(c,43)/S:.1f}% | {100*s(c,43,'S','AD')/s(c,35,'S','AD'):.1f}% | {core:.1f}% | {RNG[c]} | {ACT[c]}% | {100*s(c,MG[c])/S:.1f}% | {100*s(c,TR[c])/S:.1f}% | {d(s(c,96)) if c!='1899' else d(s(c,89))+' to MRP'} |")
 w(f"| NMWA | {100*s('NMWA',43)/s('NMWA',35):.1f}% | | staffing rule | | | | | {d(s('NMWA',96))} |")
-w("\n- **COGS** is the 2026 cost ratios with the November 23 menu price increase taken out and the Commissary price increases in. The two are about the same size, so cost of goods % does not fall at Studio. The stretch target stays 28.5%; it is not budgeted. NMWA is held at its 2026 level.")
+w("\n- **COGS** is the 2026 cost ratios with the November 23 menu price increase taken out and the Commissary price increases in. The two are about the same size, so cost of goods % does not fall at Studio. The stretch target stays 28.5%; it is not budgeted. NMWA is 35% of walk-in sales plus catering cost at its 2026 rate (17.1% of catering sales).")
 w("- **Core labor** is hours x rate: the core hours worked on each day's 2026 base date, plus template hours where sales move up a tier, at current rates plus the pay plan raises. See the table below. No separate labor for catering.")
 w("- **Training** is 1.5% of sales.\n")
 w("## Core labor from hours, against the ranges\n")
@@ -51,7 +51,7 @@ w("## How each cafe's 2027 line is built\n")
 w("| Line | How the budget sets it | Where to change it |\n|---|---|---|")
 w("| Walk-in sales | Day by day in the projections workbook: the 2026 same weekday (one-off days and holiday shifts taken out), times menu price and guest growth. 1899 from its second-half 2026 run rate. NMWA from museum visitors x conversion x average ticket. | Projections workbook, 2027 tabs |")
 w("| Catering and events | A yearly plan per cafe, spread by the 2026 monthly shape. | Model Projections D39:D41 (NMWA row 14) |")
-w("| Cost of goods | Coffee and food cost from 2026 ratios less the November menu price increase, with food cost raised for the Commissary price increases; catering cost as a % of catering sales. NMWA held at 26.7% of sales. | Model income statements D37, D39, D41; Projections D43:D45 and row 56 |")
+w("| Cost of goods | Coffee and food cost from 2026 ratios less the November menu price increase, with food cost raised for the Commissary price increases; catering cost as a % of catering sales. NMWA: 35% of walk-in sales plus 17.1% of catering sales. | Model income statements D37, D39, D41; Projections D43:D45 and row 56 |")
 w("| Core labor (FOH) | Hours x rate by month (2026 hours on each base day, template step-ups, current rates, pay plan raises), less expected card tips because the books show FOH net of tips. | Model Projections rows 63 to 71; _pipeline/planning/core_labor_hours_2027.py |")
 w("| Leadership shifts (60130) | The people plan: shifts a week per leader x their rate x level timeline. | _pipeline/planning/people_package_2027.py |")
 w("| Training (60145) | 1.5% of sales. | Model Projections D51 |")
@@ -92,4 +92,4 @@ w(f"2. **The cushion is thin.** {d(ni-120000)} after the founder salary is about
 w(f"3. **NMWA is concentrated.** It earns {d(s('NMWA',96))}, second only to Studio, and {d(s('NMWA',30))} of its sales is catering from one client.")
 w(f"4. **1899 does not reach the MRP goal on this budget.** Net cost stays about {d(fee/12)} a month even with strong sales growth. Getting it lower needs the COGS and labor moves above, or a separate plan.")
 w("5. **Freeze the budget once, at the December close in mid-January.** That pass picks up December actuals (December 2026 is still a projection in the base), the first clean read on the price increase, theoretical COGS and any closure dates. After that it should not move, so the Share and monthly variances have a fixed baseline.\n")
-out=D+'2027 Budget - Summary (12-21) v1.7.md'; open(out,'w').write("\n".join(o)+"\n"); print(out)
+out=D+'2027 Budget - Summary (12-21) v1.8.md'; open(out,'w').write("\n".join(o)+"\n"); print(out)

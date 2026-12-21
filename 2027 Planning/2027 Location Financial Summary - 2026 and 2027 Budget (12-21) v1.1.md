@@ -1,6 +1,6 @@
 # Location financial summary: 2026 and the 2027 budget
 
-From the financial chat, Mon 12/21/2026, v1.0. Budget Model v32 (realistic basis: core labor from hours and rates, training 1.5%, cost of goods with the menu price increase and the Commissary price increases). Dollars in thousands. 2026 is January to November actual plus a December projection. No individual pay.
+From the financial chat, Mon 12/21/2026, v1.1. Budget Model v33 (realistic basis: core labor from hours and rates, training 1.5%, cost of goods with the menu price increase and the Commissary price increases). Dollars in thousands. 2026 is January to November actual plus a December projection. No individual pay.
 
 **Prime cost is cost of goods plus core labor**, the basis the cafes budget and schedule on and the weekly report uses. Leadership shifts and training are shown below the prime lines and are not part of it.
 
@@ -92,19 +92,19 @@ Downtown's core hours also produce its catering, which the walk-in % does not co
 | Weekday average ticket | $7.68 | $9.40 | $8.55 | $8.55 | $8.55 | $8.55 | $8.55 | $8.55 | $6.49 | $8.08 | $8.39 | $7.81 | $9.42 | $9.40 | $7.84 | $8.31 |  |
 | Weekend guests per day | 21 | 45 | 40 | 31 | 39 | 24 | 24 | 21 | 22 | 19 | 22 | 26 | 28 | 34 | 23 | 27 |  |
 | Weekend average ticket | $8.33 | $9.01 | $8.89 | $8.89 | $8.89 | $8.89 | $8.89 | $8.89 | $8.32 | $8.99 | $9.03 | $8.91 | $8.80 | $9.01 | $8.47 | $8.87 |  |
-| Beverage cost, % of beverage sales | 47.3% | 20.0% | 14.2% | 13.3% | 14.0% | 13.5% | 13.4% | 22.0% | 22.6% | 22.2% | 13.0% | 13.8% | 13.6% | 22.8% | 44.0% | 14.9% | -29.1 pts |
-| Food cost, % of food sales | 47.3% | 32.0% | 22.7% | 21.3% | 22.4% | 21.5% | 21.5% | 35.2% | 36.1% | 35.5% | 20.8% | 22.1% | 21.8% | 36.4% | 43.3% | 23.8% | -19.5 pts |
-| Cost of goods | 21.8 | 1.1 | 4.0 | 3.4 | 3.9 | 3.5 | 3.5 | 1.1 | 1.3 | 1.1 | 3.3 | 3.7 | 3.6 | 1.4 | 22.9 | 33.8 | +47.7% |
-| Cost of goods, % of sales | 26.7% | 20.8% | 26.7% | 26.7% | 26.7% | 26.7% | 26.7% | 26.7% | 26.7% | 26.7% | 26.7% | 26.7% | 26.7% | 26.7% | 26.3% | 26.7% | +0.4 pts |
+| Core cost of goods, % of walk-in sales | 57.1% | 20.8% | 35.0% | 35.0% | 35.0% | 35.0% | 35.0% | 35.0% | 35.0% | 35.0% | 35.0% | 35.0% | 35.0% | 35.0% | 48.9% | 35.0% | -13.9 pts |
+| Catering cost, % of catering sales | 17.1% |  | 17.1% | 17.1% | 17.1% | 17.1% | 17.1% | 17.1% | 17.1% | 17.1% | 17.1% | 17.1% | 17.1% | 17.1% | 17.1% | 17.1% | -0.0 pts |
+| Cost of goods | 21.8 | 1.1 | 3.6 | 2.9 | 3.4 | 3.0 | 3.0 | 1.3 | 1.6 | 1.4 | 2.7 | 3.3 | 3.1 | 1.7 | 22.9 | 31.0 | +35.3% |
+| Cost of goods, % of sales | 26.7% | 20.8% | 24.0% | 22.4% | 23.7% | 22.7% | 22.7% | 32.7% | 33.1% | 32.9% | 21.8% | 23.4% | 23.1% | 33.3% | 26.3% | 24.5% | -1.8 pts |
 | Core labor (gross) | 18.7 | 1.9 | 3.3 | 2.9 | 3.0 | 3.3 | 3.3 | 3.0 | 3.5 | 3.2 | 3.2 | 3.5 | 2.8 | 3.2 | 20.6 | 38.1 | +85.3% |
 | Core labor, % of total sales | 22.9% | 35.5% | 22.0% | 22.6% | 20.8% | 25.1% | 25.3% | 75.2% | 72.5% | 74.0% | 25.6% | 25.1% | 20.8% | 60.7% | 23.6% | 30.1% | +6.5 pts |
-| **Prime cost, % of sales** | 49.5% | 56.3% | 48.7% | 49.3% | 47.5% | 51.8% | 52.0% | 101.9% | 99.2% | 100.7% | 52.3% | 51.8% | 47.5% | 87.4% | 49.9% | 56.8% | +6.9 pts |
-| **Prime profit** | 41.3 | 2.3 | 7.6 | 6.5 | 7.6 | 6.4 | 6.3 | -0.1 | 0.0 | -0.0 | 5.9 | 6.7 | 7.1 | 0.7 | 43.6 | 54.7 | +25.6% |
-| **Prime margin, % of sales** | 50.5% | 43.7% | 51.3% | 50.7% | 52.5% | 48.2% | 48.0% | -1.9% | 0.8% | -0.7% | 47.7% | 48.2% | 52.5% | 12.6% | 50.1% | 43.2% | -6.9 pts |
+| **Prime cost, % of sales** | 49.5% | 56.3% | 46.0% | 45.0% | 44.5% | 47.9% | 48.0% | 107.9% | 105.7% | 106.9% | 47.4% | 48.4% | 43.8% | 94.0% | 49.9% | 54.6% | +4.6 pts |
+| **Prime profit** | 41.3 | 2.3 | 8.0 | 7.1 | 8.0 | 6.9 | 6.8 | -0.3 | -0.3 | -0.3 | 6.5 | 7.2 | 7.6 | 0.3 | 43.6 | 57.6 | +32.1% |
+| **Prime margin, % of sales** | 50.5% | 43.7% | 54.0% | 55.0% | 55.5% | 52.1% | 52.0% | -7.9% | -5.7% | -6.9% | 52.6% | 51.6% | 56.2% | 6.0% | 50.1% | 45.4% | -4.6 pts |
 | Not in prime: leadership shifts | 0.5 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.5 | 0.0 | -100.0% |
 | Not in prime: training | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.1 | 0.0 |  |
 
-NMWA 2026 percentages are not comparable: the cafe was not trading normally until the summer and most 2026 sales were catering for the museum. Labor follows the staffing rule (one person a day, two on community days), not a % target. Cost of goods is held at its 2026 level.
+NMWA 2026 percentages are not comparable: the cafe was not trading normally until the summer and most 2026 sales were catering for the museum. Labor follows the staffing rule (one person a day, two on community days), not a % target. 2027 cost of goods is 35% of walk-in sales (2026 ran in the mid 40s once the cafe was open) and catering cost at its 2026 share of catering sales. 2026 catering cost posts in different months from the sales, so read its year figure.
 
 ## Prime profit, all locations
 
@@ -113,7 +113,7 @@ NMWA 2026 percentages are not comparable: the cafe was not trading normally unti
 | Studio | $216,262 | $230,757 | +$14,495 (+6.7%) | 36.7% | 36.0% |
 | Downtown | $161,056 | $169,909 | +$8,852 (+5.5%) | 34.7% | 34.1% |
 | 1899 | $39,671 | $65,125 | +$25,453 (+64.2%) | 20.2% | 26.4% |
-| NMWA | $43,579 | $54,732 | +$11,153 (+25.6%) | 50.1% | 43.2% |
+| NMWA | $43,579 | $57,564 | +$13,985 (+32.1%) | 50.1% | 45.4% |
 
 ## Notes
 
