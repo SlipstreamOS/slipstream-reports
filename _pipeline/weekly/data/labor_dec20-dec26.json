@@ -1,0 +1,433 @@
+{
+  "week_start": "2026-12-20",
+  "week_end": "2026-12-26",
+  "generated_at": "2026-12-27T03:44:34.458918+00:00",
+  "per_cafe_per_day": {
+    "Studio": {
+      "2026-12-20": {
+        "labor_hours": 30.633333333333333,
+        "labor_cents": 62482,
+        "shifts": 4,
+        "core_hours": 30.633333333333333,
+        "core_cents": 62482,
+        "core_shifts": 4,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Line": {
+            "hours": 8.383333333333333,
+            "cents": 15509,
+            "shifts": 1
+          },
+          "Shift Lead": {
+            "hours": 14.7,
+            "cents": 33005,
+            "shifts": 2
+          },
+          "Production Barista": {
+            "hours": 7.55,
+            "cents": 13968,
+            "shifts": 1
+          }
+        }
+      },
+      "2026-12-21": {
+        "labor_hours": 18.6,
+        "labor_cents": 38127,
+        "shifts": 3,
+        "core_hours": 18.6,
+        "core_cents": 38127,
+        "core_shifts": 3,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Line": {
+            "hours": 3.8833333333333333,
+            "cents": 7184,
+            "shifts": 1
+          },
+          "Production Barista": {
+            "hours": 6.6,
+            "cents": 13695,
+            "shifts": 1
+          },
+          "Shift Lead": {
+            "hours": 8.116666666666667,
+            "cents": 17248,
+            "shifts": 1
+          }
+        }
+      },
+      "2026-12-22": {
+        "labor_hours": 21.983333333333334,
+        "labor_cents": 48649,
+        "shifts": 3,
+        "core_hours": 21.983333333333334,
+        "core_cents": 48649,
+        "core_shifts": 3,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Line": {
+            "hours": 8.05,
+            "cents": 18314,
+            "shifts": 1
+          },
+          "Production Barista": {
+            "hours": 6.816666666666666,
+            "cents": 14145,
+            "shifts": 1
+          },
+          "Shift Lead": {
+            "hours": 7.116666666666666,
+            "cents": 16190,
+            "shifts": 1
+          }
+        }
+      },
+      "2026-12-23": {
+        "labor_hours": 22.0,
+        "labor_cents": 45913,
+        "shifts": 3,
+        "core_hours": 22.0,
+        "core_cents": 45913,
+        "core_shifts": 3,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Line": {
+            "hours": 7.8,
+            "cents": 15015,
+            "shifts": 1
+          },
+          "Production Barista": {
+            "hours": 7.033333333333333,
+            "cents": 14594,
+            "shifts": 1
+          },
+          "Shift Lead": {
+            "hours": 7.166666666666667,
+            "cents": 16304,
+            "shifts": 1
+          }
+        }
+      },
+      "2026-12-24": {
+        "labor_hours": 12.25,
+        "labor_cents": 25262,
+        "shifts": 2,
+        "core_hours": 12.25,
+        "core_cents": 25262,
+        "core_shifts": 2,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Barista": {
+            "hours": 6.133333333333334,
+            "cents": 11347,
+            "shifts": 1
+          },
+          "Production Line": {
+            "hours": 6.116666666666666,
+            "cents": 13915,
+            "shifts": 1
+          }
+        }
+      },
+      "2026-12-26": {
+        "labor_hours": 20.666666666666668,
+        "labor_cents": 42430,
+        "shifts": 3,
+        "core_hours": 20.666666666666668,
+        "core_cents": 42430,
+        "core_shifts": 3,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Line": {
+            "hours": 7.95,
+            "cents": 15304,
+            "shifts": 1
+          },
+          "Production Barista": {
+            "hours": 5.55,
+            "cents": 10822,
+            "shifts": 1
+          },
+          "Shift Lead": {
+            "hours": 7.166666666666667,
+            "cents": 16304,
+            "shifts": 1
+          }
+        }
+      }
+    },
+    "NMWA": {
+      "2026-12-20": {
+        "labor_hours": 6.35,
+        "labor_cents": 13811,
+        "shifts": 1,
+        "core_hours": 6.35,
+        "core_cents": 13811,
+        "core_shifts": 1,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Barista": {
+            "hours": 6.35,
+            "cents": 13811,
+            "shifts": 1
+          }
+        }
+      },
+      "2026-12-26": {
+        "labor_hours": 5.4,
+        "labor_cents": 9990,
+        "shifts": 1,
+        "core_hours": 5.4,
+        "core_cents": 9990,
+        "core_shifts": 1,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Barista": {
+            "hours": 5.4,
+            "cents": 9990,
+            "shifts": 1
+          }
+        }
+      }
+    },
+    "Downtown": {
+      "2026-12-21": {
+        "labor_hours": 22.96666666666667,
+        "labor_cents": 52994,
+        "shifts": 3,
+        "core_hours": 16.6,
+        "core_cents": 36918,
+        "core_shifts": 2,
+        "admin_hours": 6.366666666666666,
+        "admin_cents": 16076,
+        "admin_shifts": 1,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Barista": {
+            "hours": 8.466666666666667,
+            "cents": 18415,
+            "shifts": 1
+          },
+          "Production Line": {
+            "hours": 8.133333333333333,
+            "cents": 18503,
+            "shifts": 1
+          },
+          "Manager": {
+            "hours": 6.366666666666666,
+            "cents": 16076,
+            "shifts": 1
+          }
+        }
+      },
+      "2026-12-22": {
+        "labor_hours": 16.333333333333336,
+        "labor_cents": 38401,
+        "shifts": 2,
+        "core_hours": 16.333333333333336,
+        "core_cents": 38401,
+        "core_shifts": 2,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Line": {
+            "hours": 8.216666666666667,
+            "cents": 20747,
+            "shifts": 1
+          },
+          "Shift Lead": {
+            "hours": 8.116666666666667,
+            "cents": 17654,
+            "shifts": 1
+          }
+        }
+      },
+      "2026-12-23": {
+        "labor_hours": 16.21666666666667,
+        "labor_cents": 38083,
+        "shifts": 2,
+        "core_hours": 16.21666666666667,
+        "core_cents": 38083,
+        "core_shifts": 2,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Line": {
+            "hours": 8.033333333333333,
+            "cents": 20284,
+            "shifts": 1
+          },
+          "Production Barista": {
+            "hours": 8.183333333333334,
+            "cents": 17799,
+            "shifts": 1
+          }
+        }
+      },
+      "2026-12-24": {
+        "labor_hours": 9.683333333333334,
+        "labor_cents": 22770,
+        "shifts": 2,
+        "core_hours": 9.683333333333334,
+        "core_cents": 22770,
+        "core_shifts": 2,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Barista": {
+            "hours": 4.8,
+            "cents": 10440,
+            "shifts": 1
+          },
+          "Shift Lead": {
+            "hours": 4.883333333333334,
+            "cents": 12330,
+            "shifts": 1
+          }
+        }
+      }
+    },
+    "1899 Penn": {
+      "2026-12-21": {
+        "labor_hours": 17.183333333333334,
+        "labor_cents": 37783,
+        "shifts": 3,
+        "core_hours": 17.183333333333334,
+        "core_cents": 37783,
+        "core_shifts": 3,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Barista": {
+            "hours": 9.783333333333333,
+            "cents": 22058,
+            "shifts": 2
+          },
+          "Shift Lead": {
+            "hours": 7.4,
+            "cents": 15725,
+            "shifts": 1
+          }
+        }
+      },
+      "2026-12-22": {
+        "labor_hours": 14.25,
+        "labor_cents": 30618,
+        "shifts": 2,
+        "core_hours": 14.25,
+        "core_cents": 30618,
+        "core_shifts": 2,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Shift Lead": {
+            "hours": 6.733333333333333,
+            "cents": 14645,
+            "shifts": 1
+          },
+          "Production Barista": {
+            "hours": 7.516666666666667,
+            "cents": 15973,
+            "shifts": 1
+          }
+        }
+      },
+      "2026-12-23": {
+        "labor_hours": 13.216666666666667,
+        "labor_cents": 27347,
+        "shifts": 2,
+        "core_hours": 13.216666666666667,
+        "core_cents": 27347,
+        "core_shifts": 2,
+        "admin_hours": 0.0,
+        "admin_cents": 0,
+        "admin_shifts": 0,
+        "training_hours": 0.0,
+        "training_cents": 0,
+        "training_shifts": 0,
+        "role_breakdown": {
+          "Production Barista": {
+            "hours": 6.216666666666667,
+            "cents": 12122,
+            "shifts": 1
+          },
+          "Shift Lead": {
+            "hours": 7.0,
+            "cents": 15225,
+            "shifts": 1
+          }
+        }
+      }
+    }
+  },
+  "timecards_processed": 36,
+  "non_cafe_title_shifts": [],
+  "skipped_zero_rate": [],
+  "capped_shifts": [],
+  "bucket_overrides_applied": [],
+  "location_overrides_applied": [],
+  "short_punches": [],
+  "unmapped_location": []
+}

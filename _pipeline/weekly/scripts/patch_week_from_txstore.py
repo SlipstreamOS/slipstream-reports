@@ -27,9 +27,9 @@ import pandas as pd
 from _paths import DATA_DIR
 import transactions_store as txstore
 
-WEEK_LABEL = "dec13-dec19"
-DAYS = ["2026-12-13","2026-12-14","2026-12-15","2026-12-16",
-        "2026-12-17","2026-12-18","2026-12-19"]
+WEEK_LABEL = "dec20-dec26"
+DAYS = ["2026-12-20","2026-12-21","2026-12-22","2026-12-23",
+        "2026-12-24","2026-12-25","2026-12-26"]
 WEEK_JSON = os.path.join(DATA_DIR, f"week_{WEEK_LABEL}.json")
 CAFES = ["Downtown","Studio","1899 Penn","NMWA"]
 
@@ -125,6 +125,10 @@ def main():
                 scale = core["net"] / current_non_cat
                 for k in non_cat_keys:
                     by_cat[k] = int(by_cat.get(k, 0) * scale)
+            elif core["net"] <= 0:
+                # Day with only catering/fee payments: no core categories (else the fee lands in "other" too).
+                for k in non_cat_keys:
+                    by_cat[k] = 0
             patched += 1
 
     j["per_cafe_per_day"] = per
