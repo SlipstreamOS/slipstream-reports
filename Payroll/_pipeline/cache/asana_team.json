@@ -1,356 +1,2490 @@
 {
  "data": [
   {
-   "name": "Ella Fleureton",
    "gid": "1217594360907425",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
-     "name": "Location",
-     "display_value": "1899"
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Gee"
     },
     {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
+     "name": "Location",
+     "display_value": "NMWA"
+    },
+    {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "1899 Penn"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": null
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 18.5,
      "display_value": "18.50"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
     }
-   ]
+   ],
+   "name": "Ella Fleureton",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1217594360907425"
   },
   {
-   "name": "Ryan Moore",
    "gid": "1217335970282839",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Ryan"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Studio Theater "
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "1899 Penn"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 4,
+     "display_value": "4.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": null
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
-     "number_value": 19,
-     "display_value": "19.00"
+     "number_value": 19.5,
+     "display_value": "19.50"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
     }
-   ]
+   ],
+   "name": "Ryan Moore",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1217335970282839"
   },
   {
-   "name": "J'Andre Singleton",
    "gid": "1214989327058219",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Gee"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Downtown"
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "Studio Theatre"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "F2 (Jan), then ALL1"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": 2,
+     "display_value": "2.0"
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 21.75,
      "display_value": "21.75"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
     }
-   ]
+   ],
+   "name": "J'Andre Singleton",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1214989327058219"
   },
   {
-   "name": "Mariana Martinez",
    "gid": "1215471735393255",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Ryan"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Studio Theater "
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "NA"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 3,
+     "display_value": "3.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Below"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "B1"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 18.5,
      "display_value": "18.50"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
     }
-   ]
+   ],
+   "name": "Mariana Martinez",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1215471735393255"
   },
   {
-   "name": "Daisy Hand",
    "gid": "1215391339139958",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Ryan"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Studio Theater "
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "Downtown"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 4,
+     "display_value": "4.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "B2/F1"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 18.5,
      "display_value": "18.50"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
     }
-   ]
+   ],
+   "name": "Daisy Hand",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1215391339139958"
   },
   {
-   "name": "Amy Romero",
    "gid": "1211496316199491",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Ryan"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Studio Theater "
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "NA"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 3,
+     "display_value": "3.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "B1/B2"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": 1,
+     "display_value": "1.0"
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 21.25,
      "display_value": "21.25"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1205722433802070",
+     "name": "Food Cert",
+     "display_value": "Food Essentials"
+    },
+    {
+     "gid": "1211825716940098",
+     "name": "Bev Cert",
+     "display_value": "Bev Essentials"
     }
-   ]
+   ],
+   "name": "Amy Romero",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1211496316199491"
   },
   {
-   "name": "Kathy Guevara",
    "gid": "1213549935792198",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Gee"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Downtown"
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "Studio Theatre"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 4,
+     "display_value": "4.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "B1"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 19,
      "display_value": "19.00"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": null,
+     "display_value": null
     }
-   ]
+   ],
+   "name": "Kathy Guevara",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1213549935792198"
   },
   {
-   "name": "Delmi Aleman",
    "gid": "1207916542648238",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Gee"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Studio Theater "
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "NA"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": null
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 18.5,
      "display_value": "18.50"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1205722433802070",
+     "name": "Food Cert",
+     "display_value": "F1"
     }
-   ]
+   ],
+   "name": "Delmi Aleman",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1207916542648238"
   },
   {
-   "name": "Michelle Pankow",
-   "gid": "1200722474992263",
-   "portfolio": "1211816222497942",
+   "gid": "1200336421616966",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Ryan"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Downtown"
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "NMWA"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Exceed"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": null
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": 7,
+     "display_value": "7.0"
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
+     "name": "Pay",
+     "number_value": 27.25,
+     "display_value": "27.25"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1219421562107787",
+     "name": "Secondary Location",
+     "display_value": "NMWA"
+    },
+    {
+     "gid": "1219421908554824",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1205722433802070",
+     "name": "Food Cert",
+     "display_value": "F2"
+    },
+    {
+     "gid": "1211825716940098",
+     "name": "Bev Cert",
+     "display_value": "B2"
+    },
+    {
+     "gid": "1211825835241134",
+     "name": "Lead",
+     "display_value": "ALL3"
+    }
+   ],
+   "name": "Griselda Romero",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1200336421616966"
+  },
+  {
+   "gid": "1200722474992263",
+   "custom_fields": [
+    {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Gee"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
+     "name": "Location",
+     "display_value": "Downtown"
+    },
+    {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "Studio Theatre"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "b2"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": 2,
+     "display_value": "2.0"
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 21.75,
      "display_value": "21.75"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1205722433802070",
+     "name": "Food Cert",
+     "display_value": "F1"
+    },
+    {
+     "gid": "1211825716940098",
+     "name": "Bev Cert",
+     "display_value": "B2"
+    },
+    {
+     "gid": "1211825835241134",
+     "name": "Lead",
+     "display_value": "SL3"
     }
-   ]
+   ],
+   "name": "Michelle Pankow",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1200722474992263"
   },
   {
-   "name": "Josias Michalko",
    "gid": "1213515246641830",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Gee"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Downtown"
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "Studio Theatre"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "b2"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": 1,
+     "display_value": "1.0"
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 20.75,
      "display_value": "20.75"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
     }
-   ]
+   ],
+   "name": "Josias Michalko",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1213515246641830"
   },
   {
-   "name": "Nely Alcantara",
    "gid": "1212257920292036",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Gee"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Downtown"
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "Commissary"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "B2"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 19.25,
      "display_value": "19.25"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": null,
+     "display_value": null
     }
-   ]
+   ],
+   "name": "Nely Alcantara",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1212257920292036"
   },
   {
-   "name": "Kesi Harford",
    "gid": "1211651561941620",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Ryan"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "1899"
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "Studio Theatre"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 4,
+     "display_value": "4.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "B1/B2"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": 1.5,
+     "display_value": "1.5"
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 21.25,
      "display_value": "21.25"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1205722433802070",
+     "name": "Food Cert",
+     "display_value": "Food Essentials"
+    },
+    {
+     "gid": "1211825716940098",
+     "name": "Bev Cert",
+     "display_value": "Bev Essentials"
     }
-   ]
+   ],
+   "name": "Kesi Harford ",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1211651561941620"
   },
   {
-   "name": "Christina Jie",
    "gid": "1211985891218047",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Ryan"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Studio Theater "
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "1899 Penn"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 2,
+     "display_value": "2.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "B2/F1"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 19,
      "display_value": "19.00"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
     }
-   ]
+   ],
+   "name": "Christina Jie",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1211985891218047"
   },
   {
-   "name": "Opal Payne",
    "gid": "1211826422796986",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Gee"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "1899"
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "NMWA"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": null
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": 2,
+     "display_value": "2.0"
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 21.75,
      "display_value": "21.75"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
     }
-   ]
+   ],
+   "name": "Opal Payne",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1211826422796986"
   },
   {
-   "name": "Marleni Nolasco",
    "gid": "1202083634423466",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Mo"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Downtown"
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": null
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 3,
+     "display_value": "3.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "B1"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 0,
+     "display_value": "0"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": 3,
+     "display_value": "3.0"
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": 0.25,
+     "display_value": "0.25"
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 22.5,
      "display_value": "22.50"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1205722433802070",
+     "name": "Food Cert",
+     "display_value": "F2"
+    },
+    {
+     "gid": "1211825835241134",
+     "name": "Lead",
+     "display_value": "SL2"
     }
-   ]
+   ],
+   "name": "Marleni Nolasco",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1202083634423466"
   },
   {
-   "name": "Melvin Gutierrez",
    "gid": "1203336768403027",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Gee"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Downtown"
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "Studio Theatre"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 4,
+     "display_value": "4.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Exceeds"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Exceeds"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "ALL2"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": 3,
+     "display_value": "3.0"
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 22.75,
      "display_value": "22.75"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1205722433802070",
+     "name": "Food Cert",
+     "display_value": "F2"
+    },
+    {
+     "gid": "1211825716940098",
+     "name": "Bev Cert",
+     "display_value": "B1"
+    },
+    {
+     "gid": "1211825835241134",
+     "name": "Lead",
+     "display_value": "ALL1"
     }
-   ]
+   ],
+   "name": "Melvin Gutierrez",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1203336768403027"
   },
   {
-   "name": "Katherine Sung",
    "gid": "1207751265424277",
-   "portfolio": "1211816222497942",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Ryan"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Studio Theater "
     },
     {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "NMWA"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": null
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": 1.5,
+     "display_value": "1.5"
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 21.25,
      "display_value": "21.25"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
     }
-   ]
+   ],
+   "name": "Katherine Sung",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1207751265424277"
   },
   {
-   "name": "Ines Chavez",
    "gid": "1201137810973589",
-   "portfolio": "1219409576454414",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Mo"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Downtown"
     },
     {
+     "gid": "1219421562107787",
+     "name": "Secondary Location",
+     "display_value": null
+    },
+    {
+     "gid": "1219421908554824",
+     "name": "Preferred Shifts",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": null
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": null
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": null
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": null
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 17.5,
      "display_value": "17.50"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": null,
+     "display_value": null
     }
-   ]
+   ],
+   "name": "Ines Chavez",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1201137810973589"
   },
   {
-   "name": "Colin Anders",
    "gid": "1202591094877086",
-   "portfolio": "1219409576454414",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Ryan"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Studio Theater "
     },
     {
+     "gid": "1219421562107787",
+     "name": "Secondary Location",
+     "display_value": "SRP"
+    },
+    {
+     "gid": "1219421908554824",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": "Training"
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "Better weekly cadence"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": 0.5,
+     "display_value": "0.50"
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
-     "number_value": 24.75,
-     "display_value": "24.75"
+     "number_value": 25.75,
+     "display_value": "25.75"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211825835241134",
+     "name": "Lead",
+     "display_value": "ALL3"
+    },
+    {
+     "gid": "1211825716940098",
+     "name": "Bev Cert",
+     "display_value": "B2"
+    },
+    {
+     "gid": "1205722433802070",
+     "name": "Food Cert",
+     "display_value": "F2"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "SRP"
     }
-   ]
+   ],
+   "name": "Colin Anders",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1202591094877086"
   },
   {
-   "name": "Claire Nichols",
    "gid": "1211826413596942",
-   "portfolio": "1219409576454414",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Ryan"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "Studio Theater "
     },
     {
+     "gid": "1219421562107787",
+     "name": "Secondary Location",
+     "display_value": "NMWA"
+    },
+    {
+     "gid": "1219421908554824",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Exceeds"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": "B1"
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": 3,
+     "display_value": "3.0"
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 22.75,
      "display_value": "22.75"
-    }
-   ]
-  },
-  {
-   "name": "Griselda Romero",
-   "gid": "1200336421616966",
-   "portfolio": "1219409576454414",
-   "custom_fields": [
-    {
-     "name": "Location",
-     "display_value": "Downtown"
     },
     {
-     "name": "Pay",
-     "number_value": 25.25,
-     "display_value": "25.25"
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "NMWA"
     }
-   ]
+   ],
+   "name": "Claire Nichols",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1211826413596942"
   },
   {
-   "name": "Elijah R Schug",
    "gid": "1210571167478926",
-   "portfolio": "1219409576454414",
    "custom_fields": [
     {
+     "gid": "1221816921643951",
+     "name": "1:1 Host",
+     "display_value": "Ryan"
+    },
+    {
+     "gid": "1210468686513251",
+     "name": "Priority",
+     "display_value": null
+    },
+    {
+     "gid": "1200632516345727",
      "name": "Location",
      "display_value": "1899"
     },
     {
+     "gid": "1219421562107787",
+     "name": "Secondary Location",
+     "display_value": "Studio Theatre"
+    },
+    {
+     "gid": "1219421908554824",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1205722433802040",
+     "name": "Performance",
+     "display_value": "Exceed"
+    },
+    {
+     "gid": "1205722433802052",
+     "name": "Culture",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1205722433802046",
+     "name": "Effectiveness",
+     "display_value": "Meets"
+    },
+    {
+     "gid": "1211825913321868",
+     "name": "Misc Certs",
+     "display_value": null
+    },
+    {
+     "gid": "1211825726686279",
+     "name": "Current Goal",
+     "display_value": null
+    },
+    {
+     "gid": "1211826987775237",
+     "name": "Food Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826939176937",
+     "name": "Bev Level",
+     "number_value": 2,
+     "display_value": "2"
+    },
+    {
+     "gid": "1211826873222439",
+     "name": "SL Multiplier",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826989852697",
+     "name": "ALL Multiplier",
+     "number_value": 4,
+     "display_value": "4.0"
+    },
+    {
+     "gid": "1211826877230957",
+     "name": "Misc Amount",
+     "number_value": null,
+     "display_value": null
+    },
+    {
+     "gid": "1211826996862321",
      "name": "Pay",
      "number_value": 24.25,
      "display_value": "24.25"
+    },
+    {
+     "gid": "1211826884439944",
+     "name": "DOH Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1211827044320802",
+     "name": "Hosp Level",
+     "number_value": 1,
+     "display_value": "1"
+    },
+    {
+     "gid": "1205722433802070",
+     "name": "Food Cert",
+     "display_value": "Food Essentials"
+    },
+    {
+     "gid": "1211825716940098",
+     "name": "Bev Cert",
+     "display_value": "B2"
+    },
+    {
+     "gid": "1211825835241134",
+     "name": "Lead",
+     "display_value": "SL1"
+    },
+    {
+     "gid": "1211816222656034",
+     "name": "Preferred Shifts",
+     "number_value": 5,
+     "display_value": "5.0"
+    },
+    {
+     "gid": "1218139893079067",
+     "name": "Secondary Location",
+     "display_value": "Studio Theatre"
     }
-   ]
+   ],
+   "name": "Elijah R Schug",
+   "permalink_url": "https://app.asana.com/1/9933701364613/project/1210571167478926"
   }
  ]
 }

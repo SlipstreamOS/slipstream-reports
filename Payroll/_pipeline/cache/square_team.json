@@ -161,7 +161,7 @@
       "pay_type": "HOURLY",
       "job_id": "heQVjAW3zMEVAE58kWonjVm4",
       "hourly_rate": {
-       "amount": 2475,
+       "amount": 2575,
        "currency": "USD"
       }
      },
@@ -170,7 +170,7 @@
       "pay_type": "HOURLY",
       "job_id": "FZP4AT3PDDfPFTH7w2uspqYS",
       "hourly_rate": {
-       "amount": 2475,
+       "amount": 2575,
        "currency": "USD"
       }
      },
@@ -179,7 +179,7 @@
       "pay_type": "HOURLY",
       "job_id": "KXxFKhK6jNbrRJ3fHRJtfWzn",
       "hourly_rate": {
-       "amount": 2475,
+       "amount": 2575,
        "currency": "USD"
       }
      },
@@ -496,7 +496,7 @@
       "pay_type": "HOURLY",
       "job_id": "KYJyg12xyk4njfAvWvhQBaB9",
       "hourly_rate": {
-       "amount": 1900,
+       "amount": 1950,
        "currency": "USD"
       }
      },

@@ -1,0 +1,107 @@
+Employee number,First name,Last name,Job title,Location,Clockin date,Clockin time,Clockout date,Clockout time,Unpaid break,Paid break,Regular hours,Overtime hours,Doubletime hours,Total paid hours,Hourly wage
+,Delmi,Menjivar,Production Line,Slipstream Studio,12/13/26,6:54:00 AM EST,12/13/26,3:36:00 PM EST,0,0,8.7,0,0,8.7,18.5
+,Michelle,Pankow,Shift Lead,Slipstream Studio,12/13/26,7:22:00 AM EST,12/13/26,2:25:00 PM EST,0,0,7.05,0,0,7.05,21.75
+,Mariana,Martinez,Production Barista,Slipstream Studio,12/13/26,8:27:00 AM EST,12/13/26,4:11:00 PM EST,0,0,7.73,0,0,7.73,18.5
+,Opal,Payne,Production Barista,Slipstream NMWA,12/13/26,9:16:00 AM EST,12/13/26,3:18:00 PM EST,0,0,6.03,0,0,6.03,21.75
+,Colin,Anders,Shift Lead,Slipstream Studio,12/13/26,10:16:00 AM EST,12/13/26,5:35:00 PM EST,0,0,7.32,0,0,7.32,24.75
+,Melvin,Gutierrez,Production Line,Slipstream Downtown,12/14/26,6:16:00 AM EST,12/14/26,4:32:00 PM EST,0,0,10.27,0,0,10.27,22.75
+,Delmi,Menjivar,Production Line,Slipstream Studio,12/14/26,6:22:00 AM EST,12/14/26,2:45:00 PM EST,0,0,8.38,0,0,8.38,18.5
+,Gricelda,Hernandez,Production Barista,Slipstream Downtown,12/14/26,6:28:00 AM EST,12/14/26,2:10:00 PM EST,0,0,7.7,0,0,7.7,25.25
+,Daisy,Hand,Production Barista,Slipstream Studio,12/14/26,6:30:00 AM EST,12/14/26,1:36:00 PM EST,0,0,7.1,0,0,7.1,18.5
+,Amy,Romero,Shift Lead,Slipstream Studio,12/14/26,6:33:00 AM EST,12/14/26,2:35:00 PM EST,0,0,8.03,0,0,8.03,21.25
+,Opal,Payne,Production Barista,Slipstream 1899 Penn,12/14/26,6:59:00 AM EST,12/14/26,1:33:00 PM EST,0,0,6.57,0,0,6.57,21.75
+,Marleni,Nolasco,Commissary,Slipstream Commissary (Food),12/14/26,7:05:00 AM EST,12/14/26,3:12:00 PM EST,0,0,8.12,0,0,8.12,22.5
+,Eli,Schug,Production Barista,Slipstream 1899 Penn,12/14/26,7:52:00 AM EST,12/14/26,3:33:00 PM EST,0,0,7.68,0,0,7.68,24.25
+,Jay,Singleton,Shift Lead,Slipstream Downtown,12/14/26,9:08:00 AM EST,12/14/26,4:30:00 PM EST,0,0,7.37,0,0,7.37,21.75
+,Michelle,Pankow,Production Barista,Slipstream Downtown,12/15/26,6:17:00 AM EST,12/15/26,2:40:00 PM EST,0,0,8.38,0,0,8.38,21.75
+,Delmi,Menjivar,Production Line,Slipstream Studio,12/15/26,6:20:00 AM EST,12/15/26,2:45:00 PM EST,0,0,8.42,0,0,8.42,18.5
+,Colin,Anders,Production Barista,Slipstream Studio,12/15/26,6:23:00 AM EST,12/15/26,1:35:00 PM EST,0,0,7.2,0,0,7.2,24.75
+,Melvin,Gutierrez,Production Barista,Slipstream Downtown,12/15/26,6:27:00 AM EST,12/15/26,4:34:00 PM EST,0,0,10.12,0,0,10.12,22.75
+,Gricelda,Hernandez,Production Line,Slipstream Downtown,12/15/26,7:00:00 AM EST,12/15/26,2:44:00 PM EST,0,0,7.73,0,0,7.73,25.25
+,Marleni,Nolasco,Commissary,Slipstream Commissary (Food),12/15/26,7:05:00 AM EST,12/15/26,3:06:00 PM EST,0,0,8.02,0,0,8.02,22.5
+,Opal,Payne,Shift Lead,Slipstream 1899 Penn,12/15/26,7:06:00 AM EST,12/15/26,3:35:00 PM EST,0,0,8.48,0,0,8.48,21.75
+,Claire,Nichols,Shift Lead,Slipstream Studio,12/15/26,7:11:00 AM EST,12/15/26,2:26:00 PM EST,0,0,7.25,0,0,7.25,22.75
+,Ryan,Moore,Production Barista,Slipstream 1899 Penn,12/15/26,7:28:00 AM EST,12/15/26,3:26:00 PM EST,0,0,7.97,0,0,7.97,19.0
+,Eli,Schug,Manager,Slipstream 1899 Penn,12/15/26,9:05:00 AM EST,12/15/26,12:59:00 PM EST,0,0,3.9,0,0,3.9,24.25
+,Jay,Singleton,Shift Lead,Slipstream Downtown,12/15/26,10:02:00 AM EST,12/15/26,4:58:00 PM EST,0,0,6.93,0,0,6.93,21.75
+,Eli,Schug,Shift Lead,Slipstream 1899 Penn,12/16/26,6:12:00 AM EST,12/16/26,3:29:00 PM EST,0,0,9.28,0,0,9.28,24.25
+,Nely,Alcantara,Production Line,Slipstream Downtown,12/16/26,6:14:00 AM EST,12/16/26,3:07:00 PM EST,0,0,8.88,0,0,8.88,19.25
+,Gricelda,Hernandez,Production Barista,Slipstream Downtown,12/16/26,6:17:00 AM EST,12/16/26,1:40:00 PM EST,0,0,7.38,0,0,7.38,25.25
+,Delmi,Menjivar,Production Line,Slipstream Studio,12/16/26,6:19:00 AM EST,12/16/26,2:42:00 PM EST,0,0,8.38,0,0,8.38,18.5
+,Claire,Nichols,Shift Lead,Slipstream Studio,12/16/26,6:28:00 AM EST,12/16/26,2:34:00 PM EST,0,0,8.1,0,0,8.1,22.75
+,Ryan,Moore,Production Barista,Slipstream Studio,12/16/26,6:28:00 AM EST,12/16/26,1:32:00 PM EST,0,0,7.07,0,0,7.07,19.0
+,Josias,Michalko,Production Barista,Slipstream Roasting,12/16/26,6:30:00 AM EST,12/16/26,3:48:00 PM EST,0,0,9.3,0,0,9.3,20.75
+,Colin,Anders,Manager,Slipstream Roasting,12/16/26,6:30:00 AM EST,12/16/26,4:45:00 PM EST,0,0,10.25,0,0,10.25,24.75
+,Kesi,Harford,Production Barista,Slipstream 1899 Penn,12/16/26,7:49:00 AM EST,12/16/26,3:06:00 PM EST,0,0,7.28,0,0,7.28,21.25
+,Jay,Singleton,Shift Lead,Slipstream Downtown,12/16/26,7:52:00 AM EST,12/16/26,4:42:00 PM EST,0,0,8.83,0,0,8.83,21.75
+,Michelle,Pankow,Production Barista,Slipstream Downtown,12/16/26,10:10:00 AM EST,12/16/26,4:35:00 PM EST,0,0,6.42,0,0,6.42,21.75
+,Nely,Alcantara,Production Line,Slipstream Downtown,12/17/26,6:15:00 AM EST,12/17/26,3:22:00 PM EST,0,0,9.12,0,0,9.12,19.25
+,Eli,Schug,Shift Lead,Slipstream 1899 Penn,12/17/26,6:17:00 AM EST,12/17/26,1:01:00 PM EST,0,0,6.73,0,0,6.73,24.25
+,Michelle,Pankow,Production Barista,Slipstream Downtown,12/17/26,6:20:00 AM EST,12/17/26,2:52:00 PM EST,0,0,8.53,0,0,8.53,21.75
+,Delmi,Menjivar,Production Line,Slipstream Studio,12/17/26,6:22:00 AM EST,12/17/26,2:39:00 PM EST,0,0,8.28,0,0,8.28,18.5
+,Ella,Fleureton,Production Barista,Slipstream Studio,12/17/26,6:31:00 AM EST,12/17/26,1:38:00 PM EST,0,0,7.12,0,0,7.12,18.5
+,Claire,Nichols,Shift Lead,Slipstream Studio,12/17/26,7:02:00 AM EST,12/17/26,2:46:00 PM EST,0,0,7.73,0,0,7.73,22.75
+,Gricelda,Hernandez,Manager,Slipstream Downtown,12/17/26,7:06:00 AM EST,12/17/26,2:22:00 PM EST,0,0,7.27,0,0,7.27,25.25
+,Marleni,Nolasco,Commissary,Slipstream Commissary (Food),12/17/26,7:07:00 AM EST,12/17/26,3:48:00 PM EST,0,0,8.68,0,0,8.68,22.5
+,Kesi,Harford,Production Barista,Slipstream 1899 Penn,12/17/26,7:53:00 AM EST,12/17/26,4:07:00 PM EST,0,0,8.23,0,0,8.23,21.25
+,Colin,Anders,Manager,Slipstream Studio,12/17/26,8:05:00 AM EST,12/17/26,3:06:00 PM EST,0,0,7.02,0,0,7.02,24.75
+,Melvin,Gutierrez,Production Barista,Slipstream Downtown,12/17/26,8:10:00 AM EST,12/17/26,4:37:00 PM EST,0,0,8.45,0,0,8.45,22.75
+,Opal,Payne,Production Barista,Slipstream NMWA,12/17/26,9:24:00 AM EST,12/17/26,3:14:00 PM EST,0,0,5.83,0,0,5.83,21.75
+,Josias,Michalko,Shift Lead,Slipstream Downtown,12/17/26,10:29:00 AM EST,12/17/26,4:36:00 PM EST,0,0,6.12,0,0,6.12,20.75
+,Nely,Alcantara,Production Line,Slipstream Downtown,12/18/26,6:16:00 AM EST,12/18/26,4:06:00 PM EST,0,0,9.83,0,0,9.83,19.25
+,Jay,Singleton,Shift Lead,Slipstream Downtown,12/18/26,6:18:00 AM EST,12/18/26,1:29:00 PM EST,0,0,7.18,0,0,7.18,21.75
+,Melvin,Gutierrez,Production Line,Slipstream Studio,12/18/26,6:34:00 AM EST,12/18/26,2:40:00 PM EST,0,0,8.1,0,0,8.1,22.75
+,Ella,Fleureton,Production Barista,Slipstream Studio,12/18/26,6:36:00 AM EST,12/18/26,1:06:00 PM EST,0,0,6.5,0,0,6.5,18.5
+,Kesi,Harford,Production Barista,Slipstream 1899 Penn,12/18/26,6:40:00 AM EST,12/18/26,12:25:00 PM EST,0,0,5.75,0,0,5.75,21.25
+,Gricelda,Hernandez,Manager,Slipstream Downtown,12/18/26,7:05:00 AM EST,12/18/26,1:34:00 PM EST,0,0,6.48,0,0,6.48,25.25
+,Josias,Michalko,Shift Lead,Slipstream Studio,12/18/26,7:58:00 AM EST,12/18/26,4:00:00 PM EST,0,0,8.03,0,0,8.03,20.75
+,Eli,Schug,Shift Lead,Slipstream 1899 Penn,12/18/26,8:01:00 AM EST,12/18/26,3:43:00 PM EST,0,0,7.7,0,0,7.7,24.25
+,Claire,Nichols,Manager,Slipstream Studio,12/18/26,8:49:00 AM EST,12/18/26,3:52:00 PM EST,0,0,7.05,0,0,7.05,22.75
+,Opal,Payne,Production Barista,Slipstream NMWA,12/18/26,8:54:00 AM EST,12/18/26,3:11:00 PM EST,0,0,6.28,0,0,6.28,21.75
+,Daisy,Hand,Production Barista,Slipstream Studio,12/18/26,9:57:00 AM EST,12/18/26,5:31:00 PM EST,0,0,7.57,0,0,7.57,18.5
+,Michelle,Pankow,Production Barista,Slipstream Downtown,12/18/26,10:30:00 AM EST,12/18/26,4:32:00 PM EST,0,0,6.03,0,0,6.03,21.75
+,Nely,Alcantara,Production Line,Slipstream Studio,12/19/26,7:15:00 AM EST,12/19/26,3:04:00 PM EST,0,0,7.82,0,0,7.82,19.25
+,Ella,Fleureton,Production Barista,Slipstream Studio,12/19/26,7:24:00 AM EST,12/19/26,2:29:00 PM EST,0,0,7.08,0,0,7.08,18.5
+,Mariana,Martinez,Production Barista,Slipstream Studio,12/19/26,8:32:00 AM EST,12/19/26,4:05:00 PM EST,0,0,7.55,0,0,7.55,18.5
+,Gricelda,Hernandez,Manager,Slipstream NMWA,12/19/26,9:00:00 AM EST,12/19/26,2:24:00 PM EST,0,0,5.4,0,0,5.4,25.25
+,Ryan,Moore,Production Barista,Slipstream NMWA,12/19/26,9:00:00 AM EST,12/19/26,3:07:00 PM EST,0,0,6.12,0,0,6.12,19.5
+,Claire,Nichols,Shift Lead,Slipstream Studio,12/19/26,9:30:00 AM EST,12/19/26,5:32:00 PM EST,0,0,8.03,0,0,8.03,22.75
+,Delmi,Menjivar,Production Line,Slipstream Studio,12/20/26,6:56:00 AM EST,12/20/26,3:19:00 PM EST,0,0,8.38,0,0,8.38,18.5
+,Michelle,Pankow,Shift Lead,Slipstream Studio,12/20/26,7:18:00 AM EST,12/20/26,5:30:00 PM EST,0,0,10.2,0,0,10.2,21.75
+,Mariana,Martinez,Production Barista,Slipstream Studio,12/20/26,8:30:00 AM EST,12/20/26,4:03:00 PM EST,0,0,7.55,0,0,7.55,18.5
+,Opal,Payne,Production Barista,Slipstream NMWA,12/20/26,8:52:00 AM EST,12/20/26,3:13:00 PM EST,0,0,6.35,0,0,6.35,21.75
+,Eli,Schug,Shift Lead,Slipstream Studio,12/20/26,9:53:00 AM EST,12/20/26,2:01:00 PM EST,0,0,4.13,0,0,4.13,24.25
+,Jay,Singleton,Production Barista,Slipstream Downtown,12/21/26,6:02:00 AM EST,12/21/26,2:30:00 PM EST,0,0,8.47,0,0,8.47,21.75
+,Delmi,Menjivar,Production Line,Slipstream Studio,12/21/26,6:10:00 AM EST,12/21/26,10:03:00 AM EST,0,0,3.88,0,0,3.88,18.5
+,Melvin,Gutierrez,Production Line,Slipstream Downtown,12/21/26,6:25:00 AM EST,12/21/26,2:33:00 PM EST,0,0,8.13,0,0,8.13,22.75
+,Josias,Michalko,Production Barista,Slipstream Studio,12/21/26,6:28:00 AM EST,12/21/26,1:04:00 PM EST,0,0,6.6,0,0,6.6,20.75
+,Amy,Romero,Shift Lead,Slipstream Studio,12/21/26,6:37:00 AM EST,12/21/26,2:44:00 PM EST,0,0,8.12,0,0,8.12,21.25
+,Opal,Payne,Production Barista,Slipstream 1899 Penn,12/21/26,6:58:00 AM EST,12/21/26,1:38:00 PM EST,0,0,6.67,0,0,6.67,21.75
+,Gricelda,Hernandez,Manager,Slipstream Downtown,12/21/26,7:00:00 AM EST,12/21/26,1:22:00 PM EST,0,0,6.37,0,0,6.37,25.25
+,Marleni,Nolasco,Commissary,Slipstream Commissary (Food),12/21/26,7:05:00 AM EST,12/21/26,4:26:00 PM EST,0,0,9.35,0,0,9.35,22.5
+,Eli,Schug,Production Barista,Slipstream 1899 Penn,12/21/26,8:15:00 AM EST,12/21/26,11:22:00 AM EST,0,0,3.12,0,0,3.12,24.25
+,Kesi,Harford,Shift Lead,Slipstream 1899 Penn,12/21/26,8:22:00 AM EST,12/21/26,3:46:00 PM EST,0,0,7.4,0,0,7.4,21.25
+,Nely,Alcantara,Commissary Driver ,Slipstream Commissary (Food),12/21/26,2:00:00 PM EST,12/21/26,4:30:00 PM EST,0,0,2.5,0,0,2.5,19.25
+,Gricelda,Hernandez,Production Line,Slipstream Downtown,12/22/26,6:17:00 AM EST,12/22/26,2:30:00 PM EST,0,0,8.22,0,0,8.22,25.25
+,Michelle,Pankow,Shift Lead,Slipstream Downtown,12/22/26,6:32:00 AM EST,12/22/26,2:39:00 PM EST,0,0,8.12,0,0,8.12,21.75
+,Melvin,Gutierrez,Production Line,Slipstream Studio,12/22/26,6:32:00 AM EST,12/22/26,2:35:00 PM EST,0,0,8.05,0,0,8.05,22.75
+,Josias,Michalko,Production Barista,Slipstream Studio,12/22/26,6:41:00 AM EST,12/22/26,1:30:00 PM EST,0,0,6.82,0,0,6.82,20.75
+,Opal,Payne,Shift Lead,Slipstream 1899 Penn,12/22/26,6:55:00 AM EST,12/22/26,1:39:00 PM EST,0,0,6.73,0,0,6.73,21.75
+,Marleni,Nolasco,Commissary,Slipstream Commissary (Food),12/22/26,7:06:00 AM EST,12/22/26,3:18:00 PM EST,0,0,8.2,0,0,8.2,22.5
+,Claire,Nichols,Shift Lead,Slipstream Studio,12/22/26,7:27:00 AM EST,12/22/26,2:34:00 PM EST,0,0,7.12,0,0,7.12,22.75
+,Kesi,Harford,Production Barista,Slipstream 1899 Penn,12/22/26,8:15:00 AM EST,12/22/26,3:46:00 PM EST,0,0,7.52,0,0,7.52,21.25
+,Gricelda,Hernandez,Production Line,Slipstream Downtown,12/23/26,6:19:00 AM EST,12/23/26,2:21:00 PM EST,0,0,8.03,0,0,8.03,25.25
+,Michelle,Pankow,Production Barista,Slipstream Downtown,12/23/26,6:24:00 AM EST,12/23/26,2:35:00 PM EST,0,0,8.18,0,0,8.18,21.75
+,Nely,Alcantara,Production Line,Slipstream Studio,12/23/26,6:28:00 AM EST,12/23/26,2:16:00 PM EST,0,0,7.8,0,0,7.8,19.25
+,Josias,Michalko,Production Barista,Slipstream Studio,12/23/26,6:29:00 AM EST,12/23/26,1:31:00 PM EST,0,0,7.03,0,0,7.03,20.75
+,Ryan,Moore,Production Barista,Slipstream 1899 Penn,12/23/26,6:42:00 AM EST,12/23/26,12:55:00 PM EST,0,0,6.22,0,0,6.22,19.5
+,Claire,Nichols,Shift Lead,Slipstream Studio,12/23/26,7:25:00 AM EST,12/23/26,2:35:00 PM EST,0,0,7.17,0,0,7.17,22.75
+,Opal,Payne,Shift Lead,Slipstream 1899 Penn,12/23/26,8:35:00 AM EST,12/23/26,3:35:00 PM EST,0,0,7.0,0,0,7.0,21.75
+,Ella,Fleureton,Production Barista,Slipstream Studio,12/24/26,6:24:00 AM EST,12/24/26,12:32:00 PM EST,0,0,6.13,0,0,6.13,18.5
+,Claire,Nichols,Production Line,Slipstream Studio,12/24/26,6:28:00 AM EST,12/24/26,12:35:00 PM EST,0,0,6.12,0,0,6.12,22.75
+,Jay,Singleton,Production Barista,Slipstream NMWA,12/24/26,8:59:00 AM EST,12/24/26,1:47:00 PM EST,0,0,4.8,0,0,4.8,21.75
+,Gricelda,Hernandez,Shift Lead,Slipstream NMWA,12/24/26,9:01:00 AM EST,12/24/26,1:54:00 PM EST,0,0,4.88,0,0,4.88,25.25
+,Nely,Alcantara,Production Line,Slipstream Studio,12/26/26,7:11:00 AM EST,12/26/26,3:08:00 PM EST,0,0,7.95,0,0,7.95,19.25
+,Ryan,Moore,Production Barista,Slipstream Studio,12/26/26,7:32:00 AM EST,12/26/26,1:05:00 PM EST,0,0,5.55,0,0,5.55,19.5
+,Claire,Nichols,Shift Lead,Slipstream Studio,12/26/26,8:26:00 AM EST,12/26/26,3:36:00 PM EST,0,0,7.17,0,0,7.17,22.75
+,Ella,Fleureton,Production Barista,Slipstream NMWA,12/26/26,9:21:00 AM EST,12/26/26,2:45:00 PM EST,0,0,5.4,0,0,5.4,18.5
