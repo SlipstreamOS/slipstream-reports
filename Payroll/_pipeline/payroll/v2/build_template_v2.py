@@ -144,7 +144,7 @@ ROSTER = [
     ("Gutierrez",       "Melvin",      "Gutierrez, Melvin",          22.75, "Studio",     "Production Line — 22.75 confirmed by Ryan 2026-07-27", "25", "?"),
     ("Hand",            "Daisy",       "Hand, Daisy",                18.50, "Studio",     "Hired 2026-05-30", "57", "?"),
     ("Harford",         "Kesi",        "Harford, Makesi K",          21.25, "1899",       "21.25 per Asana 2026-10-20 (was 20.75)", "46", "?"),
-    ("Hernandez",       "Gricelda",    "Hernandez, Griselda",        27.25, "Downtown",   "ADP spells Griselda; Square Gricelda — 27.25 per Asana 2026-12-29 (was 25.25)", "30", "Y"),
+    ("Hernandez",       "Gricelda",    "Hernandez, Griselda",        25.25, "Downtown",   "ADP spells Griselda; Square Gricelda — goes to 27.25 effective 2027-01-10 (Ryan 2026-12-29)", "30", "Y"),
     ("Jie",             "Christina",   "Xue, Jie",                   19.00, "1899",       "CONFIRM: ADP shows Xue, Jie (code 49)", "49", "?"),
     ("Latronica",       "Greg",        "Latronica, Greg P",          20.25, "Studio",     "INACTIVE — departed 2026-07", "50", "Y"),
     ("Manners",         "Ella",        "Manners, Ella R",            21.25, "Studio",     "INACTIVE in Square as of Apr 27 2026", "34", "Y"),
